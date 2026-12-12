@@ -1,3 +1,5 @@
+<a name="绿洲慧写-dsh-专业工作台预研"></a>
+
 # DSH 专业工作台 · 早期原型
 
 在桌面右栏登记材料、预览结果，再由人确认是否写入新文件。这份原型可用来研究不同工作区如何分别保存任务，以及重启后如何接着处理。
@@ -11,11 +13,13 @@
 3. **审核**　专利事实尚未确认时，审核和写回会受阻。通过后先看写入预览，再确认创建新文件，原文件保留。
 4. **复查**　切换工作区或重启 Host 后，检查页面、运行快照与审核记录是否仍属于原工作区。
 
+<a name="当前边界"></a>
+
 ## 适用范围
 
-[第三周本地验证](docs/第三周-本地闭环验证报告.md) · [审计报告](docs/第三周-全面审计报告.md)
+第三周分别检查了安装包的内容和隔离工作台的本地操作。要复查，可先看[包内检查覆盖什么](#包内检查)，再看[如何在隔离环境验证](#隔离验证)。
 
-这些记录只覆盖当时的 DSH `0.1.1-rc.2` 隔离回环环境，状态为 `externalSystems: not-invoked`。真实模型、Dify、收费服务、其他版本和专业内容质量需要另行验证。
+验证只覆盖当时的 DSH `0.1.1-rc.2` 隔离回环环境，状态为 `externalSystems: not-invoked`。真实模型、Dify、收费服务、其他版本和专业内容质量需要另行验证。
 
 <details>
 <summary><strong>源码组成与右栏行为</strong></summary>
@@ -46,6 +50,8 @@
 
 </details>
 
+<a name="包内检查"></a>
+
 <details>
 <summary><strong>静态检查和包验证</strong></summary>
 
@@ -68,6 +74,8 @@ node --test tests\scripts\*.test.mjs tests\skills\*.test.mjs
 该工具不证明路径和并发语义、Domain 持久化一致性、DSH Host/浏览器行为，也不证明技术、专利或法律专业质量；不得把静态 `CLEAN` 当作 Week 3 或产品总体验收结论。
 
 </details>
+
+<a name="隔离验证"></a>
 
 <details>
 <summary><strong>Windows 隔离验证步骤</strong></summary>
