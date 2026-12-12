@@ -1,6 +1,24 @@
-# 绿洲慧写 DSH 专业工作台预研
+# DSH 专业工作台 · 早期原型
 
-当前代码已完成第三周本地专业闭环：在不替换 DSH 左栏、中栏和原生详情能力的前提下，为技术研发辅助与中国发明专利撰写提供按 Workspace 隔离、可跨 Host 重启恢复的多页右栏，并支持 schema 表单、材料元数据、确定性 local-mock、结果预览、人工审核和 no-overwrite 安全写回。
+在桌面右栏登记材料、预览结果，再由人确认是否写入新文件。这份原型可用来研究不同工作区如何分别保存任务，以及重启后如何接着处理。
+
+**[查看后续的 DSH-Oasis 桌面插件](https://github.com/Tina-patentpro/DSH-Oasis)** · [浏览早期实现](packages/oasis-professional-service/) · [试写交底材料](https://github.com/Tina-patentpro/oasis-patent-skills/blob/main/docs/inventor-handoff.md)
+
+## 读懂一次本地操作
+
+1. **登记**　选择研发辅助或发明专利撰写，填写表单并登记当前工作区内的普通文件。系统计算文件摘要，保存元数据。
+2. **预览**　`local-mock` 只重组表单和材料元数据，不使用文件正文，也不向外部模型发送任务。
+3. **审核**　专利事实尚未确认时，审核和写回会受阻。通过后先看写入预览，再确认创建新文件，原文件保留。
+4. **复查**　切换工作区或重启 Host 后，检查页面、运行快照与审核记录是否仍属于原工作区。
+
+## 适用范围
+
+[第三周本地验证](docs/第三周-本地闭环验证报告.md) · [审计报告](docs/第三周-全面审计报告.md)
+
+这些记录只覆盖当时的 DSH `0.1.1-rc.2` 隔离回环环境，状态为 `externalSystems: not-invoked`。真实模型、Dify、收费服务、其他版本和专业内容质量需要另行验证。
+
+<details>
+<summary><strong>源码组成与右栏行为</strong></summary>
 
 ## 当前组成
 
@@ -26,6 +44,11 @@
 - 材料只能登记当前 Workspace 内的普通文件；Host 在本机流式读取字节计算 SHA-256，但不提取、不持久化正文，也不把正文用于本周 local-mock。
 - local-mock 只确定性重组表单和材料元数据，不调用外部专业服务；专利未确认事实会阻断审核/写回。写回先预演、后确认，只创建新文件且默认 no-overwrite。
 
+</details>
+
+<details>
+<summary><strong>静态检查和包验证</strong></summary>
+
 ## 静态与包验证
 
 ```cmd
@@ -38,6 +61,19 @@ node --test tests\scripts\*.test.mjs tests\skills\*.test.mjs
 
 `verify-deps-before-run=false`只关闭 pnpm 11 在执行脚本前的隐式重装；显式的 frozen install 仍然必须先成功。依赖升级必须单独执行并审查锁文件。
 
+## 静态包检查边界
+
+`scripts\audit-week3-closure.mjs` 虽保留历史文件名，但职责仅是检查实际 tarball 的文件 allowlist、秘密和个人路径特征、测试夹具泄漏、浏览器持久化 API、网络监听、递归删除及安装 lifecycle。报告固定声明 `scope: STATIC_PACKAGE_ONLY`、`semanticProof: false`，结果只使用 `CLEAN/FINDINGS`。
+
+该工具不证明路径和并发语义、Domain 持久化一致性、DSH Host/浏览器行为，也不证明技术、专利或法律专业质量；不得把静态 `CLEAN` 当作 Week 3 或产品总体验收结论。
+
+</details>
+
+<details>
+<summary><strong>Windows 隔离验证步骤</strong></summary>
+
+先检查脚本中的本机目录和浏览器路径是否适用。请勿直接使用日常工作配置。
+
 ## 一键隔离 Host 与浏览器验证
 
 ```cmd
@@ -47,9 +83,9 @@ node scripts\verify-week2-persistence.mjs
 node scripts\verify-week3-local-loop.mjs
 ```
 
-验证器只接受本机 loopback Host，各自使用 `%TEMP%\oasis-dsh-*` 新 Profile。Week 1/2/3 三个验证器默认都对真实 `C:\Users\TinaD\.dsh` **整棵树**建立前后基线；统一使用 `lstat` 识别链接、用 `readlink` 记录链接目标文本及其 SHA-256，并且不跟随链接目标。任何前后行级差异都使验证失败。验证成功后还会确认安全边界再清理临时根。浏览器路径必须解析为真实普通文件；不得在命令、日志或文档中写 API Key。
+验证器只接受本机 loopback Host，各自使用 `%TEMP%\oasis-dsh-*` 新 Profile。Week 1/2/3 三个验证器会对预设的真实 DSH 配置目录 **整棵树**建立前后基线；统一使用 `lstat` 识别链接、用 `readlink` 记录链接目标文本及其 SHA-256，并且不跟随链接目标。任何前后行级差异都使验证失败。验证成功后还会确认安全边界再清理临时根。浏览器路径必须解析为真实普通文件；不得在命令、日志或文档中写 API Key。
 
-手工检查隔离路径时可使用：
+手工检查隔离路径时可使用下列命令。
 
 ```cmd
 scripts\dsh-isolated.cmd --print-home
@@ -60,18 +96,10 @@ scripts\dsh-isolated.cmd --home C:\path\to\new-temp-home --profile web --dump-co
 
 `--dump-config`会准备 Profile 文件，不是对真实 Profile 的纯读取操作。
 
-## 静态包检查边界
+</details>
 
-`scripts\audit-week3-closure.mjs` 虽保留历史文件名，但职责仅是检查实际 tarball 的文件 allowlist、秘密和个人路径特征、测试夹具泄漏、浏览器持久化 API、网络监听、递归删除及安装 lifecycle。报告固定声明 `scope: STATIC_PACKAGE_ONLY`、`semanticProof: false`，结果只使用 `CLEAN/FINDINGS`。
+---
 
-该工具不证明路径和并发语义、Domain 持久化一致性、DSH Host/浏览器行为，也不证明技术、专利或法律专业质量；不得把静态 `CLEAN` 当作 Week 3 或产品总体验收结论。
+[绿洲慧写主页](https://github.com/Tina-patentpro) · [发明人练习](https://github.com/Tina-patentpro/oasis-patent-skills/blob/main/docs/inventor-handoff.md) · [反馈问题](https://github.com/Tina-patentpro/oasis-dsh-professional-workbench/issues) · [许可](LICENSE) · [NOTICE](NOTICE)
 
-## 当前边界
-
-Dify 和收费系统是既有稳定外部能力，不在本仓库内开发或重新验收。第三周实现、审计和最终本地闭环证据位于：
-
-- `D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\第三周-本地闭环验证报告.md`
-- `D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\第三周-全面审计报告.md`
-- `D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\week3-implementation-2026-08-26\task9`
-
-当前状态工具报告 `week-3 / local-professional-loop / externalSystems: not-invoked`。这些结论只适用于当前本机 DSH `0.1.1-rc.2` 的隔离 loopback 环境，不代表生产部署、真实用户 Profile、真实模型、专业内容正确性、未来 DSH 版本或其他 Windows 机器。
+公开反馈请只用虚构材料。不要上传未公开发明、客户文件、凭据或含个人信息的日志。
