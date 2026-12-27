@@ -2,7 +2,7 @@ TAP version 13
 # node:internal/modules/esm/resolve:274
 #     throw new ERR_MODULE_NOT_FOUND(
 #           ^
-# Error [ERR_MODULE_NOT_FOUND]: Cannot find module 'D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service\\src\\client\\workbench-model.js' imported from D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service\\test\\workbench-model.test.mjs
+# Error [ERR_MODULE_NOT_FOUND]: Cannot find module '%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service\\src\\client\\workbench-model.js' imported from %OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service\\test\\workbench-model.test.mjs
 #     at finalizeResolution (node:internal/modules/esm/resolve:274:11)
 #     at moduleResolve (node:internal/modules/esm/resolve:859:10)
 #     at defaultResolve (node:internal/modules/esm/resolve:983:11)
@@ -11,7 +11,7 @@ TAP version 13
 #     at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:308:38)
 #     at ModuleJob._link (node:internal/modules/esm/module_job:183:49) {
 #   code: 'ERR_MODULE_NOT_FOUND',
-#   url: 'file:///D:/OneDrive/4%E3%80%81%E8%91%A3%E5%A8%A3%E7%9B%B8%E5%85%B3/9%E3%80%81%E7%BB%BF%E6%B4%B2%E6%85%A7%E5%86%994.0%E9%A2%84%E7%A0%94/packages/oasis-professional-service/src/client/workbench-model.js'
+#   url: 'file:///D:/SYNC_ROOT/9%E3%80%81%E7%BB%BF%E6%B4%B2%E6%85%A7%E5%86%994.0%E9%A2%84%E7%A0%94/packages/oasis-professional-service/src/client/workbench-model.js'
 # }
 # Node.js v22.19.0
 # Subtest: test\\workbench-model.test.mjs
@@ -19,7 +19,7 @@ not ok 1 - test\\workbench-model.test.mjs
   ---
   duration_ms: 72.3934
   type: 'test'
-  location: 'D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service\\test\\workbench-model.test.mjs:1:1'
+  location: '%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service\\test\\workbench-model.test.mjs:1:1'
   failureType: 'testCodeFailure'
   exitCode: 1
   signal: ~
@@ -31,7 +31,7 @@ not ok 2 - never saves the default state before hydration, then applies the queu
   ---
   duration_ms: 3.2341
   type: 'test'
-  location: 'D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service\\test\\workbench-persistence.test.mjs:49:1'
+  location: '%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service\\test\\workbench-persistence.test.mjs:49:1'
   failureType: 'testCodeFailure'
   error: |-
     Expected values to be strictly equal:
@@ -45,7 +45,7 @@ not ok 2 - never saves the default state before hydration, then applies the queu
   expected: 'loading'
   operator: 'strictEqual'
   stack: |-
-    TestContext.<anonymous> (file:///D:/OneDrive/4%E3%80%81%E8%91%A3%E5%A8%A3%E7%9B%B8%E5%85%B3/9%E3%80%81%E7%BB%BF%E6%B4%B2%E6%85%A7%E5%86%994.0%E9%A2%84%E7%A0%94/packages/oasis-professional-service/test/workbench-persistence.test.mjs:66:10)
+    TestContext.<anonymous> (file:///D:/SYNC_ROOT/9%E3%80%81%E7%BB%BF%E6%B4%B2%E6%85%A7%E5%86%994.0%E9%A2%84%E7%A0%94/packages/oasis-professional-service/test/workbench-persistence.test.mjs:66:10)
     Test.runInAsyncScope (node:async_hooks:214:14)
     Test.run (node:internal/test_runner/test:1047:25)
     Test.start (node:internal/test_runner/test:944:17)
@@ -56,13 +56,13 @@ not ok 3 - hydrates persisted pages without issuing a replacement
   ---
   duration_ms: 0.2628
   type: 'test'
-  location: 'D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service\\test\\workbench-persistence.test.mjs:82:1'
+  location: '%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service\\test\\workbench-persistence.test.mjs:82:1'
   failureType: 'testCodeFailure'
   error: 'store.hydrateWorkspace is not a function'
   code: 'ERR_TEST_FAILURE'
   name: 'TypeError'
   stack: |-
-    TestContext.<anonymous> (file:///D:/OneDrive/4%E3%80%81%E8%91%A3%E5%A8%A3%E7%9B%B8%E5%85%B3/9%E3%80%81%E7%BB%BF%E6%B4%B2%E6%85%A7%E5%86%994.0%E9%A2%84%E7%A0%94/packages/oasis-professional-service/test/workbench-persistence.test.mjs:103:15)
+    TestContext.<anonymous> (file:///D:/SYNC_ROOT/9%E3%80%81%E7%BB%BF%E6%B4%B2%E6%85%A7%E5%86%994.0%E9%A2%84%E7%A0%94/packages/oasis-professional-service/test/workbench-persistence.test.mjs:103:15)
     Test.runInAsyncScope (node:async_hooks:214:14)
     Test.run (node:internal/test_runner/test:1047:25)
     Test.processPendingSubtests (node:internal/test_runner/test:744:18)
@@ -75,13 +75,13 @@ not ok 4 - serializes rapid same-Workspace actions with the revision returned by
   ---
   duration_ms: 0.1816
   type: 'test'
-  location: 'D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service\\test\\workbench-persistence.test.mjs:112:1'
+  location: '%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service\\test\\workbench-persistence.test.mjs:112:1'
   failureType: 'testCodeFailure'
   error: 'store.hydrateWorkspace is not a function'
   code: 'ERR_TEST_FAILURE'
   name: 'TypeError'
   stack: |-
-    TestContext.<anonymous> (file:///D:/OneDrive/4%E3%80%81%E8%91%A3%E5%A8%A3%E7%9B%B8%E5%85%B3/9%E3%80%81%E7%BB%BF%E6%B4%B2%E6%85%A7%E5%86%994.0%E9%A2%84%E7%A0%94/packages/oasis-professional-service/test/workbench-persistence.test.mjs:125:15)
+    TestContext.<anonymous> (file:///D:/SYNC_ROOT/9%E3%80%81%E7%BB%BF%E6%B4%B2%E6%85%A7%E5%86%994.0%E9%A2%84%E7%A0%94/packages/oasis-professional-service/test/workbench-persistence.test.mjs:125:15)
     Test.runInAsyncScope (node:async_hooks:214:14)
     Test.run (node:internal/test_runner/test:1047:25)
     Test.processPendingSubtests (node:internal/test_runner/test:744:18)
@@ -94,13 +94,13 @@ not ok 5 - keeps Workspace save queues independent
   ---
   duration_ms: 0.2415
   type: 'test'
-  location: 'D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service\\test\\workbench-persistence.test.mjs:145:1'
+  location: '%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service\\test\\workbench-persistence.test.mjs:145:1'
   failureType: 'testCodeFailure'
   error: 'store.hydrateWorkspace is not a function'
   code: 'ERR_TEST_FAILURE'
   name: 'TypeError'
   stack: |-
-    TestContext.<anonymous> (file:///D:/OneDrive/4%E3%80%81%E8%91%A3%E5%A8%A3%E7%9B%B8%E5%85%B3/9%E3%80%81%E7%BB%BF%E6%B4%B2%E6%85%A7%E5%86%994.0%E9%A2%84%E7%A0%94/packages/oasis-professional-service/test/workbench-persistence.test.mjs:157:28)
+    TestContext.<anonymous> (file:///D:/SYNC_ROOT/9%E3%80%81%E7%BB%BF%E6%B4%B2%E6%85%A7%E5%86%994.0%E9%A2%84%E7%A0%94/packages/oasis-professional-service/test/workbench-persistence.test.mjs:157:28)
     Test.runInAsyncScope (node:async_hooks:214:14)
     Test.run (node:internal/test_runner/test:1047:25)
     Test.processPendingSubtests (node:internal/test_runner/test:744:18)
@@ -113,13 +113,13 @@ not ok 6 - preserves the local draft on revision conflict and reloads only on ex
   ---
   duration_ms: 0.2793
   type: 'test'
-  location: 'D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service\\test\\workbench-persistence.test.mjs:175:1'
+  location: '%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service\\test\\workbench-persistence.test.mjs:175:1'
   failureType: 'testCodeFailure'
   error: 'store.hydrateWorkspace is not a function'
   code: 'ERR_TEST_FAILURE'
   name: 'TypeError'
   stack: |-
-    TestContext.<anonymous> (file:///D:/OneDrive/4%E3%80%81%E8%91%A3%E5%A8%A3%E7%9B%B8%E5%85%B3/9%E3%80%81%E7%BB%BF%E6%B4%B2%E6%85%A7%E5%86%994.0%E9%A2%84%E7%A0%94/packages/oasis-professional-service/test/workbench-persistence.test.mjs:189:15)
+    TestContext.<anonymous> (file:///D:/SYNC_ROOT/9%E3%80%81%E7%BB%BF%E6%B4%B2%E6%85%A7%E5%86%994.0%E9%A2%84%E7%A0%94/packages/oasis-professional-service/test/workbench-persistence.test.mjs:189:15)
     Test.runInAsyncScope (node:async_hooks:214:14)
     Test.run (node:internal/test_runner/test:1047:25)
     Test.processPendingSubtests (node:internal/test_runner/test:744:18)
@@ -132,13 +132,13 @@ not ok 7 - shows transport failure without discarding the unsaved draft
   ---
   duration_ms: 0.2014
   type: 'test'
-  location: 'D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service\\test\\workbench-persistence.test.mjs:205:1'
+  location: '%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service\\test\\workbench-persistence.test.mjs:205:1'
   failureType: 'testCodeFailure'
   error: 'store.hydrateWorkspace is not a function'
   code: 'ERR_TEST_FAILURE'
   name: 'TypeError'
   stack: |-
-    TestContext.<anonymous> (file:///D:/OneDrive/4%E3%80%81%E8%91%A3%E5%A8%A3%E7%9B%B8%E5%85%B3/9%E3%80%81%E7%BB%BF%E6%B4%B2%E6%85%A7%E5%86%994.0%E9%A2%84%E7%A0%94/packages/oasis-professional-service/test/workbench-persistence.test.mjs:211:15)
+    TestContext.<anonymous> (file:///D:/SYNC_ROOT/9%E3%80%81%E7%BB%BF%E6%B4%B2%E6%85%A7%E5%86%994.0%E9%A2%84%E7%A0%94/packages/oasis-professional-service/test/workbench-persistence.test.mjs:211:15)
     Test.runInAsyncScope (node:async_hooks:214:14)
     Test.run (node:internal/test_runner/test:1047:25)
     Test.processPendingSubtests (node:internal/test_runner/test:744:18)
@@ -149,7 +149,7 @@ not ok 7 - shows transport failure without discarding the unsaved draft
 # node:internal/modules/esm/resolve:274
 #     throw new ERR_MODULE_NOT_FOUND(
 #           ^
-# Error [ERR_MODULE_NOT_FOUND]: Cannot find module 'D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service\\src\\client\\workbench-remote.js' imported from D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service\\test\\workbench-remote.test.mjs
+# Error [ERR_MODULE_NOT_FOUND]: Cannot find module '%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service\\src\\client\\workbench-remote.js' imported from %OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service\\test\\workbench-remote.test.mjs
 #     at finalizeResolution (node:internal/modules/esm/resolve:274:11)
 #     at moduleResolve (node:internal/modules/esm/resolve:859:10)
 #     at defaultResolve (node:internal/modules/esm/resolve:983:11)
@@ -158,7 +158,7 @@ not ok 7 - shows transport failure without discarding the unsaved draft
 #     at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:308:38)
 #     at ModuleJob._link (node:internal/modules/esm/module_job:183:49) {
 #   code: 'ERR_MODULE_NOT_FOUND',
-#   url: 'file:///D:/OneDrive/4%E3%80%81%E8%91%A3%E5%A8%A3%E7%9B%B8%E5%85%B3/9%E3%80%81%E7%BB%BF%E6%B4%B2%E6%85%A7%E5%86%994.0%E9%A2%84%E7%A0%94/packages/oasis-professional-service/src/client/workbench-remote.js'
+#   url: 'file:///D:/SYNC_ROOT/9%E3%80%81%E7%BB%BF%E6%B4%B2%E6%85%A7%E5%86%994.0%E9%A2%84%E7%A0%94/packages/oasis-professional-service/src/client/workbench-remote.js'
 # }
 # Node.js v22.19.0
 # Subtest: test\\workbench-remote.test.mjs
@@ -166,7 +166,7 @@ not ok 3 - test\\workbench-remote.test.mjs
   ---
   duration_ms: 60.499
   type: 'test'
-  location: 'D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service\\test\\workbench-remote.test.mjs:1:1'
+  location: '%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service\\test\\workbench-remote.test.mjs:1:1'
   failureType: 'testCodeFailure'
   exitCode: 1
   signal: ~

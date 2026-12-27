@@ -1,12 +1,12 @@
  Volume in drive C is Windows-SSD
  Volume Serial Number is 7EBF-E2CE
 
- Directory of C:\Users\TinaD\AppData\Local\Temp
+ Directory of %USERPROFILE%\AppData\Local\Temp
 
 File Not Found
  Volume in drive C is Windows-SSD
 File Not Found
  Volume Serial Number is 7EBF-E2CE
 
- Directory of C:\Users\TinaD\AppData\Local\Temp
+ Directory of %USERPROFILE%\AppData\Local\Temp
 

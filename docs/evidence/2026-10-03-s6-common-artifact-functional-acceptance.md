@@ -8,7 +8,7 @@
 
 ## 目标
 
-- 原开发副本：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913
+- 原开发副本：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913
 - Workspace：5967c480-f400-4083-b650-9176dade70d1（workspace-a）。
 - 任务：98d68e38-3dc7-4060-9187-922a35d11b4a。
 - Fast run / 版本：847bc50d-0995-40ed-9e83-529c1148051e / 2。
@@ -30,7 +30,7 @@ PowerShell 文件只读复核（shell=powershell.exe，login=false），成功�
 
 - review.status=approved，updatedAt=2026-10-03T13:20:08.563Z；磁盘持久化已核实，不宣称本次做过重启恢复演练。
 - writeback-c1ee49b0-cad7-4fc9-a1d8-f58ba408a2cc，relativeDirectory="."，committedAt=2026-10-03T13:21:49.497Z。
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913\workspace-a\权利要求书_20260928-103146_v2_OIW.md：2257 字节，SHA256=34fc83617cc031cb4a0a91f8f61873a6d593f0a358d14b812603fd9f9ee4802b，与原固定产物和回写清单相同。
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913\workspace-a\权利要求书_20260928-103146_v2_OIW.md：2257 字节，SHA256=34fc83617cc031cb4a0a91f8f61873a6d593f0a358d14b812603fd9f9ee4802b，与原固定产物和回写清单相同。
 - 同目录 权利要求书_20260928-103146_v2_OIW.oasis.json：1478 字节，SHA256=1a7b0a99bbca77fa5dad653f3a816200f8915863df8e1e7c4f47ccf7bef9bbaf，与清单相同。
 - 旧合成 run-eee145b8-cfc6-4ba9-ae7f-dab069fb688d 仍 approved（原 2026-09-14 审核时间），原 writeback 路径保持；旧 Markdown 和 oasis.json 的实测哈希均与原清单 MATCH。
 - 当前任务 runCount=2、remoteExecutionCount=1；本次没有新增生成、上传、收费调用或重试，没有更改正文。

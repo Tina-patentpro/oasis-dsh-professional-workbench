@@ -10,7 +10,7 @@
 
 ## 本批变更
 
-文件根：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service
+文件根：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service
 
 - src/claims-api-document.js：空可选字段从 API inputs 省略，不发送空 User_input/drawings_explain_TD，不补“无”等默认值。非空字段原文及既有独立标题保持；TXT 仍原文 UTF-8，不拆造章节。
 - 映射版本更新为 claims-document-2，准备哈希随映射版本变化；即使可选字段齐全、映射值恰好不变，也拒绝客户端继续使用旧版准备哈希。没有迁移、重算或覆盖历史记录。
@@ -19,14 +19,14 @@
 
 ## 新鲜验证
 
-执行器 cmd.exe，复用 D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\run-promotion-check.py 与既有隔离测试依赖。
+执行器 cmd.exe，复用 %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\run-promotion-check.py 与既有隔离测试依赖。
 
-日志根：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\source-promotion-20260915
+日志根：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\source-promotion-20260915
 
 - 红灯 check-1789878066430553700：30 项中 6 失败，退出 1；旧映射仍发空字段，旧准备仍越过哈希检查进入禁止的运行时边界。
 - 绿灯 check-1789878092493943100：116/116，退出 0。命令为 `python .dsh-test\run-promotion-check.py --test test/claims-api-document.test.mjs test/claims-api-preparation.test.mjs test/claims-api-preflight.test.mjs test/oasis-api-contract.test.mjs test/oasis-remote-service.test.mjs test/oasis-upload-checkpoints.test.mjs`。
 - 完整 check-1789878093421509900：`python .dsh-test\run-promotion-check.py --npm run verify`，529 通过、0 失败、2 项既有 stage2 路径条件跳过，总 531，退出 0；构建和 pack dry-run 94 项完成。
-- 165 项包输入与隔离测试副本一致，相对前批仅 src/claims-api-document.js 及两项测试变化；依赖/锁文件/构建配置、两份 lib、候选 pin 哈希不变。验证回执：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\s6-minimal-input-20260920\verification.json，退出 0。
+- 165 项包输入与隔离测试副本一致，相对前批仅 src/claims-api-document.js 及两项测试变化；依赖/锁文件/构建配置、两份 lib、候选 pin 哈希不变。验证回执：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\s6-minimal-input-20260920\verification.json，退出 0。
 - 未启动 DSH、安装、读取真实凭据、实际上传/调用、修改日常副本、提交或推送。git diff --check 退出 0（既有换行提示不作为失败）。
 
 下一主项仍是将冻结四字段与文档回执接入既有执行状态机和共同结果；本次确认足以继续该离线实施，不再等待相同语义的重复批准。实际外传/费用及安装 UI 的授权和证据分别处理。

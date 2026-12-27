@@ -4,7 +4,7 @@
 
 状态：**BLOCKED_WAITING_FOR_USER**，原开发副本已安装并重开，现等待本批 Desktop 界面的 Fast 只读核对结果。用户已明确“本轮仅使用fast进行测试”并同意实施，退出后又明确“按此计划开始执行”；安装与启动证据见下方续接记录。没有真实上传、创建生成或费用调用，不据此宣布生产链路或 S6 完成。
 
-计划：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\plans\2026-09-27-fast-project-mapping.md。
+计划：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\plans\2026-09-27-fast-project-mapping.md。
 
 ## 实施合同
 
@@ -18,9 +18,9 @@
 
 Shell：显式 PowerShell executor，login=false；本批前已确认实际进程使用 -NoProfile。私有 Node v24.19.0；不安装或升级依赖。测试使用隔离临时 HOME/Profile、阻断外网 fetch 的既有 guard 和合成传输，不使用真实账户凭据。
 
-构建工作目录：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\source-promotion-20260915\source\packages\oasis-professional-service。
+构建工作目录：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\source-promotion-20260915\source\packages\oasis-professional-service。
 
-本批辅助入口：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\fast-mapping-work.py。
+本批辅助入口：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\fast-mapping-work.py。
 
 | 检查 | 结果 |
 |---|---|
@@ -34,7 +34,7 @@ Shell：显式 PowerShell executor，login=false；本批前已确认实际进�
 | npm pack --dry-run --json --ignore-scripts --offline | 109项，退出0；包含新增发行合同模块 |
 | 验证后源码/测试/生成lib | 主仓库与固定构建193项一致，无删除；相较本批基线仅10项变化 |
 
-完整构建/测试/包清单日志：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\fast-mapping-20260927\verify-1790472950264978700.log。
+完整构建/测试/包清单日志：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\fast-mapping-20260927\verify-1790472950264978700.log。
 逐命令和退出码：同目录 verify-1790472950264978700.json。
 候选逐文件哈希：同目录 verified-1790472950264978700.json。
 两项跳过仍为旧隔离 Home 路径条件相关测试，不改称已执行安装验收。
@@ -62,9 +62,9 @@ Shell：显式 PowerShell executor，login=false；本批前已确认实际进�
 
 从“插件开发3阶段”恢复时，最后完成步骤为 `deploy backup`，不是安装。2026-09-27 10:07:45 +08:00 只读核验退出0：13,698个备份文件及对应原文件均匹配 checkpoint，两项日常控制文件未变；本批安装证据目录为空，打包目录不存在，原开发进程为0；主源码与固定构建各193项及文件集合匹配已验证候选。复用这份有效备份，不重复备份、不覆盖既有证据。
 
-用户随后明确“按此计划开始执行”。Shell 为显式 PowerShell executor（login=false / -NoProfile）；Python 为 C:\Users\TinaD\AppData\Local\Python\pythoncore-3.14-64\python.exe，开发私有 Node 为 v24.19.0。沿用既有 fast-mapping-install.py 和 fast-mapping-post.py，不修改源码、依赖版本、启动器、账户设置或业务数据，不新增运行环境。
+用户随后明确“按此计划开始执行”。Shell 为显式 PowerShell executor（login=false / -NoProfile）；Python 为 %USERPROFILE%\AppData\Local\Python\pythoncore-3.14-64\python.exe，开发私有 Node 为 v24.19.0。沿用既有 fast-mapping-install.py 和 fast-mapping-post.py，不修改源码、依赖版本、启动器、账户设置或业务数据，不新增运行环境。
 
-执行入口：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\fast-mapping-install.py。
+执行入口：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\fast-mapping-install.py。
 
 | 操作 | 新鲜结果 |
 |---|---|
@@ -79,7 +79,7 @@ Shell：显式 PowerShell executor，login=false；本批前已确认实际进�
 
 本次启动run：8d0ba294-edb1-4dd1-9b35-16a56af94f90；2026-09-27T02:16:24.424Z开始，02:16:32.468Z完成。启动记录新于本批准入，不用历史healthy代替，也不将renderer健康等同业务界面验收。
 
-原始命令/安装日志、逐文件清单、准入及postcheck.json：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913\evidence\fast-mapping-20260927。
+原始命令/安装日志、逐文件清单、准入及postcheck.json：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913\evidence\fast-mapping-20260927。
 
 安装日志有peer dependency警告；未扩展安装或升级来处理，其他依赖/锁记录保持的核验已通过，不将警告视为新故障或宣称已消除。两项日常控制文件仅证明本次窗口哈希未变，不扩大为整个日常Profile保全审计；09-23历史设置变化归因仍未解决。
 
@@ -95,4 +95,4 @@ Shell：显式 PowerShell executor，login=false；本批前已确认实际进�
 
 当前仍为BLOCKED_WAITING_FOR_USER：已请求用户在原开发Desktop打开开发者工具Network，筛选oasis-workbench，仅再做一次只读核对，回传失败请求名称及result.error.code。不要回传请求头、Cookie、Authorization或整份响应，不确认上传/生成。若开发者工具不可用先回报，不绕过Desktop凭据或猜测错误后修改代码；本轮尚未针对该错误更改实现或重装。
 
-后续已收到prepare-api的REMOTE_ACCOUNT_UNVERIFIED截图，并获用户批准账户身份兼容修正；源码及离线验证完成，等待保存退出后限定安装。上段“待错误码/尚未改实现”仅为历史状态，最新记录：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\2026-09-27-account-identity-repair.md。旧Fast启动证据不代替新候选安装或实际业务核对。
+后续已收到prepare-api的REMOTE_ACCOUNT_UNVERIFIED截图，并获用户批准账户身份兼容修正；源码及离线验证完成，等待保存退出后限定安装。上段“待错误码/尚未改实现”仅为历史状态，最新记录：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\2026-09-27-account-identity-repair.md。旧Fast启动证据不代替新候选安装或实际业务核对。

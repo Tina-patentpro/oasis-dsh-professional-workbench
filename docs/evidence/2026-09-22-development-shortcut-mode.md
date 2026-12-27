@@ -6,13 +6,13 @@
 
 用户两张截图确认旧启用选框/绑定区域已移除，导入弹窗在应用内打开，但账户输入禁用。只读核对 `launch-1790082228258.json` 的 PID37460 与当时运行进程一致，其 mode 为 synthetic。现有开发快捷方式调用无参数 `start-development.cmd`，该入口默认注入 OASIS_UNIFIED_FIXTURE=1，账户服务按设计禁用；上一轮带参数重开未同步快捷方式。
 
-用户明确同意修正，并随后确认开发副本退出。目标只修改现有 C:\Users\TinaD\Desktop\DSH 开发测试.lnk 的 Arguments，使其调用原脚本并附带 --s6-ui-check；不改原脚本默认合成入口、插件代码、日常图标/安装或账户配置。不新增环境或第二个图标。
+用户明确同意修正，并随后确认开发副本退出。目标只修改现有 %USERPROFILE%\Desktop\DSH 开发测试.lnk 的 Arguments，使其调用原脚本并附带 --s6-ui-check；不改原脚本默认合成入口、插件代码、日常图标/安装或账户配置。不新增环境或第二个图标。
 
 ## 执行与证据
 
 执行器为显式 PowerShell/既有 Python；使用项目 DSH Skill、executing-plans 和 verification-before-completion。单代理核对，未声称独立审核。
 
-证据目录：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913\evidence\s6-shortcut-20260922
+证据目录：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913\evidence\s6-shortcut-20260922
 
 - `baseline.json`、`development-shortcut-before.lnk`、`admission-before.json`：退出态备份原图标与准入，18项保护文件哈希，包括当前业务存储/项目文件、原启动器/脚本/pins、原生设置和日常控制文件。
 - `red.json`：修改前图标未满足带参数合同。`fix-*.json`/`verify-*.json`：修改后参数满足合同，TargetPath、WorkingDirectory、IconLocation、Description、WindowStyle、Hotkey均保持。相关命令退出0。

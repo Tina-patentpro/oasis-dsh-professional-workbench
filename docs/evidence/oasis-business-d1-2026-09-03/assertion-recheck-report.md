@@ -4,13 +4,13 @@
 
 ## 本轮改动
 
-用户批准仅更新既有断言并复验。仅修改 D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\test\client-panel-contract.test.mjs 第 104 行，将精确注入列表更新为 settingsScope/remote 与 betterSidebar；未删除或放宽断言，其余注册/卸载检查保留。
+用户批准仅更新既有断言并复验。仅修改 %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\test\client-panel-contract.test.mjs 第 104 行，将精确注入列表更新为 settingsScope/remote 与 betterSidebar；未删除或放宽断言，其余注册/卸载检查保留。
 
 ## 验证结果
 
 - 定向命令：C:\Program Files\nodejs\node.exe --test test/oasis-connection-settings.test.mjs test/oasis-connection-settings-ui.test.mjs test/oasis-runtime-config.test.mjs test/client-panel-contract.test.mjs test/panel-local-loop-ui.test.mjs test/workbench-store.test.mjs；exit=0，67/67 通过，0 跳过。
-- 包命令：pnpm --config.verify-deps-before-run=false --config.cache=D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研/docs/evidence/oasis-business-d1-2026-09-03/npm-cache run verify。构建成功，包测试 284/284 通过，0 跳过；组合命令在 npm pack 默认缓存目录 mkdir 权限处退出 -4048（EPERM），不可记为整条 verify exit=0。pnpm 的 cache 参数未传递为 npm 子进程的缓存目录。
-- 只复跑失败的打包步骤：npm pack --dry-run --json --cache D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研/docs/evidence/oasis-business-d1-2026-09-03/npm-cache；exit=0，清单 45 项，包含新增配置模块。未生成正式发布包，也未安装/发布。没有修改全局 npm 配置或权限，没有再次构建或跑测试。
+- 包命令：pnpm --config.verify-deps-before-run=false --config.cache=%OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研/docs/evidence/oasis-business-d1-2026-09-03/npm-cache run verify。构建成功，包测试 284/284 通过，0 跳过；组合命令在 npm pack 默认缓存目录 mkdir 权限处退出 -4048（EPERM），不可记为整条 verify exit=0。pnpm 的 cache 参数未传递为 npm 子进程的缓存目录。
+- 只复跑失败的打包步骤：npm pack --dry-run --json --cache %OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研/docs/evidence/oasis-business-d1-2026-09-03/npm-cache；exit=0，清单 45 项，包含新增配置模块。未生成正式发布包，也未安装/发布。没有修改全局 npm 配置或权限，没有再次构建或跑测试。
 - git diff --check -- packages/oasis-professional-service/test/client-panel-contract.test.mjs：exit=0。全库历史构建文件尾随空白不是本次修改范围。
 - 工具：Node v22.19.0，pnpm 11.25.0。
 

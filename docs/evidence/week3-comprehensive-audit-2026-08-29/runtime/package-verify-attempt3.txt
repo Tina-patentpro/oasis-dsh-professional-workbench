@@ -1,6 +1,6 @@
 $ tsdown --config tsdown.config.mjs && node --test test/*.test.mjs && npm pack --dry-run --json
 ℹ tsdown v0.22.14 powered by rolldown v1.2.5
-ℹ config file: C:\Users\TinaD\.codex\visualizations\2026\08\21\01a026ba-0115-7760-a697-cde3f3e68624\week3-comprehensive-audit-workspace-2026-08-29\packages\oasis-professional-service\tsdown.config.mjs 
+ℹ config file: %USERPROFILE%\.codex\visualizations\2026\08\21\01a026ba-0115-7760-a697-cde3f3e68624\week3-comprehensive-audit-workspace-2026-08-29\packages\oasis-professional-service\tsdown.config.mjs 
 ℹ [oasis-professional-service/client] entry: src/client.js
 ℹ [oasis-professional-service/client] target: es2022
 ℹ Build start

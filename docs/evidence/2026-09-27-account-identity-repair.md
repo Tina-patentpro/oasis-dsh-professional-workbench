@@ -6,7 +6,7 @@ BLOCKED_WAITING_FOR_USER：用户确认“已退出”后，本候选已备份�
 
 ## 故障证据与修正边界
 
-用户 Network 截图显示 prepare-api 返回 REMOTE_ACCOUNT_UNVERIFIED，message 为 Oasis authenticated account identity is unavailable。截图：C:\Users\TinaD\AppData\Local\Temp\codex-clipboard-cabe2ce2-e04c-4e70-93e9-50b74024c4d9.png。
+用户 Network 截图显示 prepare-api 返回 REMOTE_ACCOUNT_UNVERIFIED，message 为 Oasis authenticated account identity is unavailable。截图：%USERPROFILE%\AppData\Local\Temp\codex-clipboard-cabe2ce2-e04c-4e70-93e9-50b74024c4d9.png。
 
 网站现有用户详情归一化允许详情缺少 id 时使用登录身份；插件原逻辑只接受详情自带数字 id。尚未获取本次上游原始详情，不能声称线上响应已确定缺字段而不是字段类型异常。本修正覆盖已证实的兼容缺口，实际故障解除仍须安装后只读核对。
 
@@ -18,7 +18,7 @@ BLOCKED_WAITING_FOR_USER：用户确认“已退出”后，本候选已备份�
 
 ## 新鲜验证
 
-显式 shell：C:\Users\TinaD\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\powershell\pwsh.exe，login=false / -NoProfile。执行入口：C:\Users\TinaD\AppData\Local\Python\pythoncore-3.14-64\python.exe 调用 D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\account-identity-work.py。
+显式 shell：%USERPROFILE%\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\powershell\pwsh.exe，login=false / -NoProfile。执行入口：%USERPROFILE%\AppData\Local\Python\pythoncore-3.14-64\python.exe 调用 %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\account-identity-work.py。
 
 | 步骤 | 结果 |
 |---|---|
@@ -32,7 +32,7 @@ BLOCKED_WAITING_FOR_USER：用户确认“已退出”后，本候选已备份�
 
 实际 apply(ctx) → RPC 测试用合成认证详情缺ID，验证核对与预览成功、无上传/创建及无新remoteExecution；另有合成Fast全链路共同结果回归。两者均为离线模拟，不是生产调用。验证使用既有网络阻断器与隔离临时HOME，不读取真实账户。
 
-原始记录目录：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\account-identity-20260927。
+原始记录目录：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\account-identity-20260927。
 
 - 红灯：test-1790505012301288700.log
 - 绿灯：test-1790505090839412200.log
@@ -50,7 +50,7 @@ BLOCKED_WAITING_FOR_USER：用户确认“已退出”后，本候选已备份�
 
 ## 用户退出后安装与启动
 
-用户明确回复“已退出”。沿用已检查的限定安装与启动脚本，仅为本批指定新的backup/delivery/evidence目录及已验证候选清单；入口为 D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\account-identity-install.py 与 account-identity-post.py。未另建运行环境、未改业务源码或重新运行未变化的全量测试。
+用户明确回复“已退出”。沿用已检查的限定安装与启动脚本，仅为本批指定新的backup/delivery/evidence目录及已验证候选清单；入口为 %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\account-identity-install.py 与 account-identity-post.py。未另建运行环境、未改业务源码或重新运行未变化的全量测试。
 
 | 操作 | 新鲜结果 |
 |---|---|
@@ -64,8 +64,8 @@ BLOCKED_WAITING_FOR_USER：用户确认“已退出”后，本候选已备份�
 
 新鲜启动run：d9bc052c-4e42-4fe9-b282-51e5496607fa，2026-09-27T11:09:01.199Z开始，11:09:05.356Z完成。端口本次为43121，不沿用上一运行43120。renderer healthy只证明启动，不替代专业API业务验收。
 
-安装证据目录：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913\evidence\account-identity-20260927。
+安装证据目录：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913\evidence\account-identity-20260927。
 
-备份目录：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913\backups\account-identity-before-20260927。
+备份目录：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913\backups\account-identity-before-20260927。
 
 安装日志仍有peer dependency警告；未扩大为依赖升级或额外安装，其他依赖保持核验已通过。两项日常控制文件只证明本次安装窗口未变，不扩大为日常全部文件审计；09-23历史变化归因仍未解决。未自动请求真实Fast核对、上传或生成。单代理保全自审，不称独立审查。

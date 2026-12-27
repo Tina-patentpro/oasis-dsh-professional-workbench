@@ -2,7 +2,7 @@
 
 ## 隔离与安装
 
-- 新建DSH_HOME：`C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week1-audit-20260823`。
+- 新建DSH_HOME：`%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week1-audit-20260823`。
 - 初始化输出明确指向该目录，见`isolated-init.txt`。
 - 本地link安装退出0，见`isolated-plugin-add.txt`。
 - 隔离Profile manifest包含`@deepseek-ai/dsh-base`、`@deepseek-ai/dsh-web-app`和`oasis-professional-service`，见`isolated-profile-package.json`。

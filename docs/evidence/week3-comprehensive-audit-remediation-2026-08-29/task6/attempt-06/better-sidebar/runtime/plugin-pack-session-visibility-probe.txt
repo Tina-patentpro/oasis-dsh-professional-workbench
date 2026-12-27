@@ -5,4 +5,4 @@ package.json
 README.md
 src/index.js
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-dm5Wus\tarballs\oasis-session-visibility-probe-0.0.0.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-dm5Wus\tarballs\oasis-session-visibility-probe-0.0.0.tgz

@@ -19,7 +19,7 @@
 
 ## 新鲜验证
 
-Shell：cmd.exe。工作目录：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研。
+Shell：cmd.exe。工作目录：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研。
 
 | 命令 | 实际结果 |
 |---|---|
@@ -40,7 +40,7 @@ Shell：cmd.exe。工作目录：D:\OneDrive\4、董娣相关\9、绿洲慧写4.
 复用固定隔离包内真正的 LlmRuntime、BlockAssembler、SessionStore、JSONL 持久化及日志导出函数；提供方是内存离线样本，测试禁止 fetch，不启动真实 Profile 或 Desktop。
 
 本次输出目录：
-D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\stage4a-native-llm\run-dsUIjo
+%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\stage4a-native-llm\run-dsUIjo
 
 - 原生成功流、产品适配器成功流与原 prepared 代次对照共 3 次；结果文字一致。
 - 原生错误对照保留 AUTH 原文及 canary；产品适配器错误只返回 MODEL_UNAVAILABLE，合计 2 次离线错误调用。

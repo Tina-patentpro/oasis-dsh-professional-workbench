@@ -10,7 +10,7 @@ not ok 2 - technical mock is deterministic, warning-only, eight-section Markdown
   ---
   duration_ms: 3.3463
   type: 'test'
-  location: 'D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service\\test\\local-mock-runner.test.mjs:78:1'
+  location: '%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service\\test\\local-mock-runner.test.mjs:78:1'
   failureType: 'testCodeFailure'
   error: |-
     The input did not match the regular expression /哈希在本机通过流式读取计算，正文未提取、未持久化且未用于生成/. Input:
@@ -191,7 +191,7 @@ not ok 2 - technical mock is deterministic, warning-only, eight-section Markdown
     
   operator: 'match'
   stack: |-
-    TestContext.<anonymous> (file:///D:/OneDrive/4%E3%80%81%E8%91%A3%E5%A8%A3%E7%9B%B8%E5%85%B3/9%E3%80%81%E7%BB%BF%E6%B4%B2%E6%85%A7%E5%86%994.0%E9%A2%84%E7%A0%94/packages/oasis-professional-service/test/local-mock-runner.test.mjs:105:10)
+    TestContext.<anonymous> (file:///D:/SYNC_ROOT/9%E3%80%81%E7%BB%BF%E6%B4%B2%E6%85%A7%E5%86%994.0%E9%A2%84%E7%A0%94/packages/oasis-professional-service/test/local-mock-runner.test.mjs:105:10)
     Test.runInAsyncScope (node:async_hooks:214:14)
     Test.run (node:internal/test_runner/test:1047:25)
     Test.processPendingSubtests (node:internal/test_runner/test:744:18)
@@ -222,7 +222,7 @@ not ok 6 - shows confirmed material metadata without claiming the body was read
   ---
   duration_ms: 1.1036
   type: 'test'
-  location: 'D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service\\test\\panel-local-loop-ui.test.mjs:113:1'
+  location: '%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service\\test\\panel-local-loop-ui.test.mjs:113:1'
   failureType: 'testCodeFailure'
   error: |-
     The input did not match the regular expression /文件在本机流式读取以计算哈希，正文不提取、不持久化且不用于生成/. Input:
@@ -235,7 +235,7 @@ not ok 6 - shows confirmed material metadata without claiming the body was read
   actual: '项目材料 仅登记元数据与哈希，不读取正文。支持 .md。 Workspace 内相对路径 我确认该相对路径属于当前项目，并同意登记文件元数据与 SHA-256。 登记材料 technical.md materials\\technical.md · 128 B · SHA-256 aaaaaaaa… 刷新证据 移除登记  '
   operator: 'match'
   stack: |-
-    TestContext.<anonymous> (file:///D:/OneDrive/4%E3%80%81%E8%91%A3%E5%A8%A3%E7%9B%B8%E5%85%B3/9%E3%80%81%E7%BB%BF%E6%B4%B2%E6%85%A7%E5%86%994.0%E9%A2%84%E7%A0%94/packages/oasis-professional-service/test/panel-local-loop-ui.test.mjs:129:10)
+    TestContext.<anonymous> (file:///D:/SYNC_ROOT/9%E3%80%81%E7%BB%BF%E6%B4%B2%E6%85%A7%E5%86%994.0%E9%A2%84%E7%A0%94/packages/oasis-professional-service/test/panel-local-loop-ui.test.mjs:129:10)
     Test.runInAsyncScope (node:async_hooks:214:14)
     Test.run (node:internal/test_runner/test:1047:25)
     Test.processPendingSubtests (node:internal/test_runner/test:744:18)

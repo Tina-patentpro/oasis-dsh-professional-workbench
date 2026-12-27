@@ -4,7 +4,7 @@
 
 ## 变更与保全
 
-- 执行前重验原主包 157 项快照及 29 项差异双方哈希，退出 0。备份根：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\source-promotion-20260915\backup。
+- 执行前重验原主包 157 项快照及 29 项差异双方哈希，退出 0。备份根：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\source-promotion-20260915\backup。
 - 主包同步 7 个运行源文件、package/lock、通用适配测试；新增其必需的内存 Connection fixture。五个固定候选集成测试未混入主包默认 glob。两处测试改为显式固定 Home，新增构建副本 Home 拒绝断言；生产代码 fixture 白名单原样保留，未扩大权限。
 - 两个新版补丁原样同步，旧版目录保留；更新 AGENTS 与开发 Skill 的固定版本及原生 Tab 合同。
 - 新隔离构建物理复制已固定依赖，链接解析先确认在候选 node_modules 内；不安装新依赖、不改主项目 node_modules。构建 Home/user/cache/temp 全部在新副本内。测试只使用内存替身和已有本地合成测试服务器；未真实模型/API/上传。
@@ -13,18 +13,18 @@
 
 ## 新鲜验证
 
-命令执行器：cmd.exe；以下脚本绝对根均为 D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test。
+命令执行器：cmd.exe；以下脚本绝对根均为 %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test。
 
-- `run-promotion-check.py --test ...`：13 个受影响测试文件，75/75，退出 0。日志：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\source-promotion-20260915\check-1789446993172022700.log。
-- `run-promotion-check.py --npm run verify`：构建、426 测试中的 424 通过 / 2 跳过 / 0 失败、pack dry-run 93 项，退出 0。日志：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\source-promotion-20260915\check-1789447023079861200.log。
-- `replay-promoted-patches.mjs`：主项目补丁对固定输入重放，11 项 Sidebar 输出与当前安装相同，两项 Markdown 输出与当前 ASAR 成员相同，退出 0。清单及每项前后哈希：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\source-promotion-20260915\patch-replay.json。
-- `verify-promotion.py`：源码/构建一致、范围外保全、候选 pin 和启动预检，退出 0。记录：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\source-promotion-20260915\final-verification.json。
+- `run-promotion-check.py --test ...`：13 个受影响测试文件，75/75，退出 0。日志：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\source-promotion-20260915\check-1789446993172022700.log。
+- `run-promotion-check.py --npm run verify`：构建、426 测试中的 424 通过 / 2 跳过 / 0 失败、pack dry-run 93 项，退出 0。日志：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\source-promotion-20260915\check-1789447023079861200.log。
+- `replay-promoted-patches.mjs`：主项目补丁对固定输入重放，11 项 Sidebar 输出与当前安装相同，两项 Markdown 输出与当前 ASAR 成员相同，退出 0。清单及每项前后哈希：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\source-promotion-20260915\patch-replay.json。
+- `verify-promotion.py`：源码/构建一致、范围外保全、候选 pin 和启动预检，退出 0。记录：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\source-promotion-20260915\final-verification.json。
 
 失败记录保留：首次两项固定 Home 测试引用旧 cwd；其后暴露迁入测试缺少 connection-fixture。完整 verify 首次缺构建副本的项目 Skill 及已有合成服务器。分别修正测试定位、补齐必要 fixture、复制已有静态测试输入后通过；未改运行白名单、未伪造 skip 或删除失败日志。
 
 ## 固定候选集成入口与未覆盖项
 
-以下五个用例继续保留在 D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913\source\packages\oasis-professional-service\test：
+以下五个用例继续保留在 %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913\source\packages\oasis-professional-service\test：
 
 1. connection-target.integration.test.mjs
 2. sidebar-target-contract.test.mjs

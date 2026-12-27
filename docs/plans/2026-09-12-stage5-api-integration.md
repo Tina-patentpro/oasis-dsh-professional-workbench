@@ -8,13 +8,13 @@
 
 **基础：** DSH及Desktop内置DSH均0.1.2-rc.1；Desktop2.0.5；Better Sidebar0.18.0；本地flow-2-6/0.2.2保持不变。不调整本地low、16384或重试策略，不升级依赖。
 
-**依据：** D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\plans\2026-09-05-oasis-unified-workbench-implementation-plan.md 第5阶段及最新AGENTS规则。没有openspec目录，使用本计划作为等价范围、合同、证据与停止点记录，不安装工具。
+**依据：** %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\plans\2026-09-05-oasis-unified-workbench-implementation-plan.md 第5阶段及最新AGENTS规则。没有openspec目录，使用本计划作为等价范围、合同、证据与停止点记录，不安装工具。
 
 ## 1. 本轮只读核对
 
 - Git HEAD：680a500505feea9f338d406a48c4484bc49ac3e8；存在阶段4与指引维护未提交变更。以下判断基于当前工作树，不把HEAD当作当前候选全部源码；实施前保留并核对受影响文件差异，不吸收无关修改。
 - 4F/4G已由用户接受可修改基线，按本地来源范围收口；不等于API来源或发行验收已完成。
-- 权威文档：D:\OneDrive\4、董娣相关\3、绿洲慧写3.0\绿洲前端\API接口文档-用户端.md。
+- 权威文档：%OASIS_SYNC_ROOT%\3、绿洲慧写3.0\绿洲前端\API接口文档-用户端.md。
 - 2026-09-12实读SHA256：429357f3e60e39aeaae1c879c475d629633e88f5a1f71975c618c6899768feb1，与项目基线一致。文档自述静态核对边界，不能视为当前非生产服务可用性证明。
 - 本轮未访问业务网络、未读取凭据、未启动Desktop、未执行模型/API请求或代码测试。下面的问题为源码与文档对照结论，不冒充运行复现。
 
@@ -55,8 +55,8 @@
 目标：即使创建返回认证错误，刷新凭据、重复继续或重启恢复也不能重发同一请求。与真实服务字段无关，优先消除已有发送风险。
 
 文件：
-- 修改 D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\oasis-remote-service.js。
-- 扩展 D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\test\oasis-remote-service.test.mjs。
+- 修改 %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\oasis-remote-service.js。
+- 扩展 %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\test\oasis-remote-service.test.mjs。
 - 只有现有持久化合同不能表达保留submittedAt的auth-required时才定向改同包src/workbench-contract.js及相应合同测试，不新增状态框架。
 
 - [ ] 读取当前测试工厂，使用同一替身客户端，createWorkflow记录计数后抛AUTH_REQUIRED；首次continue后保存存储，再调用continue以及用同一repository重建service后continue；修复前确认create计数大于1是失败原因。真实fetch禁止。
@@ -65,7 +65,7 @@
 - [ ] 运行以下定向命令，记录退出码和断言，不在此批运行整包verify或Desktop：
 
 ```bat
-cd /d D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service
+cd /d %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service
 node --test test/oasis-remote-service.test.mjs test/oasis-api-contract.test.mjs test/workbench-remote.test.mjs
 ```
 
@@ -99,7 +99,7 @@ assert.equal(preDispatchCreateCalls, 0)
 
 沿用主计划的src/oasis-generation-adapter.js薄模块：读取已批准固定绑定和同一formValues，调用既有remoteService.start/continue；不增加第二个网络client、runner或数据库。专业API请求仍仅五个顶层字段：id、key、inputs、api_process、folder_id；不发送本地Skill正文/内部结构、账户快照或DSH凭据。
 
-实施顺序与文件职责（包根D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service）：
+实施顺序与文件职责（包根%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service）：
 
 1. **项目绑定与确认快照**：src/workbench-contract.js、workbench-domain.js、oasis-runtime-config.js、workbench-rpc.js、client/OasisSettingsSection.js、client/oasis-connection-settings.js。原生设置显示当前权威Workspace，绑定origin+非秘密账户ID+folder+服务+映射版本；设置仅调用既有RPC写Domain，不存第二份业务草稿。每次显式更新凭据递增非秘密credentialRevision，无JWT哈希/副本。origin/账户/凭据revision/服务/schema/价格/输入/上游变化使确认失效；有未决创建时不允许切配置后继续创建。旧记录缺身份仅历史可读，禁止自动补写身份。
 2. **接线与发送**：新增上述薄adapter，定向修改src/oasis-remote-service.js、workbench-service.js、workbench-rpc.js、index.js及client/workbench-store.js。由Host权威Workspace定位任务，要求source=oasis-api、schema=claims-disclosure-2、当前revision及有效确认。API adapter从四字段映射，不创建用户可编辑的professionalDraft副本；映射后的不可变inputs只入执行快照。发送前持久化key/时间和绑定，保留一个Workspace最多一个活跃运行。全链有限等待、单次create、不自动重试；停止只是本地停止等待。

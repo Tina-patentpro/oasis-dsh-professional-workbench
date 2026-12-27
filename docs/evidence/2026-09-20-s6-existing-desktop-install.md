@@ -4,13 +4,13 @@
 
 ## 授权及边界
 
-用户明确沿用原开发副本、不新建第三套环境，并同意执行调整后的方案；本次用户回复“开发副本已退出”后再次查进程为空才实施。方案见 D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\plans\2026-09-20-s6-existing-desktop-acceptance.md。
+用户明确沿用原开发副本、不新建第三套环境，并同意执行调整后的方案；本次用户回复“开发副本已退出”后再次查进程为空才实施。方案见 %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\plans\2026-09-20-s6-existing-desktop-acceptance.md。
 
-唯一目标：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913。未操作日常 DSH、全局 CLI、真实 API 或模型；未提交/推送。单代理自审，无独立审计。未重复已完成通用隔离及预览演练。
+唯一目标：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913。未操作日常 DSH、全局 CLI、真实 API 或模型；未提交/推送。单代理自审，无独立审计。未重复已完成通用隔离及预览演练。
 
 ## 新鲜执行证据
 
-命令执行器 cmd.exe；辅助脚本内进程读取使用 PowerShell -NoProfile -EncodedCommand，安装子进程通过 Python 参数数组与隔离环境启动。以下辅助脚本位于 D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test。
+命令执行器 cmd.exe；辅助脚本内进程读取使用 PowerShell -NoProfile -EncodedCommand，安装子进程通过 Python 参数数组与隔离环境启动。以下辅助脚本位于 %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test。
 
 | 步骤 | 结果 |
 | --- | --- |
@@ -30,10 +30,10 @@
 
 ## 保存位置
 
-- 备份：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913\backups\s6-before-ui-20260920。包含原插件、安装元数据、Home/业务/界面状态、Workspace、启动器与旧pins；不是可运行第三套环境。
-- 归档：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913\delivery-s6-20260920\oasis-professional-service-0.0.1.tgz。
-- 回执：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913\evidence\s6-ui-20260920（artifact、install、installation-verified、admission、check/start/runtime及launch-green日志）。
-- 红灯日志：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\s6-launch-red.log。
+- 备份：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913\backups\s6-before-ui-20260920。包含原插件、安装元数据、Home/业务/界面状态、Workspace、启动器与旧pins；不是可运行第三套环境。
+- 归档：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913\delivery-s6-20260920\oasis-professional-service-0.0.1.tgz。
+- 回执：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913\evidence\s6-ui-20260920（artifact、install、installation-verified、admission、check/start/runtime及launch-green日志）。
+- 红灯日志：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\s6-launch-red.log。
 
 ## 启动与恢复规则
 
@@ -71,6 +71,6 @@ Ruling：不向启动器增加另一个YAML依赖。由既有解析器只读核�
 
 `python .dsh-test\s6-ui-screenshot-check.py` 退出0：业务存储仅5处预期差异（原任务disclosure_text、generation/source及修订/时间戳）；全部runs和remoteExecutions与升级前备份一致，9项Workspace文件哈希不变。当前设置API/credential origin仍空、本地模型仍关闭，默认来源已由用户保存为oasis-api。原审核/结果/保存记录没有变化，未出现新增生成执行。截图原文件SHA及检查回执保存于原开发 evidence\s6-ui-20260920\screenshot-check-*.json。
 
-三张图片路径分别为 C:\Users\TinaD\AppData\Local\Temp\codex-clipboard-fe2cca7f-5aa4-42b1-bd22-9339107749c2.png、C:\Users\TinaD\AppData\Local\Temp\codex-clipboard-47916a89-d2b5-4f0e-8cfb-f7eef3891a3f.png、C:\Users\TinaD\AppData\Local\Temp\codex-clipboard-de241082-051a-43d8-a397-3d21ba53f870.png。
+三张图片路径分别为 %USERPROFILE%\AppData\Local\Temp\codex-clipboard-fe2cca7f-5aa4-42b1-bd22-9339107749c2.png、%USERPROFILE%\AppData\Local\Temp\codex-clipboard-47916a89-d2b5-4f0e-8cfb-f7eef3891a3f.png、%USERPROFILE%\AppData\Local\Temp\codex-clipboard-de241082-051a-43d8-a397-3d21ba53f870.png。
 
 当前待用户正常退出开发副本，由助手重新核对设置并更新准入回执后用同一--s6-ui-check模式重开；不让用户经默认合成入口重开。本步设置已发生用户预期变更，旧admission不得直接复用。重开后的实际草稿/来源/旧结果持久化验收仍待完成，整体仍为BLOCKED_WAITING_FOR_USER。

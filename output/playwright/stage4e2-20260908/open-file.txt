@@ -70,7 +70,7 @@
   - img
 - button "新建标签页":
   - img
-- textbox "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\.dsh-test\\stage2-workspaces\\workspace-a\\stage4e2-local-20260908\\claims_20260908201927_f9fad394.md":
+- textbox "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\.dsh-test\\stage2-workspaces\\workspace-a\\stage4e2-local-20260908\\claims_20260908201927_f9fad394.md":
   - /placeholder: 输入文件路径（相对会话目录或绝对路径），Enter 打开
   - text: stage4e2-local-20260908/claims_20260908201927_f9fad394.md
 - button "文件树面板":

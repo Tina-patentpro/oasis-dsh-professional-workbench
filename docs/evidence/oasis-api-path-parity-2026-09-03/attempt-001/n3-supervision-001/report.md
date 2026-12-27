@@ -14,7 +14,7 @@
 GUID 固定为 F1B32785-6FBA-4FCF-9D55-7B8E7F157091；hToken 均为 NULL。三项 status 均为 executed、guardCode 均为空，没有重试。
 
 实际采集时间（UTC）：2026-09-03T04:42:08.084Z 至 2026-09-03T04:42:09.334Z。
-目标路径：C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-p4-native-uOSNWM\tmp\oasis-dsh-p4-native-gjf5Co\os-home\AppData\Local
+目标路径：%USERPROFILE%\AppData\Local\Temp\oasis-dsh-p4-native-uOSNWM\tmp\oasis-dsh-p4-native-gjf5Co\os-home\AppData\Local
 采集前和采集后都为 missing / ENOENT；本轮没有补建该 Local 目录。
 
 **允许结论：H1 得到本次独立进程证据支持——不验证目录的调用成功，而两种验证式调用失败。不能据此宣布 Edge 根因已确认，也不能宣布 DevTools/浏览器启动已修复。**
@@ -55,12 +55,12 @@ GUID 固定为 F1B32785-6FBA-4FCF-9D55-7B8E7F157091；hToken 均为 NULL。三�
 - 没有读取真实 DSH Profile、启动浏览器/真实 DSH 或发出业务 API 请求；没有修改全局策略、权限、依赖、工作树或暂存/提交。未增加 WMI/CIM/ETW 采样，未声称系统绝无间接访问。
 
 ## 主要证据
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-path-parity-2026-09-03\attempt-001\native-once\parity-result.json
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-path-parity-2026-09-03\attempt-001\n3-supervision-001\owner-result.json
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-path-parity-2026-09-03\attempt-001\n3-supervision-001\runtime-acceptance.json
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-path-parity-2026-09-03\attempt-001\n3-supervision-001\commands.json
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-path-parity-2026-09-03\attempt-001\n3-supervision-001\post-native-preservation.json
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-path-parity-2026-09-03\attempt-001\n3-supervision-001\source-hashes.json
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-api-path-parity-2026-09-03\attempt-001\native-once\parity-result.json
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-api-path-parity-2026-09-03\attempt-001\n3-supervision-001\owner-result.json
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-api-path-parity-2026-09-03\attempt-001\n3-supervision-001\runtime-acceptance.json
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-api-path-parity-2026-09-03\attempt-001\n3-supervision-001\commands.json
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-api-path-parity-2026-09-03\attempt-001\n3-supervision-001\post-native-preservation.json
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-api-path-parity-2026-09-03\attempt-001\n3-supervision-001\source-hashes.json
 
 ## 下一步（未执行）
 先制定并审批“仅改变新隔离 LocalAppData 目录存在性”的单变量对照计划，再判断是否有必要进入浏览器独立预检。不复用本次目录/标记，不直接补目录，不直接解锁阶段 B；浏览器和真实 DSH 验证仍需各自的批准及适用前置条件。

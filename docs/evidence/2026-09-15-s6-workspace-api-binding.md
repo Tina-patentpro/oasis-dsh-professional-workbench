@@ -19,9 +19,9 @@
 
 ## 验证与证据
 
-执行器：`cmd.exe`。所有 Node/npm 验证均经现有 `D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\run-promotion-check.py`，使用私有 Node、隔离 HOME/APPDATA/DSH_HOME 和既有隔离构建依赖；未安装新依赖。
+执行器：`cmd.exe`。所有 Node/npm 验证均经现有 `%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\run-promotion-check.py`，使用私有 Node、隔离 HOME/APPDATA/DSH_HOME 和既有隔离构建依赖；未安装新依赖。
 
-原始记录目录：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\source-promotion-20260915
+原始记录目录：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\source-promotion-20260915
 
 | 检查 | 记录 | 结果 |
 |---|---|---|
@@ -36,7 +36,7 @@
 
 2026-09-15T05:22:41Z 后置检查退出0：主项目162项源码/测试/构建配置输入与已测试副本一致；lib 与本轮构建一致（本批仅 Host 变更，lib 相对 S6 第一批无新增字节变化）。原安装 candidate-pin、profile-installation-pin 哈希保持，原启动器 `--check` 退出0，未启动 Host。
 
-后置清单：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\s6-binding-20260915-r2\verification.json
+后置清单：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\s6-binding-20260915-r2\verification.json
 
 ## 保留的边界与下一项
 

@@ -22,9 +22,9 @@ BLOCKED_WAITING_FOR_USER：安全诊断及本地合同修正已完成离线验�
 
 ## 新鲜验证
 
-执行shell显式选择powershell.exe，login=false（工具无Profile启动）；Python入口 C:\Users\TinaD\AppData\Local\Python\pythoncore-3.14-64\python.exe。
+执行shell显式选择powershell.exe，login=false（工具无Profile启动）；Python入口 %USERPROFILE%\AppData\Local\Python\pythoncore-3.14-64\python.exe。
 
-沿用原固定依赖构建副本及既有离线验证器，包装入口：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\project-file-repair-work.py。网络阻断器及临时HOME沿用原验证器，不读取生产账户凭据、不安装依赖。
+沿用原固定依赖构建副本及既有离线验证器，包装入口：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\project-file-repair-work.py。网络阻断器及临时HOME沿用原验证器，不读取生产账户凭据、不安装依赖。
 
 | 命令/步骤 | 结果 |
 |---|---|
@@ -65,9 +65,9 @@ Computer Use通过返回的窗口对象精确识别原开发窗口18745860，其
 | launch runtime / postcheck | 各退出0；本次 startup b852c50b-f376-48f3-84cb-7b60382a8aaf，主PID48616，Host127.0.0.1:43121；上海08:07:47 renderer healthy |
 | UI后 postcheck --after-ui | 退出0；194项源码/固定构建、109项安装包继续一致，23项保护文件及2项日常控制文件哈希保持 |
 
-本批备份：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913\backups\project-file-repair-before-20261004。
+本批备份：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913\backups\project-file-repair-before-20261004。
 
-本批安装和实际UI证据目录：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913\evidence\project-file-repair-20261004。原始回执为 checkpoint.json（备份目录）、artifact.json、install.json、installation-verified.json、admission-v3.json、check-1791072445830009100.json、start-1791072464787913500.json、runtime-1791072476415258300.json、postcheck.json、ui-list-result.json、ui-draft-preservation.json、postcheck-after-ui.json。
+本批安装和实际UI证据目录：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913\evidence\project-file-repair-20261004。原始回执为 checkpoint.json（备份目录）、artifact.json、install.json、installation-verified.json、admission-v3.json、check-1791072445830009100.json、start-1791072464787913500.json、runtime-1791072476415258300.json、postcheck.json、ui-list-result.json、ui-draft-preservation.json、postcheck-after-ui.json。
 
 Computer Use精确选择原隔离EXE窗口13436996；日常窗口4720302只辨识，不输入。已有workspace-a及原未发送草稿保持。打开功能中心/导入弹窗，账户已登录；显式读取网站项目，选择现有关联的工学键盘，历史列表显示39条源记录。随后仅点击一次「项目文件」，实际警报显示HTTP404；旧历史列表仍标为「网站历史正文和生成附件」，已勾选0项。不解除/重新提交关联、不重试、不下载、不上传、不生成、不收费。
 

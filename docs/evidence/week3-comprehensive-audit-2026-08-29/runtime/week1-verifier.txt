@@ -1,4 +1,4 @@
-verification failed; preserved isolated diagnostics at C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week1-remediation-tRonIu
+verification failed; preserved isolated diagnostics at %USERPROFILE%\AppData\Local\Temp\oasis-dsh-week1-remediation-tRonIu
 Error: C:\Program Files\nodejs\node.exe exited 1
 TAP version 13
 # Subtest: isolated DSH preserves native layout while operating the project-bound Oasis panel
@@ -6,7 +6,7 @@ not ok 1 - isolated DSH preserves native layout while operating the project-boun
   ---
   duration_ms: 33638.5101
   type: 'test'
-  location: 'C:\\Users\\TinaD\\.codex\\visualizations\\2026\\08\\21\\01a026ba-0115-7760-a697-cde3f3e68624\\week3-comprehensive-audit-workspace-2026-08-29\\tests\\integration\\week1-supplement-browser.test.mjs:115:1'
+  location: '%USERPROFILE%\\.codex\\visualizations\\2026\\08\\21\\01a026ba-0115-7760-a697-cde3f3e68624\\week3-comprehensive-audit-workspace-2026-08-29\\tests\\integration\\week1-supplement-browser.test.mjs:115:1'
   failureType: 'testCodeFailure'
   error: |-
     locator.waitFor: Timeout 30000ms exceeded.
@@ -16,7 +16,7 @@ not ok 1 - isolated DSH preserves native layout while operating the project-boun
   code: 'ERR_TEST_FAILURE'
   name: 'TimeoutError'
   stack: |-
-    TestContext.<anonymous> (C:\Users\TinaD\.codex\visualizations\2026\08\21\01a026ba-0115-7760-a697-cde3f3e68624\week3-comprehensive-audit-workspace-2026-08-29\tests\integration\week1-supplement-browser.test.mjs:166:25)
+    TestContext.<anonymous> (%USERPROFILE%\.codex\visualizations\2026\08\21\01a026ba-0115-7760-a697-cde3f3e68624\week3-comprehensive-audit-workspace-2026-08-29\tests\integration\week1-supplement-browser.test.mjs:166:25)
   ...
 1..1
 # tests 1
@@ -28,7 +28,7 @@ not ok 1 - isolated DSH preserves native layout while operating the project-boun
 # todo 0
 # duration_ms 33704.5717
 
-    at ChildProcess.<anonymous> (file:///C:/Users/TinaD/.codex/visualizations/2026/08/21/01a026ba-0115-7760-a697-cde3f3e68624/week3-comprehensive-audit-workspace-2026-08-29/scripts/verify-week1-supplement.mjs:49:36)
+    at ChildProcess.<anonymous> (file:///C:/USER_HOME/.codex/visualizations/2026/08/21/01a026ba-0115-7760-a697-cde3f3e68624/week3-comprehensive-audit-workspace-2026-08-29/scripts/verify-week1-supplement.mjs:49:36)
     at Object.onceWrapper (node:events:634:26)
     at ChildProcess.emit (node:events:519:28)
     at maybeClose (node:internal/child_process:1101:16)

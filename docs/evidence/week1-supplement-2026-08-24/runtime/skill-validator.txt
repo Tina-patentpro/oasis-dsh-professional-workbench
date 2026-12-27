@@ -1,5 +1,5 @@
-Command environment: PYTHONUTF8=1, existing C:\Users\TinaD\AppData\Local\Python\pythoncore-3.14-64\python.exe
-Validator: C:\Users\TinaD\.codex\skills\.system\skill-creator\scripts\quick_validate.py
+Command environment: PYTHONUTF8=1, existing %USERPROFILE%\AppData\Local\Python\pythoncore-3.14-64\python.exe
+Validator: %USERPROFILE%\.codex\skills\.system\skill-creator\scripts\quick_validate.py
 Targets:
 - .dsh\skills\dsh-plugin-development -> Skill is valid!
 - .dsh\skills\oasis-rd-intake -> Skill is valid!

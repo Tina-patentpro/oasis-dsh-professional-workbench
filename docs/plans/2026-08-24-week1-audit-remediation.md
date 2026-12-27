@@ -10,7 +10,7 @@
 - normal 通过项目自建最小布局适配器推挤 `#root`，不得遮挡中栏。
 - expanded 覆盖中栏但保留原生左栏；hidden 完整恢复 DSH 原布局。
 - 插件异常、DSH DOM 失配、HMR 和卸载必须 fail-closed 并清理全部布局副作用。
-- 真实 `C:\Users\TinaD\.dsh` 只读；所有 Host/Browser 验证使用隔离 `DSH_HOME`。
+- 真实 `%USERPROFILE%\.dsh` 只读；所有 Host/Browser 验证使用隔离 `DSH_HOME`。
 
 ## 借鉴边界
 
@@ -78,4 +78,4 @@
 | 真实 DSH Home 保护 | 通过 | 664 entries；前后 0 diff；`baseline/profile-delta.json` |
 | 临时目录清理 | 通过 | 三个失败根已删除，成功根自动清理，前缀残留 0；`runtime/cleanup-final.txt` |
 
-当前裁决见 `D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\第一周-审计修复验证报告.md`。第二周可以按总体计划开始，但本轮未启动第二周功能开发。
+当前裁决见 `%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\第一周-审计修复验证报告.md`。第二周可以按总体计划开始，但本轮未启动第二周功能开发。

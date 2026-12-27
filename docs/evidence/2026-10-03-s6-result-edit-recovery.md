@@ -14,7 +14,7 @@
 
 ## 版本与审核证据
 
-业务存储只读核验：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913\home\storages\oasis_workbench.json。
+业务存储只读核验：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913\home\storages\oasis_workbench.json。
 
 Workspace 5967c480-f400-4083-b650-9176dade70d1；task 98d68e38-3dc7-4060-9187-922a35d11b4a。
 
@@ -30,7 +30,7 @@ Workspace 5967c480-f400-4083-b650-9176dade70d1；task 98d68e38-3dc7-4060-9187-92
 
 原未发送草稿仍引用 v2。操作前后 accessibility Value 的规范化文本均为 949 字符，SHA-256 均为 790d628fc7df17dbf5ab6df31bb3787a1c40dbf8fb46d5c670927bd7edc8707b。这是 UI 规范化文本比较，不是底层草稿序列化哈希。已有草稿时「在对话中使用」禁用并说明不会覆盖；没有发送或清空草稿。
 
-以下四份文件在操作前后 Get-FileHash SHA256 一致；后验脚本逐项断言，退出 0。基目录：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913\workspace-a。
+以下四份文件在操作前后 Get-FileHash SHA256 一致；后验脚本逐项断言，退出 0。基目录：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913\workspace-a。
 
 | 文件（基目录内） | SHA-256 |
 |---|---|

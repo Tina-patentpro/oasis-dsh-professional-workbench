@@ -28,13 +28,13 @@ not ok 5 - publish fsyncs and hard-links exactly two verified files into a new t
   ---
   duration_ms: 5.8722
   type: 'test'
-  location: 'D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service\\test\\writeback-service.test.mjs:225:1'
+  location: '%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service\\test\\writeback-service.test.mjs:225:1'
   failureType: 'testCodeFailure'
   error: 'manager.publish is not a function'
   code: 'ERR_TEST_FAILURE'
   name: 'TypeError'
   stack: |-
-    TestContext.<anonymous> (file:///D:/OneDrive/4%E3%80%81%E8%91%A3%E5%A8%A3%E7%9B%B8%E5%85%B3/9%E3%80%81%E7%BB%BF%E6%B4%B2%E6%85%A7%E5%86%994.0%E9%A2%84%E7%A0%94/packages/oasis-professional-service/test/writeback-service.test.mjs:228:32)
+    TestContext.<anonymous> (file:///D:/SYNC_ROOT/9%E3%80%81%E7%BB%BF%E6%B4%B2%E6%85%A7%E5%86%994.0%E9%A2%84%E7%A0%94/packages/oasis-professional-service/test/writeback-service.test.mjs:228:32)
     async Test.run (node:internal/test_runner/test:1054:7)
     async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
   ...
@@ -43,13 +43,13 @@ not ok 6 - publish rechecks prepare assumptions and preserves a target created i
   ---
   duration_ms: 14.0885
   type: 'test'
-  location: 'D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service\\test\\writeback-service.test.mjs:255:1'
+  location: '%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service\\test\\writeback-service.test.mjs:255:1'
   failureType: 'testCodeFailure'
   error: 'manager.publish is not a function'
   code: 'ERR_TEST_FAILURE'
   name: 'TypeError'
   stack: |-
-    TestContext.<anonymous> (file:///D:/OneDrive/4%E3%80%81%E8%91%A3%E5%A8%A3%E7%9B%B8%E5%85%B3/9%E3%80%81%E7%BB%BF%E6%B4%B2%E6%85%A7%E5%86%994.0%E9%A2%84%E7%A0%94/packages/oasis-professional-service/test/writeback-service.test.mjs:266:13)
+    TestContext.<anonymous> (file:///D:/SYNC_ROOT/9%E3%80%81%E7%BB%BF%E6%B4%B2%E6%85%A7%E5%86%994.0%E9%A2%84%E7%A0%94/packages/oasis-professional-service/test/writeback-service.test.mjs:266:13)
     async Test.run (node:internal/test_runner/test:1054:7)
     async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
   ...
@@ -58,13 +58,13 @@ not ok 7 - serializes concurrent plans for one target so at most one can publish
   ---
   duration_ms: 5.3795
   type: 'test'
-  location: 'D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service\\test\\writeback-service.test.mjs:273:1'
+  location: '%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service\\test\\writeback-service.test.mjs:273:1'
   failureType: 'testCodeFailure'
   error: 'manager.publish is not a function'
   code: 'ERR_TEST_FAILURE'
   name: 'TypeError'
   stack: |-
-    TestContext.<anonymous> (file:///D:/OneDrive/4%E3%80%81%E8%91%A3%E5%A8%A3%E7%9B%B8%E5%85%B3/9%E3%80%81%E7%BB%BF%E6%B4%B2%E6%85%A7%E5%86%994.0%E9%A2%84%E7%A0%94/packages/oasis-professional-service/test/writeback-service.test.mjs:278:13)
+    TestContext.<anonymous> (file:///D:/SYNC_ROOT/9%E3%80%81%E7%BB%BF%E6%B4%B2%E6%85%A7%E5%86%994.0%E9%A2%84%E7%A0%94/packages/oasis-professional-service/test/writeback-service.test.mjs:278:13)
     async Test.run (node:internal/test_runner/test:1054:7)
     async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
   ...
@@ -74,15 +74,15 @@ not ok 7 - serializes concurrent plans for one target so at most one can publish
       ---
       duration_ms: 12.0226
       type: 'test'
-      location: 'D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service\\test\\writeback-service.test.mjs:324:13'
+      location: '%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service\\test\\writeback-service.test.mjs:324:13'
       failureType: 'testCodeFailure'
       error: 'manager.publish is not a function'
       code: 'ERR_TEST_FAILURE'
       name: 'TypeError'
       stack: |-
-        TestContext.<anonymous> (file:///D:/OneDrive/4%E3%80%81%E8%91%A3%E5%A8%A3%E7%9B%B8%E5%85%B3/9%E3%80%81%E7%BB%BF%E6%B4%B2%E6%85%A7%E5%86%994.0%E9%A2%84%E7%A0%94/packages/oasis-professional-service/test/writeback-service.test.mjs:333:17)
+        TestContext.<anonymous> (file:///D:/SYNC_ROOT/9%E3%80%81%E7%BB%BF%E6%B4%B2%E6%85%A7%E5%86%994.0%E9%A2%84%E7%A0%94/packages/oasis-professional-service/test/writeback-service.test.mjs:333:17)
         async Test.run (node:internal/test_runner/test:1054:7)
-        async TestContext.<anonymous> (file:///D:/OneDrive/4%E3%80%81%E8%91%A3%E5%A8%A3%E7%9B%B8%E5%85%B3/9%E3%80%81%E7%BB%BF%E6%B4%B2%E6%85%A7%E5%86%994.0%E9%A2%84%E7%A0%94/packages/oasis-professional-service/test/writeback-service.test.mjs:324:5)
+        async TestContext.<anonymous> (file:///D:/SYNC_ROOT/9%E3%80%81%E7%BB%BF%E6%B4%B2%E6%85%A7%E5%86%994.0%E9%A2%84%E7%A0%94/packages/oasis-professional-service/test/writeback-service.test.mjs:324:5)
         async Test.run (node:internal/test_runner/test:1054:7)
         async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
       ...
@@ -91,15 +91,15 @@ not ok 7 - serializes concurrent plans for one target so at most one can publish
       ---
       duration_ms: 11.4455
       type: 'test'
-      location: 'D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service\\test\\writeback-service.test.mjs:324:13'
+      location: '%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service\\test\\writeback-service.test.mjs:324:13'
       failureType: 'testCodeFailure'
       error: 'manager.publish is not a function'
       code: 'ERR_TEST_FAILURE'
       name: 'TypeError'
       stack: |-
-        TestContext.<anonymous> (file:///D:/OneDrive/4%E3%80%81%E8%91%A3%E5%A8%A3%E7%9B%B8%E5%85%B3/9%E3%80%81%E7%BB%BF%E6%B4%B2%E6%85%A7%E5%86%994.0%E9%A2%84%E7%A0%94/packages/oasis-professional-service/test/writeback-service.test.mjs:333:17)
+        TestContext.<anonymous> (file:///D:/SYNC_ROOT/9%E3%80%81%E7%BB%BF%E6%B4%B2%E6%85%A7%E5%86%994.0%E9%A2%84%E7%A0%94/packages/oasis-professional-service/test/writeback-service.test.mjs:333:17)
         async Test.run (node:internal/test_runner/test:1054:7)
-        async TestContext.<anonymous> (file:///D:/OneDrive/4%E3%80%81%E8%91%A3%E5%A8%A3%E7%9B%B8%E5%85%B3/9%E3%80%81%E7%BB%BF%E6%B4%B2%E6%85%A7%E5%86%994.0%E9%A2%84%E7%A0%94/packages/oasis-professional-service/test/writeback-service.test.mjs:324:5)
+        async TestContext.<anonymous> (file:///D:/SYNC_ROOT/9%E3%80%81%E7%BB%BF%E6%B4%B2%E6%85%A7%E5%86%994.0%E9%A2%84%E7%A0%94/packages/oasis-professional-service/test/writeback-service.test.mjs:324:5)
         async Test.run (node:internal/test_runner/test:1054:7)
         async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
       ...
@@ -108,15 +108,15 @@ not ok 7 - serializes concurrent plans for one target so at most one can publish
       ---
       duration_ms: 10.2296
       type: 'test'
-      location: 'D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service\\test\\writeback-service.test.mjs:324:13'
+      location: '%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service\\test\\writeback-service.test.mjs:324:13'
       failureType: 'testCodeFailure'
       error: 'manager.publish is not a function'
       code: 'ERR_TEST_FAILURE'
       name: 'TypeError'
       stack: |-
-        TestContext.<anonymous> (file:///D:/OneDrive/4%E3%80%81%E8%91%A3%E5%A8%A3%E7%9B%B8%E5%85%B3/9%E3%80%81%E7%BB%BF%E6%B4%B2%E6%85%A7%E5%86%994.0%E9%A2%84%E7%A0%94/packages/oasis-professional-service/test/writeback-service.test.mjs:333:17)
+        TestContext.<anonymous> (file:///D:/SYNC_ROOT/9%E3%80%81%E7%BB%BF%E6%B4%B2%E6%85%A7%E5%86%994.0%E9%A2%84%E7%A0%94/packages/oasis-professional-service/test/writeback-service.test.mjs:333:17)
         async Test.run (node:internal/test_runner/test:1054:7)
-        async TestContext.<anonymous> (file:///D:/OneDrive/4%E3%80%81%E8%91%A3%E5%A8%A3%E7%9B%B8%E5%85%B3/9%E3%80%81%E7%BB%BF%E6%B4%B2%E6%85%A7%E5%86%994.0%E9%A2%84%E7%A0%94/packages/oasis-professional-service/test/writeback-service.test.mjs:324:5)
+        async TestContext.<anonymous> (file:///D:/SYNC_ROOT/9%E3%80%81%E7%BB%BF%E6%B4%B2%E6%85%A7%E5%86%994.0%E9%A2%84%E7%A0%94/packages/oasis-professional-service/test/writeback-service.test.mjs:324:5)
         async Test.run (node:internal/test_runner/test:1054:7)
         async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
       ...
@@ -125,7 +125,7 @@ not ok 8 - staging and hard-link failures clean only operation-owned paths and p
   ---
   duration_ms: 34.7554
   type: 'test'
-  location: 'D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service\\test\\writeback-service.test.mjs:287:1'
+  location: '%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service\\test\\writeback-service.test.mjs:287:1'
   failureType: 'subtestsFailed'
   error: '3 subtests failed'
   code: 'ERR_TEST_FAILURE'

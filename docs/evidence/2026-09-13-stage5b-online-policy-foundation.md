@@ -15,7 +15,7 @@
 
 ## 证据
 
-cmd.exe；工作目录 D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service。
+cmd.exe；工作目录 %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service。
 
 红灯：node --test --test-reporter=dot test/oasis-online-policy.test.mjs，3失败退出1，明确旧实现禁止production。
 

@@ -4,7 +4,7 @@ not ok 1 - declares one installable DSH bundle with host and web client faces
   ---
   duration_ms: 2.3691
   type: 'test'
-  location: 'D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service\\test\\bundle-contract.test.mjs:13:1'
+  location: '%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service\\test\\bundle-contract.test.mjs:13:1'
   failureType: 'testCodeFailure'
   error: |-
     Expected values to be strictly deep-equal:
@@ -27,7 +27,7 @@ not ok 1 - declares one installable DSH bundle with host and web client faces
     1: '@deepseek-ai/dsh-client-ui-layout'
   operator: 'deepStrictEqual'
   stack: |-
-    TestContext.<anonymous> (file:///D:/OneDrive/4%E3%80%81%E8%91%A3%E5%A8%A3%E7%9B%B8%E5%85%B3/9%E3%80%81%E7%BB%BF%E6%B4%B2%E6%85%A7%E5%86%994.0%E9%A2%84%E7%A0%94/packages/oasis-professional-service/test/bundle-contract.test.mjs:26:10)
+    TestContext.<anonymous> (file:///D:/SYNC_ROOT/9%E3%80%81%E7%BB%BF%E6%B4%B2%E6%85%A7%E5%86%994.0%E9%A2%84%E7%A0%94/packages/oasis-professional-service/test/bundle-contract.test.mjs:26:10)
     Test.runInAsyncScope (node:async_hooks:214:14)
     Test.run (node:internal/test_runner/test:1047:25)
     Test.start (node:internal/test_runner/test:944:17)
@@ -38,7 +38,7 @@ not ok 2 - registers additive entry and panel host slots but never details
   ---
   duration_ms: 1.6298
   type: 'test'
-  location: 'D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service\\test\\client-panel-contract.test.mjs:14:1'
+  location: '%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service\\test\\client-panel-contract.test.mjs:14:1'
   failureType: 'testCodeFailure'
   error: |-
     Expected values to be strictly deep-equal:
@@ -58,7 +58,7 @@ not ok 2 - registers additive entry and panel host slots but never details
     0: 'slots'
   operator: 'deepStrictEqual'
   stack: |-
-    TestContext.<anonymous> (file:///D:/OneDrive/4%E3%80%81%E8%91%A3%E5%A8%A3%E7%9B%B8%E5%85%B3/9%E3%80%81%E7%BB%BF%E6%B4%B2%E6%85%A7%E5%86%994.0%E9%A2%84%E7%A0%94/packages/oasis-professional-service/test/client-panel-contract.test.mjs:35:10)
+    TestContext.<anonymous> (file:///D:/SYNC_ROOT/9%E3%80%81%E7%BB%BF%E6%B4%B2%E6%85%A7%E5%86%994.0%E9%A2%84%E7%A0%94/packages/oasis-professional-service/test/client-panel-contract.test.mjs:35:10)
     Test.runInAsyncScope (node:async_hooks:214:14)
     Test.run (node:internal/test_runner/test:1047:25)
     Test.start (node:internal/test_runner/test:944:17)
@@ -69,7 +69,7 @@ not ok 3 - fails closed when the DSH Connection service is unavailable
   ---
   duration_ms: 0.2228
   type: 'test'
-  location: 'D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service\\test\\client-panel-contract.test.mjs:43:1'
+  location: '%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service\\test\\client-panel-contract.test.mjs:43:1'
   failureType: 'testCodeFailure'
   error: |-
     Expected values to be strictly equal:
@@ -82,7 +82,7 @@ not ok 3 - fails closed when the DSH Connection service is unavailable
   actual: 2
   operator: 'strictEqual'
   stack: |-
-    TestContext.<anonymous> (file:///D:/OneDrive/4%E3%80%81%E8%91%A3%E5%A8%A3%E7%9B%B8%E5%85%B3/9%E3%80%81%E7%BB%BF%E6%B4%B2%E6%85%A7%E5%86%994.0%E9%A2%84%E7%A0%94/packages/oasis-professional-service/test/client-panel-contract.test.mjs:50:10)
+    TestContext.<anonymous> (file:///D:/SYNC_ROOT/9%E3%80%81%E7%BB%BF%E6%B4%B2%E6%85%A7%E5%86%994.0%E9%A2%84%E7%A0%94/packages/oasis-professional-service/test/client-panel-contract.test.mjs:50:10)
     Test.runInAsyncScope (node:async_hooks:214:14)
     Test.run (node:internal/test_runner/test:1047:25)
     Test.processPendingSubtests (node:internal/test_runner/test:744:18)
@@ -125,7 +125,7 @@ not ok 9 - renders loading, conflict, and transport failure as distinct accessib
   ---
   duration_ms: 1.6413
   type: 'test'
-  location: 'D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service\\test\\panel-persistence-ui.test.mjs:47:1'
+  location: '%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service\\test\\panel-persistence-ui.test.mjs:47:1'
   failureType: 'testCodeFailure'
   error: |-
     The input did not match the regular expression /正在读取当前项目/. Input:
@@ -138,7 +138,7 @@ not ok 9 - renders loading, conflict, and transport failure as distinct accessib
   actual: '请新建任务页。'
   operator: 'match'
   stack: |-
-    TestContext.<anonymous> (file:///D:/OneDrive/4%E3%80%81%E8%91%A3%E5%A8%A3%E7%9B%B8%E5%85%B3/9%E3%80%81%E7%BB%BF%E6%B4%B2%E6%85%A7%E5%86%994.0%E9%A2%84%E7%A0%94/packages/oasis-professional-service/test/panel-persistence-ui.test.mjs:49:10)
+    TestContext.<anonymous> (file:///D:/SYNC_ROOT/9%E3%80%81%E7%BB%BF%E6%B4%B2%E6%85%A7%E5%86%994.0%E9%A2%84%E7%A0%94/packages/oasis-professional-service/test/panel-persistence-ui.test.mjs:49:10)
     Test.runInAsyncScope (node:async_hooks:214:14)
     Test.run (node:internal/test_runner/test:1047:25)
     Test.start (node:internal/test_runner/test:944:17)
@@ -149,7 +149,7 @@ not ok 10 - exposes task rename and explicit close controls while preserving sav
   ---
   duration_ms: 5.281
   type: 'test'
-  location: 'D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service\\test\\panel-persistence-ui.test.mjs:69:1'
+  location: '%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service\\test\\panel-persistence-ui.test.mjs:69:1'
   failureType: 'testCodeFailure'
   error: |-
     The expression evaluated to a falsy value:
@@ -161,7 +161,7 @@ not ok 10 - exposes task rename and explicit close controls while preserving sav
   expected: true
   operator: '=='
   stack: |-
-    TestContext.<anonymous> (file:///D:/OneDrive/4%E3%80%81%E8%91%A3%E5%A8%A3%E7%9B%B8%E5%85%B3/9%E3%80%81%E7%BB%BF%E6%B4%B2%E6%85%A7%E5%86%994.0%E9%A2%84%E7%A0%94/packages/oasis-professional-service/test/panel-persistence-ui.test.mjs:80:10)
+    TestContext.<anonymous> (file:///D:/SYNC_ROOT/9%E3%80%81%E7%BB%BF%E6%B4%B2%E6%85%A7%E5%86%994.0%E9%A2%84%E7%A0%94/packages/oasis-professional-service/test/panel-persistence-ui.test.mjs:80:10)
     Test.runInAsyncScope (node:async_hooks:214:14)
     Test.run (node:internal/test_runner/test:1047:25)
     Test.processPendingSubtests (node:internal/test_runner/test:744:18)
@@ -174,7 +174,7 @@ not ok 11 - disables persistent mutations while conflict resolution is required
   ---
   duration_ms: 0.8189
   type: 'test'
-  location: 'D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service\\test\\panel-persistence-ui.test.mjs:95:1'
+  location: '%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service\\test\\panel-persistence-ui.test.mjs:95:1'
   failureType: 'testCodeFailure'
   error: |-
     Expected values to be strictly equal:
@@ -188,7 +188,7 @@ not ok 11 - disables persistent mutations while conflict resolution is required
   expected: true
   operator: 'strictEqual'
   stack: |-
-    TestContext.<anonymous> (file:///D:/OneDrive/4%E3%80%81%E8%91%A3%E5%A8%A3%E7%9B%B8%E5%85%B3/9%E3%80%81%E7%BB%BF%E6%B4%B2%E6%85%A7%E5%86%994.0%E9%A2%84%E7%A0%94/packages/oasis-professional-service/test/panel-persistence-ui.test.mjs:106:10)
+    TestContext.<anonymous> (file:///D:/SYNC_ROOT/9%E3%80%81%E7%BB%BF%E6%B4%B2%E6%85%A7%E5%86%994.0%E9%A2%84%E7%A0%94/packages/oasis-professional-service/test/panel-persistence-ui.test.mjs:106:10)
     Test.runInAsyncScope (node:async_hooks:214:14)
     Test.run (node:internal/test_runner/test:1047:25)
     Test.processPendingSubtests (node:internal/test_runner/test:744:18)

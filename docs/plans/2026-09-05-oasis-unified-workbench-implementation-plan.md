@@ -94,7 +94,7 @@
 ### 2.3 权威业务 API
 
 唯一业务 API 基线：
-D:\OneDrive\4、董娣相关\3、绿洲慧写3.0\绿洲前端\API接口文档-用户端.md
+%OASIS_SYNC_ROOT%\3、绿洲慧写3.0\绿洲前端\API接口文档-用户端.md
 
 本轮 SHA-256：
 429357F3E60E39AEAAE1C879C475D629633E88F5A1F71975C618C6899768FEB1
@@ -277,9 +277,9 @@ G-SKILL 包含两个独立条件：用户接受明确的保护范围，以及固
 **输入：** 本文、既有 UI/用户截图、固定版本的界面契约；使用合成数据，不读取秘密或真实业务材料。
 
 **新增交付物（阶段 1 V3 已迭代）：**
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\design\oasis-unified-workbench-ui.md
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\design\oasis-unified-workbench-ui.html
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\design\oasis-unified-workbench-ui-acceptance.md
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\design\oasis-unified-workbench-ui.md
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\design\oasis-unified-workbench-ui.html
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\design\oasis-unified-workbench-ui-acceptance.md
 
 **步骤：**
 1. 盘点现有入口、任务页、配置区、运行/审核/写回位置，列出保留与合并项；同时完成第 4.3 节只读字段映射和待核实项，不修改生产源码。
@@ -298,19 +298,19 @@ G-SKILL 包含两个独立条件：用户接受明确的保护范围，以及固
 **前置：** G-UI 通过，另行批准本地适配。G-SKILL 未确认时允许使用合成 fixture 检查通用 UI，不实施真实业务 Skill。
 
 **主要修改文件：**
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\package.json
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\pnpm-lock.yaml
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\cordis.patch.yml
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\tsdown.config.mjs
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\client.js
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\client\WorkspaceContextBridge.js
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\client\panel-host-coordinator.js
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\client\OasisBetterSidebarTab.js
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh\skills\dsh-plugin-development\SKILL.md
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh\skills\dsh-plugin-development\references\official-contracts.md
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\package.json
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\pnpm-lock.yaml
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\cordis.patch.yml
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\tsdown.config.mjs
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\client.js
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\client\WorkspaceContextBridge.js
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\client\panel-host-coordinator.js
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\client\OasisBetterSidebarTab.js
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh\skills\dsh-plugin-development\SKILL.md
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh\skills\dsh-plugin-development\references\official-contracts.md
 
 **新增：**
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\release\oasis-runtime-baseline.json
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\release\oasis-runtime-baseline.json
 
 **步骤：**
 1. 记录四项实际版本、全局 CLI 路径、Desktop 实际安装/内置运行时路径、目标 Bundle 列表及单一存储所有者；随后先完成第 3.4 节非秘密样本可见性核对。局部风险未决不扩大成全系统排障。
@@ -337,26 +337,26 @@ G-SKILL 包含两个独立条件：用户接受明确的保护范围，以及固
 **前置：** G-BASE 通过。使用模拟执行适配器先完成 UI，模拟结果不能登记为真实生成。
 
 **主要修改：**
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\client\OasisWorkbenchSurface.js
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\client\PanelPages.js
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\client\WorkflowForm.js
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\client\ProfessionalServicePanel.js
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\client\RunPreview.js
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\client\workbench-model.js
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\client\workbench-store.js
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\client\oasis-connection-settings.js
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\oasis-runtime-config.js
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\workbench-contract.js
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\workbench-domain.js
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\workbench-service.js
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\client\OasisWorkbenchSurface.js
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\client\PanelPages.js
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\client\WorkflowForm.js
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\client\ProfessionalServicePanel.js
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\client\RunPreview.js
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\client\workbench-model.js
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\client\workbench-store.js
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\client\oasis-connection-settings.js
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\oasis-runtime-config.js
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\workbench-contract.js
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\workbench-domain.js
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\workbench-service.js
 
 **新增：**
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\client\GenerationSourceSwitch.js
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\client\OasisSettingsSection.js
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\generation-contract.js
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\test\unified-generation-ui.test.mjs
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\test\workbench-v4-contract.test.mjs
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\test\oasis-settings-section.test.mjs
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\client\GenerationSourceSwitch.js
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\client\OasisSettingsSection.js
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\generation-contract.js
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\test\unified-generation-ui.test.mjs
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\test\workbench-v4-contract.test.mjs
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\test\oasis-settings-section.test.mjs
 
 **步骤：**
 1. 按已确认原型将两套表单/按钮合并为一个视图；旧 ProfessionalServicePanel 的 API 接线提取复用，不让它继续成为第二个业务入口。
@@ -384,16 +384,16 @@ G-SKILL 包含两个独立条件：用户接受明确的保护范围，以及固
 **2026-09-07 4B 最新结果：** 用户另以“同意实施下一步”批准 docs/plans/2026-09-07-stage4b-minimal-host-adapter.md。已新增默认未接线的 Host 适配器，安全错误映射和文字终态限制通过 15 项定向回归与 1 项原生离线集成。报告见 docs/evidence/2026-09-07-stage4b-minimal-host-adapter.md。此记录更新上段 adapter 的历史授权状态，不开放真实生成；下一批仍需完成权威上下文/配置、持久运行准入及共同产物接线，不能把真实 runner 塞入 unified-fixture。G-SKILL 保持未通过。
 
 **主要修改：**
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\index.js
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\workbench-service.js
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\workflow-catalog.js
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\package.json
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\index.js
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\workbench-service.js
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\workflow-catalog.js
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\package.json
 
 **新增候选文件（保密边界确认后才能实现）：**
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\dsh-generation-adapter.js
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\business-skill-runtime.js
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\test\dsh-generation-adapter.test.mjs
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\test\business-skill-exposure.test.mjs
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\dsh-generation-adapter.js
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\business-skill-runtime.js
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\test\dsh-generation-adapter.test.mjs
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\test\business-skill-exposure.test.mjs
 
 业务 Skill 源码归受限开发资源，不在本文记录正文；实际存放、打包、源码映射与发布排除策略在 G-SKILL 的确认记录中确定，不自动分发已有 .dsh/skills。
 
@@ -415,15 +415,15 @@ G-SKILL 包含两个独立条件：用户接受明确的保护范围，以及固
 **前置：** G-UNIFIED 通过；可在 G-SKILL 未决时进行 API 的纯契约准备，但不得据此宣称双来源交付完成。
 
 **主要修改：**
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\oasis-api-contract.js
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\oasis-remote-service.js
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\workbench-rpc.js
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\client\workbench-remote.js
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\workflow-catalog.js
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\oasis-api-contract.js
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\oasis-remote-service.js
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\workbench-rpc.js
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\client\workbench-remote.js
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\workflow-catalog.js
 
 **新增：**
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\oasis-generation-adapter.js
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\test\generation-provider-parity.test.mjs
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\oasis-generation-adapter.js
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\test\generation-provider-parity.test.mjs
 
 **步骤：**
 1. 从已验证 API 文档和实际服务详情确定首个同义业务模板，不硬编码历史服务 ID/价格。
@@ -442,18 +442,18 @@ G-SKILL 包含两个独立条件：用户接受明确的保护范围，以及固
 **前置：** 两类 fixture 已进入共同产物合同；阶段 3 已验证基本原生引用入口。本阶段可在获批批次内先完成共同操作，最终双来源验收需 G-LOCAL 与 G-API。
 
 **主要修改：**
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\client\RunPreview.js
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\client\WritebackPanel.js
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\writeback-service.js
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\workbench-rpc.js
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\index.js
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\client\OasisBetterSidebarTab.js
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\client\RunPreview.js
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\client\WritebackPanel.js
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\writeback-service.js
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\workbench-rpc.js
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\index.js
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\client\OasisBetterSidebarTab.js
 
 **新增：**
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\artifact-tools.js
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\client\ArtifactActions.js
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\test\artifact-tools.test.mjs
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\test\artifact-actions.test.mjs
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\artifact-tools.js
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\client\ArtifactActions.js
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\test\artifact-tools.test.mjs
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\test\artifact-actions.test.mjs
 
 **步骤：**
 1. 两类内容使用相同审核状态；生成成功不等于审核通过，编辑后成为新草稿版本。
@@ -472,25 +472,25 @@ G-SKILL 包含两个独立条件：用户接受明确的保护范围，以及固
 **前置：** G-UI 已确认，固定基线已能承载业务；只做需求确实要求的改动，不把“二开”变成必须修改内核的指标。
 
 **后续源码工作目录（本轮不创建；阶段开始前检查不存在、路径无重解析越界，作为独立 Git 仓库）：**
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\integrations\desktop
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\integrations\better-sidebar
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\integrations\desktop
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\integrations\better-sidebar
 
 主仓库只跟踪配置/补丁清单、版本锁定及自有业务，不直接纳入整个上游源码。创建独立源码目录时再添加精确忽略规则，不改写真实 Profile。
 
 **已知源码落点：**
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\integrations\desktop\dsh-plugin-desktop\package.json
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\integrations\desktop\dsh-plugin-desktop\cordis.patch.yml
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\integrations\desktop\dsh-plugin-desktop\src
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\integrations\better-sidebar\package.json
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\integrations\better-sidebar\cordis.patch.yml
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\integrations\better-sidebar\src\client
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\integrations\desktop\dsh-plugin-desktop\package.json
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\integrations\desktop\dsh-plugin-desktop\cordis.patch.yml
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\integrations\desktop\dsh-plugin-desktop\src
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\integrations\better-sidebar\package.json
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\integrations\better-sidebar\cordis.patch.yml
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\integrations\better-sidebar\src\client
 
 上述具体修改必须先读取固定 tag 的本地源码与 AGENTS.md；不存在的文件不得凭 master 示例创建同名替身。装配已满足需求时不加补丁。
 固定上游 tag 只作为基线，二开包须有可区分的自有 build/revision；不得修改代码后仍冒充未修改上游发行包。无远端 push 授权时可以仅做本地分支/补丁。
 
 **新增主仓库交付物：**
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\release\oasis-distribution-manifest.json
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\release\oasis-upstream-patches.md
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\release\oasis-distribution-manifest.json
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\release\oasis-upstream-patches.md
 
 **步骤：**
 1. 取得固定 tag 的本地源码并记录 commit、锁文件与来源；不使用浮动 latest，不自动发布远程 fork。
@@ -510,7 +510,7 @@ G-SKILL 包含两个独立条件：用户接受明确的保护范围，以及固
 ### 阶段 8：最小业务验收、发布与定期升级
 
 **新增验收入口：**
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-unified-business-acceptance.md
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-unified-business-acceptance.md
 
 **步骤：**
 1. 在同一固定组合、两个隔离测试 Workspace 中执行第 8 节验收用例。
@@ -576,7 +576,7 @@ G-SKILL 包含两个独立条件：用户接受明确的保护范围，以及固
 ## 9. 验证命令与证据预算
 
 Shell：Windows cmd。以下为后续阶段命令，不是本轮执行结果。
-工作目录：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service
+工作目录：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service
 
 执行前用 where node / where pnpm 确定现有工具，不自动联网安装或修全局 PATH。
 
@@ -599,15 +599,15 @@ pnpm --config.verify-deps-before-run=false run verify
 ## 10. 规划、阶段 1 落盘范围及阶段 2 起点
 
 最初落盘及 R2 修订仅涉及以下两份文件：
-1. D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\plans\2026-09-05-oasis-unified-workbench-implementation-plan.md
-2. D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\AGENTS.md
+1. %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\plans\2026-09-05-oasis-unified-workbench-implementation-plan.md
+2. %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\AGENTS.md
 
 上述 R2 修订当时未实施 UI，也未修改 SDK/锁文件、已有 Skill、Host/Profile 或业务代码。
 
 阶段 1 已获授权并迭代至 V3.1 离线合成原型，新增：
-3. D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\design\oasis-unified-workbench-ui.md
-4. D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\design\oasis-unified-workbench-ui.html
-5. D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\design\oasis-unified-workbench-ui-acceptance.md
+3. %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\design\oasis-unified-workbench-ui.md
+4. %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\design\oasis-unified-workbench-ui.html
+5. %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\design\oasis-unified-workbench-ui-acceptance.md
 
 阶段 1 未修改 SDK/锁文件、已有 Skill、Host/Profile 或业务代码，未调用模型/API，也未提交或推送。
 

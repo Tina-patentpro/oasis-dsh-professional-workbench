@@ -11,7 +11,7 @@
 ✓ Lockfile passes supply-chain policies (verified 1d ago)
 
 dependencies:
-+ oasis-slot-evidence-probe link:D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研/tests/fixtures/oasis-slot-evidence-probe
++ oasis-slot-evidence-probe link:%OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研/tests/fixtures/oasis-slot-evidence-probe
 
 Already up to date
 Done in 669ms using pnpm v11.19.0

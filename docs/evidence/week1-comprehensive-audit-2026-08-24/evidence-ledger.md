@@ -14,7 +14,7 @@
 | 两个 Skill 官方校验 | STATIC | 明确 Python 路径、`-X utf8`、`quick_validate.py` | 0、0 | `runtime/skill-validator-final.txt` | 首次 PATH/GBK 失败保留在同目录历史文件中 |
 | 实际顶层依赖版本 | SUPPLY | `pnpm list --depth 0`，正常权限读取 store | 0；6 packages | `runtime/pnpm-list-depth0-final.txt` | 沙箱内首次 SQLite 失败不计通过 |
 | 包装器参数防注入 | SECURITY | 假 `dsh.cmd` + 含 `&` 参数 | **injected=true** | `static/wrapper-shell-challenge.txt` | 证明 `shell:true` 会二次解释参数 |
-| 真实 DSH Home 拒绝门 | SECURITY | `--home C:\Users\TinaD\.dsh --print-home` | **0，直接接受** | `static/wrapper-real-home-challenge.txt` | 未运行任何写命令，真实 Profile 未改变 |
+| 真实 DSH Home 拒绝门 | SECURITY | `--home %USERPROFILE%\.dsh --print-home` | **0，直接接受** | `static/wrapper-real-home-challenge.txt` | 未运行任何写命令，真实 Profile 未改变 |
 | IPv6 loopback | UNIT | `http://[::1]:1` 预检 | 1，被误判非 loopback | `static/ipv6-loopback-challenge.txt` | IPv4 loopback 仍通过 |
 | 隔离 Bundle/Host/Slot/Browser | HOST/BROWSER | 新临时 DSH_HOME + 本机 Edge | 0；浏览器 1/1 | `runtime/full-verifier-console.txt`；`runtime/verifier-browser-tap.txt` | 不证明生产、Agent 凭据链或专业生成 |
 | Client bundle 提供 | HTTP/BROWSER | Browser response listener | HTTP 200 | `browser/plugin-responses.json` | 仅当前隔离 Host |

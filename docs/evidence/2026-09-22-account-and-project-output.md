@@ -14,7 +14,7 @@
 
 执行器：显式powershell.exe，login=false；Python调度固定私有Node24.19.0。复用原有source-promotion依赖树，没有安装第三套环境。测试前171文件字节快照保存在本地证据目录。
 
-证据根：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\s6-account-20260922
+证据根：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\s6-account-20260922
 
 | 验证 | 结果 |
 |---|---|
@@ -39,9 +39,9 @@
 
 ## 09-22 原开发副本安装与启动
 
-恢复快照：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913\backups\s6-before-account-20260922
+恢复快照：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913\backups\s6-before-account-20260922
 
-安装证据：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913\evidence\s6-account-20260922
+安装证据：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913\evidence\s6-account-20260922
 
 执行器仍为显式powershell.exe。s6-account-deploy.py复用既有有界安装脚本，绑定本批已验证输入与全新备份路径；s6-account-launch.py复用既有启动器并保存旧准入，不修改用户设置。助手未调用真实短信、登录、上传或生成。
 
@@ -58,8 +58,8 @@
 
 ## 用户返回的两项界面证据
 
-- C:\Users\TinaD\AppData\Local\Temp\codex-clipboard-feecf6b2-6114-4836-80a6-ffbd88851d18.png，SHA-256 E7395314BE1BE11A359C46290A8C2D25067F547B2D1F773A9D9A0F3BD2723E66：原开发Desktop2.0.9原生设置显示手机验证码登录、手机号/验证码空框、发送/登录按钮及项目绑定区。旧origin/JWT/环境/默认来源/保存目录控件不再显示。截图仅展示验证码模式，密码模式交互尚未单独展示；没有登录成功证据。
-- C:\Users\TinaD\AppData\Local\Temp\codex-clipboard-59dae01d-a003-44fb-be7a-ef9863f3c428.png，SHA-256 EE6133EA859D9085BCAD7B917D1CEBEF57C79FD729EBA0ABF05E403004B60CBB：workspace-b新业务任务选中本地Skills，输入为空、暂无生成内容。本地Skills未启用提示与第一张图未勾选真实模型生成一致；默认来源选择与允许真实模型调用是不同状态，不能将此图当作生成已可用证据。
+- %USERPROFILE%\AppData\Local\Temp\codex-clipboard-feecf6b2-6114-4836-80a6-ffbd88851d18.png，SHA-256 E7395314BE1BE11A359C46290A8C2D25067F547B2D1F773A9D9A0F3BD2723E66：原开发Desktop2.0.9原生设置显示手机验证码登录、手机号/验证码空框、发送/登录按钮及项目绑定区。旧origin/JWT/环境/默认来源/保存目录控件不再显示。截图仅展示验证码模式，密码模式交互尚未单独展示；没有登录成功证据。
+- %USERPROFILE%\AppData\Local\Temp\codex-clipboard-59dae01d-a003-44fb-be7a-ef9863f3c428.png，SHA-256 EE6133EA859D9085BCAD7B917D1CEBEF57C79FD729EBA0ABF05E403004B60CBB：workspace-b新业务任务选中本地Skills，输入为空、暂无生成内容。本地Skills未启用提示与第一张图未勾选真实模型生成一致；默认来源选择与允许真实模型调用是不同状态，不能将此图当作生成已可用证据。
 
 本轮只登记用户截图和读取当前保存组件说明，未改代码、Profile、进程或凭据，未调用任何真实服务。两项截图文件哈希读取退出0。
 

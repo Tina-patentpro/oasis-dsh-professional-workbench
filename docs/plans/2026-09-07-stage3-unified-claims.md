@@ -76,7 +76,7 @@
 - A1–A3 本地实现已完成，状态 **STATIC_ONLY**：可创建统一权利要求书草稿、按七个页签编辑、切换来源并持久化；正式生成仍禁用。未将新模板提交到旧 mock/API 面板。
 - v1/v2/v3 通过显式迁移读取为 v4；测试核对旧运行/哈希保持不变、revision 冲突、旧客户端元数据丢失拒绝、未解决运行的输入锁定。未迁移真实 Profile。
 - TDD 记录：新 schema、目录、来源方法及选项卡测试先失败；补齐实现后通过。Host 旧 mock 入口先触发错误执行路径，加入阻止逻辑后返回 GENERATION_NOT_ENABLED，未读取材料或调用 mock。
-- 2026-09-07，Shell：cmd；工作目录 `D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service`。
+- 2026-09-07，Shell：cmd；工作目录 `%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service`。
   - `node --test --test-reporter=spec test/workbench-v4-contract.test.mjs test/unified-generation-ui.test.mjs test/workbench-migration.test.mjs test/workbench-domain.test.mjs test/workbench-repository.test.mjs test/workbench-model.test.mjs test/workbench-store.test.mjs test/workflow-catalog.test.mjs test/workbench-persistence.test.mjs test/workbench-v3-contract.test.mjs test/workbench-service.test.mjs test/workbench-contract.test.mjs test/workbench-rpc.test.mjs test/workbench-remote.test.mjs test/panel-persistence-ui.test.mjs test/panel-local-loop-ui.test.mjs test/embedded-workspace-host.test.mjs test/workspace-context-bridge.test.mjs test/host-tool.test.mjs test/panel-keyboard.test.mjs`：161/161，退出码 0。
   - `pnpm run build`：退出码 0；已更新本地 client 构建文件，未安装到真实 Profile。
   - 构建后 `node --test --test-reporter=spec test/client-build-contract.test.mjs test/client-panel-contract.test.mjs test/bundle-contract.test.mjs test/package-contract.test.mjs`：25/25，退出码 0。
@@ -122,16 +122,16 @@
 
 #### 运行环境与最小证据
 
-- 使用已安装 Desktop 2.0.5 的隔离启动，`DSH_HOME` 为 `D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\stage2-desktop`，独立 user-data-dir 为同根 `.dsh-test\stage2-desktop-userdata`；明确开启合成开关，未改真实 Profile。实际页面回报 Desktop 2.0.5；沿用阶段 2 锁定的内置 DSH rc.1 / Sidebar 0.18.0 组合，没有升级或重新解析 latest。
+- 使用已安装 Desktop 2.0.5 的隔离启动，`DSH_HOME` 为 `%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\stage2-desktop`，独立 user-data-dir 为同根 `.dsh-test\stage2-desktop-userdata`；明确开启合成开关，未改真实 Profile。实际页面回报 Desktop 2.0.5；沿用阶段 2 锁定的内置 DSH rc.1 / Sidebar 0.18.0 组合，没有升级或重新解析 latest。
 - 本次 Workspace：`3cdf1fd9-ba0c-4cac-aa6d-8809c1078ae2`；新任务：`7674663b-eec4-4f8f-a946-936cf72c7971`；版本 1 运行：`run-8cb9b02a-e204-4938-939a-a17eb4142bd8`。均为批准隔离环境标识。
-- 实际输出：`D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\stage2-workspaces\workspace-b\stage3-api-20260907\patent-claims.md`，337 字节，SHA-256 `cb58b043b83800ea814e4529b783d1f4e2e1a9629e9510fcb294c0e678a49aec`，与已审核 artifact 一致。同目录 `patent-claims.oasis.json` 明示 `unified-fixture` / `oasis-api` / `synthetic` / `approved`。
-- 截图目录：`D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\output\playwright\stage3-20260907`。关键文件：`function-center.png`、`native-settings.png`（遮挡问题）、`saved-conversation-draft.png`、`synthetic-local-result.png`、`claims-restored.png`；均为真实隔离 Desktop 界面，不是新原型或真实生成证据。
-- 真实目录 `C:\Users\TinaD\.dsh`（14143 个条目）与 `C:\Users\TinaD\AppData\Roaming\DSH Desktop`（6390 个条目）使用已有基线模块采集内容哈希，链接不跟随。Desktop 关闭后比对 `changes=[]`，退出 0。原始路径/哈希清单只保存在已忽略的 `.dsh-test\stage3-baselines`，不随截图或发布包分发。
+- 实际输出：`%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\stage2-workspaces\workspace-b\stage3-api-20260907\patent-claims.md`，337 字节，SHA-256 `cb58b043b83800ea814e4529b783d1f4e2e1a9629e9510fcb294c0e678a49aec`，与已审核 artifact 一致。同目录 `patent-claims.oasis.json` 明示 `unified-fixture` / `oasis-api` / `synthetic` / `approved`。
+- 截图目录：`%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\output\playwright\stage3-20260907`。关键文件：`function-center.png`、`native-settings.png`（遮挡问题）、`saved-conversation-draft.png`、`synthetic-local-result.png`、`claims-restored.png`；均为真实隔离 Desktop 界面，不是新原型或真实生成证据。
+- 真实目录 `%USERPROFILE%\.dsh`（14143 个条目）与 `%USERPROFILE%\AppData\Roaming\DSH Desktop`（6390 个条目）使用已有基线模块采集内容哈希，链接不跟随。Desktop 关闭后比对 `changes=[]`，退出 0。原始路径/哈希清单只保存在已忽略的 `.dsh-test\stage3-baselines`，不随截图或发布包分发。
 - 已关闭本次隔离 Desktop。CDP 的 Browser.close 因目标正常退出而抛出连接关闭错误（命令退出 1），随后独立进程/监听检查返回 `DesktopProcesses=0; IsolatedPortListeners=0`、退出 0；不将关闭脚本自身冒记为成功。
 
 #### 新鲜验证与边界
 
-Shell：cmd；验证工作目录 `D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service`。
+Shell：cmd；验证工作目录 `%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service`。
 
 1. 设置/新任务偏好、功能中心/原生入口测试先红后绿；定向设置 29/29、UI/协调器 25/25，均退出 0。首次全测 321/322，失败来自旧测试仍要求功能选择页的任务改名框；将该断言放回历史任务页保留改名覆盖后，定向 5/5，退出 0。
 2. 最终 `pnpm run verify` 使用仅当前命令生效的仓库本地 npm cache：构建、322/322 测试、`npm pack --dry-run --json` 均完成，整条退出 0；打包 57 项，无测试/Profile。没有修改全局 npm 配置。此前 PowerShell 包装器被本机执行策略或原生命令 stderr 处理打断，未当作 verify 通过；最终使用 cmd 包装器运行。
@@ -151,7 +151,7 @@ Shell：cmd；验证工作目录 `D:\OneDrive\4、董娣相关\9、绿洲慧写4
 - 本目标首轮为实际进展：新增受控 Desktop 补丁和本地装配，补丁副本原生设置关闭操作通过；未执行开发提交，C2/C3/C4 尚待完成。
 - 根因复现：原设置关闭按钮中心命中 Sidebar 的“功能中心”，失败断言退出 1。原生 Settings 自身 z-index=1000，但其祖先 Desktop `#root` 同时具有 fixed、translateZ(0)、isolation:isolate，形成低层级上下文；Sidebar 是 body 的另一个层级（25）。因此不是绿洲设置组件的问题，也不能仅降 Sidebar z-index 解决。
 - 最小实验先移除 fixed/transform 后仍失败；补充 computed-style 证据定位到同一根容器上的 isolation。统一移除根容器层叠隔离后鼠标关闭成功。实验仅作根因证据，不作为已装配验收。
-- 正式补丁位于 `D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\patches\desktop-2.0.5`：只变 Desktop 自有 `src/client/extended-styles.ts` 的根容器定位/transform/隔离，不改原生 Slot、业务 DOM 或 Sidebar 私有 store。保持 36px 顶部留白、标题栏独立层级和 shell-overlay 的既有 transform。上游版本仍为 2.0.5，自有 revision 为 oasis-frame-1。
+- 正式补丁位于 `%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\patches\desktop-2.0.5`：只变 Desktop 自有 `src/client/extended-styles.ts` 的根容器定位/transform/隔离，不改原生 Slot、业务 DOM 或 Sidebar 私有 store。保持 36px 顶部留白、标题栏独立层级和 shell-overlay 的既有 transform。上游版本仍为 2.0.5，自有 revision 为 oasis-frame-1。
 - `scripts/assemble-stage3-desktop.mjs` 是此补丁的本地装配入口，不是诊断器：校验安装源 package/client/map 的固定哈希，在全新 `.dsh-test\stage3-desktop-app` 中复制运行时并应用精确补丁；拒绝覆盖、重定向与未知输入。源文件没有被改写，未改真实 Profile、升级版本或下载依赖。首次预检发现 sourcemap 保留 `${DESKTOP_FRAME_HEIGHT}` 而编译输出使用 36px，未复制任何文件；加入该精确源代码形式的测试后装配退出 0。
 - TDD：补丁缺失时行为测试红灯；最终 `node --test tests\desktop-frame-patch.test.mjs` 3/3，退出 0，覆盖原生弹窗层级策略、未知/重复/已打补丁输入拒绝及 sourcemap 帧高度变量保留。只修改 CSS，生成行数保留，map 的源内容同步修正。
 - 实际运行复制的 `.dsh-test\stage3-desktop-app\DSH Desktop.exe`，不是修改系统安装，也不是浏览器响应替换；复用批准隔离 DSH_HOME/user-data-dir。原生页面报告 compatibility / Desktop 2.0.5；测试没有注入 CSS，确认根容器 absolute/none/auto、Settings 关闭按钮可命中并实际点击关闭、关闭后工作台仍在。1600×1000 CSS 视口中标题栏高度 36、内容区 y=36/high=964 断言通过，退出 0。
@@ -203,7 +203,7 @@ Shell：cmd；包内命令工作目录为仓库的 `packages/oasis-professional-
 - Store→RPC→Host→真实临时文件→公开原生打开接口的双来源链路、已保存文件 UI/归属/路径/能力拒绝及协调器测试：`node --test test\unified-generation-service.test.mjs test\saved-file-open.test.mjs test\function-center.test.mjs`，10/10，退出 0。
 - Web 策略测试先因缺函数红灯，最小实现后通过；最终根目录四项补丁测试 8/8，退出 0。公开组件/构建接线受影响测试 12/12，退出 0。
 - `pnpm.cmd run build` 触发自动依赖安装并因无 TTY 拒绝清空模块目录，退出 1；未允许 purge 或更改全局设置。改用现有依赖的 `npm.cmd run build`，退出 0。最终同一 verify 脚本由 `npm.cmd run verify` 执行：构建、326/326、pack dry-run 59 项全部完成，退出 0；仅当前命令使用项目本地 npm cache。
-- 真实 `C:\Users\TinaD\.dsh` 与 `C:\Users\TinaD\AppData\Roaming\DSH Desktop` 前后内容哈希比较 `changes=[]`，退出 0，原始清单仅留 `.dsh-test/stage3-safe-file-baselines`。最终独立检查 `DesktopProcesses=0; IsolatedPortListeners=0`，退出 0。
+- 真实 `%USERPROFILE%\.dsh` 与 `%USERPROFILE%\AppData\Roaming\DSH Desktop` 前后内容哈希比较 `changes=[]`，退出 0，原始清单仅留 `.dsh-test/stage3-safe-file-baselines`。最终独立检查 `DesktopProcesses=0; IsolatedPortListeners=0`，退出 0。
 - 未暂存、提交、推送、发布或调用真实生成，保留全部既有阶段 3 修改。
 
 **剩余顺序：**C2 只收口必要的完整宽窄视觉/扩展模式及保存目录前缀真实使用，不继续建立环境诊断工具链；然后 C3 完成开发提交，再 C4 独立审计、修复复验、修复提交及推送。模式或截图再次形成重复外部阻塞时明确说明边界，不无限重试或提前宣称 G-UNIFIED。

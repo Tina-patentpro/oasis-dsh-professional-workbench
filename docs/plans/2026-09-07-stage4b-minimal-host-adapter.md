@@ -23,12 +23,12 @@
 ## 2. 文件白名单
 
 新增：
-- `D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\dsh-generation-adapter.js`
-- `D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\test\dsh-generation-adapter.test.mjs`
-- `D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\2026-09-07-stage4b-minimal-host-adapter.md`
+- `%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\dsh-generation-adapter.js`
+- `%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\test\dsh-generation-adapter.test.mjs`
+- `%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\2026-09-07-stage4b-minimal-host-adapter.md`
 
 修改：
-- `D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\tests\integration\stage4a-native-llm.test.mjs`：保留原生暴露对照，增加调用产品适配器后的无原文断言，不另建集成框架。
+- `%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\tests\integration\stage4a-native-llm.test.mjs`：保留原生暴露对照，增加调用产品适配器后的无原文断言，不另建集成框架。
 - AGENTS.md、本计划及主计划仅同步准确状态，不清理其他历史段落。
 
 不改 index.js、业务状态机、客户端、依赖/锁文件、Sidebar/Desktop/DSH 包、凭据或 Profile。新增模块没有自动加载和真实执行入口；后续接线时才声明所需 SDK 依赖及 capability。
@@ -91,9 +91,9 @@ const result = await adapter.generate({
 命令（cmd.exe）：
 
 ```cmd
-node --test "D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\test\dsh-generation-adapter.test.mjs" "D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\test\unified-generation-service.test.mjs"
-node --test "D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\tests\integration\stage4a-native-llm.test.mjs"
-git -C "D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研" diff --check
+node --test "%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\test\dsh-generation-adapter.test.mjs" "%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\test\unified-generation-service.test.mjs"
+node --test "%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\tests\integration\stage4a-native-llm.test.mjs"
+git -C "%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研" diff --check
 ```
 
 ## 5. 停点与随后接入

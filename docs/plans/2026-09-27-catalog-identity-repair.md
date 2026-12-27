@@ -36,7 +36,7 @@
 - 原已安装账户修正版109项哈希仍匹配旧artifact；本候选尚未安装。旧快照缺字段保持可读、不填默认或重算哈希；未知创建不重发。
 - 已请求用户保存并正常退出原开发Desktop；此前退出许可已用于账户修正版安装，不复用。下一步新备份、限定安装、准入/启动及保全核验，再验实际只读核对；无真实上传/生成授权。
 
-证据：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\2026-09-27-catalog-identity-repair.md。
+证据：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\2026-09-27-catalog-identity-repair.md。
 
 - 用户本批回复“开发副本已退出”后进程检查为空，13,707文件新备份校验；deploy backup/pack/install/finalize、launch refresh/check/start/runtime、post全部退出0。109安装文件匹配，13项许可变化、13,694原文件保持、其他依赖不变。
 - 准入v3仅刷新固定哈希；新run 3154a598-d6e6-4f5b-80f3-c8a481919f5f renderer healthy，主PID51444，Host127.0.0.1:43121。21项保护文件及两项日常控制文件保持，193项源码/构建仍匹配已验证候选。

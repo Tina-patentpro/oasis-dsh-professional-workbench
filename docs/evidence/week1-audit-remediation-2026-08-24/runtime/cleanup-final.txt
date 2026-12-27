@@ -7,6 +7,6 @@ successful_verifier_temp_cleaned=true
 real_dsh_home_targeted=false
 
 Removed exact paths:
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week1-remediation-eKejJF
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week1-remediation-1D38ru
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week1-remediation-qieLBc
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week1-remediation-eKejJF
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week1-remediation-1D38ru
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week1-remediation-qieLBc

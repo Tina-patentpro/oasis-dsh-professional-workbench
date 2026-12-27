@@ -14,7 +14,7 @@
 
 2026-09-02 本轮只读复核：
 
-1. 权威合同 D:\OneDrive\4、董娣相关\3、绿洲慧写3.0\绿洲前端\API接口文档-用户端.md 的 SHA256 仍为 `429357f3e60e39aeaae1c879c475d629633e88f5a1f71975c618c6899768feb1`；第三批冻结的 83 个包文件无漂移。
+1. 权威合同 %OASIS_SYNC_ROOT%\3、绿洲慧写3.0\绿洲前端\API接口文档-用户端.md 的 SHA256 仍为 `429357f3e60e39aeaae1c879c475d629633e88f5a1f71975c618c6899768feb1`；第三批冻结的 83 个包文件无漂移。
 2. 上次副本构建因 `ansis` 无法解析退出 1。源依赖实际存在；本轮枚举源 node_modules 得到 2,942 个普通文件、646 个目录链接、0 个文件链接，646 个链接最终目标全部位于该 node_modules 内。采用保留目录结构、重新定位内部链接的最小算法即可，无需做通用包管理器或依赖扁平化。
 3. 上次真实 Profile 的一个 session 文件和 session_projcache.json 内容发生变化。这里只确认历史漂移，未确认归因，也未在本轮重新证明真实 Profile 当前静止；不得将“用户同时使用 DSH”写成已证实原因。
 4. runner 的 finally 用同一 try 包住所有后检，Profile 比较失败会跳过仓库、API、HEAD、暂存区检查。上次由独立收尾脚本补齐，不代表 runner 本身正确。
@@ -22,14 +22,14 @@
 6. 当前官方 DSH 设置 UI 的 ConfigurablePluginsTabController 只显示“已服务命名空间 ∩ 已注册 settings.plugin.item 卡”。Oasis 源码目前只有 Host settings 注册，没有 Client 设置卡。**这是静态确认的原计划前提缺口，尚无浏览器复现证据。**不能用内部 Store/RPC 写入地址或凭据来冒充公共产品 UI 配置。
 7. 暂存区仍为空，第三批 dirty 变更和第四批未提交资产存在。本轮 git 另报全局 ignore 文件不可读；执行时记录此限制，不据此修改全局 Git 配置。
 
-来源：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase4-2026-09-02\audit-report.md 及其中 attempt-001/002 证据。本轮未重跑测试；此前的 271/55/19 仅作回归参考，不作本轮通过结论。
+来源：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase4-2026-09-02\audit-report.md 及其中 attempt-001/002 证据。本轮未重跑测试；此前的 271/55/19 仅作回归参考，不作本轮通过结论。
 
 ## 2. 范围与放行边界
 
 ### 本修复允许修改
 
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\scripts\verify-oasis-api-phase4.mjs
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\tests\scripts\oasis-api-phase4-contract.test.mjs
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\scripts\verify-oasis-api-phase4.mjs
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\tests\scripts\oasis-api-phase4-contract.test.mjs
 
 新增输出仅放在全新证据 attempt 和全新系统临时目录。本文是本轮唯一新增文档。
 
@@ -91,7 +91,7 @@
 
 **注意：** 修复的是验证流程，不是恢复或修改真实 Profile。
 
-1. 准备阶段正式运行前，请用户暂停会写 C:\Users\TinaD\.dsh 的 DSH 任务，给出静止窗口；代理不代为关停用户进程。
+1. 准备阶段正式运行前，请用户暂停会写 %USERPROFILE%\.dsh 的 DSH 任务，给出静止窗口；代理不代为关停用户进程。
 2. runner 在构建之前对整个真实 Profile 做三次强快照，相邻快照至少间隔 5 秒。凭据文件仍只读哈希；链接只比较目标文本，不遍历。
 3. 哈希读取前后校验文件 stat；内容、文件集合、大小/时间或链接目标变化、读取失败均判定不稳定。三次内容比较一致仅是前置门禁，不宣称运行全程已静止。
 4. 不稳定时不复制构建、不安装、不启动 Host，记录差异并退出；不得反复“刷新基线直到变绿”、排除 session/cache 或归因于用户以放行。
@@ -111,11 +111,11 @@
 
 ## Task 5：独立复验与交付
 
-正式执行时，首次新建 D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase4-remediation-2026-09-02\attempt-001 保存修复 RED/GREEN/台账。
+正式执行时，首次新建 %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase4-remediation-2026-09-02\attempt-001 保存修复 RED/GREEN/台账。
 
 准备阶段现场沿用原验证证据根的新 attempt-003（不存在时才创建；存在则停止，不复用），运行根用新 mkdtemp `oasis-dsh-p4-*`。每种模式独立副本/缓存/输出，不复用 rSYbJi。
 
-工作目录：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研。
+工作目录：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研。
 
 ```cmd
 node --test tests/scripts/oasis-api-phase4-contract.test.mjs

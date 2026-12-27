@@ -26,7 +26,7 @@
 执行器为显式 `cmd.exe`；通过既有隔离运行器固定私有 Node、DSH_HOME、用户目录和 npm 缓存。主 node_modules 未更新。
 
 路径前缀：
-D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\source-promotion-20260915
+%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\source-promotion-20260915
 
 | 检查 | 收据/日志 | 结果 |
 |---|---|---|
@@ -36,14 +36,14 @@ D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\source-promotio
 | 最终 `npm run verify` | check-1789875726575201100.json / .log | 构建、484 测试通过，0 失败、2 个旧路径条件跳过；pack dry-run 94 项，整体退出 0 |
 
 第一次 verify 暴露已有测试运行器将中文绝对路径写入 UTF-8 npm.cmd，在当前代码页 936 下不能执行的问题。本批只做一次最小本地修正：隔离 npm.cmd 改用 ASCII `%~dp0` 相对定位同一私有 Node，并同步原运行器的期望字节；未改变 App/系统 shell 或代码页，也未改全局 npm。旧 shim 字节保留于：
-D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\s6-mapping-20260920-npm-before.cmd
+%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\s6-mapping-20260920-npm-before.cmd
 
 复核方式为单代理代码复核，不冒充独立审计。重点检查无权限升级/无真实副作用、当前草稿和绑定归属、响应脱离源对象、旧执行防重发回归以及历史变更保全。
 
 最终 163 项输入与隔离测试副本哈希一致，相比上一批仅 7 项既有源/测试文件变更及 1 个新增测试；package、lock、补丁配置未变。两份 lib 重新构建后与上一批保持一致，无需回写。两项候选 pin 哈希保持，原候选完整启动预检退出 0；未启动候选。`git diff --check` 退出 0。
 
 输入哈希、红/绿/失败后修正的全部日志哈希与收据、候选 pin 及预检结果：
-D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\s6-mapping-20260920\verification.json
+%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\s6-mapping-20260920\verification.json
 
 ## 后续与不可替代的证据
 

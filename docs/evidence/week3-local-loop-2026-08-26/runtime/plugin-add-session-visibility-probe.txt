@@ -1,6 +1,6 @@
 
 dependencies:
-+ oasis-session-visibility-probe link:C:/Users/TinaD/AppData/Local/Temp/oasis-dsh-week3-RkiZG5/packages/oasis-session-visibility-probe
++ oasis-session-visibility-probe link:%USERPROFILE%/AppData/Local/Temp/oasis-dsh-week3-RkiZG5/packages/oasis-session-visibility-probe
 
 Already up to date
 Done in 342ms using pnpm v11.19.0

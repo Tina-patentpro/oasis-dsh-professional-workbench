@@ -13,7 +13,7 @@
 
 ## 建议的最小范围扩展（待批准）
 
-1. 仅在新的 D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913\delivery-s3c-integrity-pair-20260915 中复制原开发EXE，保留旧包。
+1. 仅在新的 %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913\delivery-s3c-integrity-pair-20260915 中复制原开发EXE，保留旧包。
 2. 用Windows资源更新接口或已有等价打包工具，仅将副本Integrity/ElectronAsar资源中目标ASAR的value改成已验证新归档JSON header SHA256。不改文件路径/算法、图标、版本、其他资源、代码节或Fuse。不得关闭校验，不使用用户签名凭据，不新增下载安装工具。工具不可用则停止。
 3. 读取回验EXE全部资源，除目标资源外相同；PE代码节与非资源节内容相同，允许资源布局与相应PE尺寸/校验和随标准资源更新变化；Fuse全部位逐字节不变，签名状态仍准确记录为未签名。归档22094成员再次复核；仅已批准两个Markdown成员内容变化。
 4. 正常退出态重新确认，创建新的完整用户态备份并额外备份原EXE/ASAR及pins。日常新基线只读对比；任何漂移停止。

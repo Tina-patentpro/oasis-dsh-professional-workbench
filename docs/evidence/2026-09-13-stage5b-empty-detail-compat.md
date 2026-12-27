@@ -6,7 +6,7 @@
 
 ## 测试证据
 
-cmd.exe；工作目录 D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service。
+cmd.exe；工作目录 %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service。
 
 - 红灯：node --test test/oasis-api-detail-legacy.test.mjs，3通过/1失败，退出1；失败原因为 $.data.api_key 的 FORBIDDEN_CREDENTIAL_FIELD。
 - 绿灯：node --test test/oasis-api-detail-legacy.test.mjs test/oasis-api-contract.test.mjs test/oasis-remote-service.test.mjs，40/40通过，退出0。

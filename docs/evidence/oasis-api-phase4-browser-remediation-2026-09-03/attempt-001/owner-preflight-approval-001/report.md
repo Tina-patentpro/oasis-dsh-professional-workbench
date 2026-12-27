@@ -7,7 +7,7 @@
 
 本轮批准只覆盖浏览器独立预检及监管、清理切换到所有者上下文。实际身份为 LAPTOP-THOMASK\TinaD（执行证据记录 SID）。没有启动 DSH CLI/Host、阶段 B/R4、业务请求或模型调用；没有修改产品/验证器源码、依赖、全局配置，没有提交。只新增本轮证据和一次性辅助脚本，使用新的隔离临时根。
 
-执行 Shell：cmd.exe；工作目录：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研。
+执行 Shell：cmd.exe；工作目录：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研。
 
 记录器执行的实际命令：
 
@@ -41,7 +41,7 @@ check-owner-closure.mjs：退出 0。所有者只读 CIM 两次采样（间隔�
 read-owner-folder-diagnostic.mjs：退出 0。在 A/B 同一隔离环境下查询 .NET 已知目录字符串、隔离根 ACL、Edge 文件版本，未读取真实浏览器 Profile 内容。
 
 - A/B 隔离根所有者均为 TinaD。
-- .NET ApplicationData / LocalApplicationData 返回各自隔离 os-home 路径；UserProfile 返回 C:\Users\TinaD，CommonApplicationData 返回 C:\ProgramData。
+- .NET ApplicationData / LocalApplicationData 返回各自隔离 os-home 路径；UserProfile 返回 %USERPROFILE%，CommonApplicationData 返回 C:\ProgramData。
 - 这证明环境字符串隔离不等于所有 Windows 已知目录 API 的 OS 级隔离；同时不能从单独 PowerShell/.NET 查询推断 Edge 内部相同调用已成功，或认定目录 ACL 是唯一根因。
 - 未恢复真实 APPDATA/HOME，没有增加绕过参数、修改注册表、放宽网络或再启动浏览器。
 

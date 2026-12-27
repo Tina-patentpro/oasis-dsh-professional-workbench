@@ -4,7 +4,7 @@ not ok 1 - real Cordis tools service lists and executes oasis_workbench_status
   ---
   duration_ms: 15.3323
   type: 'test'
-  location: 'D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service\\test\\host-runtime.integration.test.mjs:60:1'
+  location: '%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service\\test\\host-runtime.integration.test.mjs:60:1'
   failureType: 'testCodeFailure'
   error: |-
     Expected values to be strictly equal:
@@ -20,7 +20,7 @@ not ok 1 - real Cordis tools service lists and executes oasis_workbench_status
   actual: 'week-1-supplement'
   operator: 'strictEqual'
   stack: |-
-    TestContext.<anonymous> (file:///D:/OneDrive/4%E3%80%81%E8%91%A3%E5%A8%A3%E7%9B%B8%E5%85%B3/9%E3%80%81%E7%BB%BF%E6%B4%B2%E6%85%A7%E5%86%994.0%E9%A2%84%E7%A0%94/packages/oasis-professional-service/test/host-runtime.integration.test.mjs:82:12)
+    TestContext.<anonymous> (file:///D:/SYNC_ROOT/9%E3%80%81%E7%BB%BF%E6%B4%B2%E6%85%A7%E5%86%994.0%E9%A2%84%E7%A0%94/packages/oasis-professional-service/test/host-runtime.integration.test.mjs:82:12)
     async Test.run (node:internal/test_runner/test:1054:7)
     async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
   ...
@@ -29,7 +29,7 @@ not ok 2 - registers the week-two Host tool and loopback workbench RPC with owne
   ---
   duration_ms: 3.1414
   type: 'test'
-  location: 'D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service\\test\\host-tool.test.mjs:56:1'
+  location: '%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service\\test\\host-tool.test.mjs:56:1'
   failureType: 'testCodeFailure'
   error: |-
     Expected values to be strictly deep-equal:
@@ -51,7 +51,7 @@ not ok 2 - registers the week-two Host tool and loopback workbench RPC with owne
     0: 'tools'
   operator: 'deepStrictEqual'
   stack: |-
-    TestContext.<anonymous> (file:///D:/OneDrive/4%E3%80%81%E8%91%A3%E5%A8%A3%E7%9B%B8%E5%85%B3/9%E3%80%81%E7%BB%BF%E6%B4%B2%E6%85%A7%E5%86%994.0%E9%A2%84%E7%A0%94/packages/oasis-professional-service/test/host-tool.test.mjs:61:10)
+    TestContext.<anonymous> (file:///D:/SYNC_ROOT/9%E3%80%81%E7%BB%BF%E6%B4%B2%E6%85%A7%E5%86%994.0%E9%A2%84%E7%A0%94/packages/oasis-professional-service/test/host-tool.test.mjs:61:10)
     async Test.run (node:internal/test_runner/test:1054:7)
     async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
   ...
@@ -60,7 +60,7 @@ not ok 3 - creates the immutable week-two durable state status contract
   ---
   duration_ms: 4.1831
   type: 'test'
-  location: 'D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service\\test\\status.test.mjs:11:1'
+  location: '%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service\\test\\status.test.mjs:11:1'
   failureType: 'testCodeFailure'
   error: |-
     Expected values to be strictly deep-equal:
@@ -103,7 +103,7 @@ not ok 3 - creates the immutable week-two durable state status contract
       1: 'cn-invention-patent'
   operator: 'deepStrictEqual'
   stack: |-
-    TestContext.<anonymous> (file:///D:/OneDrive/4%E3%80%81%E8%91%A3%E5%A8%A3%E7%9B%B8%E5%85%B3/9%E3%80%81%E7%BB%BF%E6%B4%B2%E6%85%A7%E5%86%994.0%E9%A2%84%E7%A0%94/packages/oasis-professional-service/test/status.test.mjs:18:10)
+    TestContext.<anonymous> (file:///D:/SYNC_ROOT/9%E3%80%81%E7%BB%BF%E6%B4%B2%E6%85%A7%E5%86%994.0%E9%A2%84%E7%A0%94/packages/oasis-professional-service/test/status.test.mjs:18:10)
     async Test.run (node:internal/test_runner/test:1054:7)
     async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
   ...

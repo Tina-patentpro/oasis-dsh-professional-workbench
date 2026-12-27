@@ -1,7 +1,7 @@
-verification failed; preserved isolated diagnostics at C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week1-remediation-I3UbXY
+verification failed; preserved isolated diagnostics at %USERPROFILE%\AppData\Local\Temp\oasis-dsh-week1-remediation-I3UbXY
 Error: DSH Host readiness timeout
 
 
-    at Timeout.<anonymous> (file:///D:/OneDrive/4%E3%80%81%E8%91%A3%E5%A8%A3%E7%9B%B8%E5%85%B3/9%E3%80%81%E7%BB%BF%E6%B4%B2%E6%85%A7%E5%86%994.0%E9%A2%84%E7%A0%94/scripts/verify-week1-supplement.mjs:131:50)
+    at Timeout.<anonymous> (file:///D:/SYNC_ROOT/9%E3%80%81%E7%BB%BF%E6%B4%B2%E6%85%A7%E5%86%994.0%E9%A2%84%E7%A0%94/scripts/verify-week1-supplement.mjs:131:50)
     at listOnTimeout (node:internal/timers:588:17)
     at process.processTimers (node:internal/timers:523:7)

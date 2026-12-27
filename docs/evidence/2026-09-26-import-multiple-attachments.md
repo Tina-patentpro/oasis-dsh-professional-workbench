@@ -4,8 +4,8 @@
 
 ## 2026-09-27 Word 人工确认与保留关注
 
-- 用户截图 C:\Users\TinaD\AppData\Local\Temp\codex-clipboard-de160b9d-7acb-4fdd-9303-3ab1b947f6aa.png 显示 Sidebar 的“不支持预览”提示和下载另存为窗口。固定 Sidebar 的二进制文件组件提供下载回退，不具备本次 DOCX 内嵌预览证明；此前要求直接在 DSH 中打开的指示不够准确。
-- 位置不可用提示指向 D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913\user\Desktop。只读检查确认隔离启动器设置 USERPROFILE 为私有 user 目录，Desktop 子目录不存在；源码启动器与已装启动器哈希一致。这是另存为路径问题，不是已导入文件缺失。
+- 用户截图 %USERPROFILE%\AppData\Local\Temp\codex-clipboard-de160b9d-7acb-4fdd-9303-3ab1b947f6aa.png 显示 Sidebar 的“不支持预览”提示和下载另存为窗口。固定 Sidebar 的二进制文件组件提供下载回退，不具备本次 DOCX 内嵌预览证明；此前要求直接在 DSH 中打开的指示不够准确。
+- 位置不可用提示指向 %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913\user\Desktop。只读检查确认隔离启动器设置 USERPROFILE 为私有 user 目录，Desktop 子目录不存在；源码启动器与已装启动器哈希一致。这是另存为路径问题，不是已导入文件缺失。
 - 用户随后明确回复“我用word打开文件没有问题”，作为外部 Word 人工可用性证据记录，不提升为 DSH 自动调用 Word 或内嵌预览通过。
 - 2026-09-27T00:08:11+08:00，显式 PowerShell 按既有下载核验元数据逐项复查，退出0：6份已成功导入文件哈希均保持。仅更新验收文档，不改源码/运行配置、不创建 Desktop 目录、不重装或重新下载。
 - 保留关注：早先通用接口读取失败原因未定；另存为缺失目录未修复。本批目标已有直接使用已落盘文件的可用路径，因此不以新增 DOCX 预览或再次下载作为收口条件。目录补全方案未得到执行确认，不擅自实施。
@@ -15,10 +15,10 @@
 
 - 首次仅保存报告：清单 `.oasis-import-8ca0ad7f-c9ad-4904-b923-28019b1a83ed.jsonl` 的 selected/result 均为1项。用户随后回复“应该是我只选择了一项”，列表截图显示权利要求书未勾选、生成报告已勾选；不能把该次单文件结果视为漏下载。
 - 随后用户选择权利要求书时出现通用 IMPORT_REQUEST_FAILED 提示，当时没有新增清单或目标文件。只读核对安装108项及原5个成功文件无差异；未改代码、配置或自动重试。用户重新读取后回复“正常出现”，再明确操作一次导入。
-- 最新截图 C:\Users\TinaD\AppData\Local\Temp\codex-clipboard-e6c56506-642f-49be-9859-f532137aeb20.png 显示“关联及导入完成”，保存 `权利要求书-20260505-1742.docx`，清单 `.oasis-import-26bef671-72d0-4b83-8943-40de272333f1.jsonl`。
+- 最新截图 %USERPROFILE%\AppData\Local\Temp\codex-clipboard-e6c56506-642f-49be-9859-f532137aeb20.png 显示“关联及导入完成”，保存 `权利要求书-20260505-1742.docx`，清单 `.oasis-import-26bef671-72d0-4b83-8943-40de272333f1.jsonl`。
 - 显式 PowerShell 调用内存 Python 核验，退出0：新清单为原 workspace-a、账户33、网站项目193，仅选择权利要求书1项，finished=completed；目标15987字节，SHA-256为112318c9bb6580568735640f2e8f0df660a188fb361d939033866a89136a5540，与用户提供的网站下载文件完全一致。
 - 生成报告18615字节，同样与网站对照SHA-256完全一致。现有6个成功保存文件（3份Markdown、3份DOCX）均匹配各自原始intent；3份DOCX ZIP CRC及必要成员检查通过。未提取正文、覆盖/复制用户文件、请求网络或读取凭据。
-- 本次只新建核验元数据：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913\evidence\import-multiple-20260926\download-acceptance-1790437927243252800.json。
+- 本次只新建核验元数据：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913\evidence\import-multiple-20260926\download-acceptance-1790437927243252800.json。
 - 下一步只需用户从“打开 DSH 文件管理”分别打开权利要求书及生成报告，确认可打开、内容无异常。未知的早先接口失败原因保留，不把列表/哈希/ZIP证据提升为原生打开、项目文件接口或真实API生成验收。
 
 ## 网站对照与文件核验
@@ -32,7 +32,7 @@
 
 两文件 ZIP CRC 和 DOCX 必要成员检查通过；未提取正文、修改或复制文件到项目。`(1)` 是所提供本地文件名的一部分，不推定为服务器文件名。本次网站浏览器只读查看显示同一历史结果“下载生成文件（2 个）”，未点击下载/生成或改页面状态；未提取登录凭据。
 
-本机网站源码 D:\OneDrive\4、董娣相关\3、绿洲慧写3.0\绿洲前端\src\utils\file-url.ts 及对应测试，明确拆分逗号连接的多个 URL 并支持字符串数组；历史文件弹窗使用该解析结果逐文件处理。插件原先把整个字符串交给 `new URL`，得到含嵌入第二 URL 的单一路径，文件名只剩最后附件名称。离线回归明确重现漏列附件，与用户网站得到两文件、插件仅显示报告的现象一致，但未读取生产原始响应，不排除其他下载问题。
+本机网站源码 %OASIS_SYNC_ROOT%\3、绿洲慧写3.0\绿洲前端\src\utils\file-url.ts 及对应测试，明确拆分逗号连接的多个 URL 并支持字符串数组；历史文件弹窗使用该解析结果逐文件处理。插件原先把整个字符串交给 `new URL`，得到含嵌入第二 URL 的单一路径，文件名只剩最后附件名称。离线回归明确重现漏列附件，与用户网站得到两文件、插件仅显示报告的现象一致，但未读取生产原始响应，不排除其他下载问题。
 
 ## 本批修正
 
@@ -41,13 +41,13 @@
 - 原先最多 40 展示项隐含“一条历史只有正文加一个附件”，多文件会超过该上限。对齐既有 2000 项票据容量，分页仍按 20 条源记录；超量拒绝、不静默截断。100项选择、32 MiB/100 MiB、原来源/路径限制、禁止重定向和无 Bearer 下载不变。
 - 保留无覆盖保存、同内容跳过、项目/账户归属和既有文件。不改网站、日常 DSH、宿主版本或账户配置。
 
-计划：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\plans\2026-09-26-import-multiple-attachments.md。
+计划：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\plans\2026-09-26-import-multiple-attachments.md。
 
 ## 新鲜离线验证
 
 执行器：显式 PowerShell，原私有 Node v24.19.0，原固定依赖构建目录，独立临时 HOME 和既有 network-guard。复用原验证助手，新建本批证据目录，不创建第三套运行环境。
 
-证据目录：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\import-multiple-20260926。
+证据目录：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\import-multiple-20260926。
 
 1. `python .dsh-test/import-multiple-work.py baseline`：退出0，190项源码/构建一致，保存起始文件及 Git 差异，保护已有未提交工作。
 2. `python .dsh-test/import-multiple-work.py test test/website-import.test.mjs`：退出1，20通过、6新增回归失败；失败是漏列第二附件、数组被忽略、身份错误和展开仍只有40项等目标行为，不是环境错误。日志 test-1790434977984570000.log。
@@ -76,8 +76,8 @@
 - 新启动run为7cd44e48-748a-4723-92db-e9dcabe82df8；2026-09-26T15:17:11.162Z开始、15:17:15.340Z完成，renderer healthy。启动记录新于本批准入，不使用历史healthy代替。
 - `launch runtime` 和 `import-multiple-post.py` 退出0：安装108文件匹配本批包，源码/构建190项匹配已验证输入；17项设置/业务/项目文件保持，原三份Markdown及成功DOCX仍匹配各自原始清单哈希。两项日常控制文件在本次窗口不变，不扩大为整个日常Profile已验证，历史差异归因记录保留。
 
-备份目录：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913\backups\import-multiple-before-20260926。
+备份目录：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913\backups\import-multiple-before-20260926。
 
-安装及运行证据：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913\evidence\import-multiple-20260926。
+安装及运行证据：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913\evidence\import-multiple-20260926。
 
 下一步不再要求退出：在workspace-a打开“从网站导入”，重新读取原网站项目，同一2026-05-05 17:42历史记录应分别出现权利要求书及生成报告。用户仅勾选这两个尚未成功文件导入，再回传结果；不要选原三份已成功Markdown或申请文件审计报告，也不要解除关联。真实下载和原生打开仍为人工证据门禁。

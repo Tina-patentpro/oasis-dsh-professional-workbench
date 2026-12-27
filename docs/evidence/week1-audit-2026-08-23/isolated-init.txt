@@ -1,1 +1,1 @@
-dsh: initialized profile web at C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week1-audit-20260823\profiles\web
+dsh: initialized profile web at %USERPROFILE%\AppData\Local\Temp\oasis-dsh-week1-audit-20260823\profiles\web

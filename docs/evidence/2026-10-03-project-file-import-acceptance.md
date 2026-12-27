@@ -10,12 +10,12 @@
 
 > 网站接口读取失败或暂不支持；没有把失败当作空列表。请稍后明确重试。
 
-失败后原历史列表及其「网站历史正文和生成附件」标签保持，未把历史记录称为项目文件；已勾选 0 项。未点击关联/下载、解除关联、重新生成或重试。关闭弹窗后原未发送草稿保持。保存目标仍为 D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913\workspace-a。
+失败后原历史列表及其「网站历史正文和生成附件」标签保持，未把历史记录称为项目文件；已勾选 0 项。未点击关联/下载、解除关联、重新生成或重试。关闭弹窗后原未发送草稿保持。保存目标仍为 %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913\workspace-a。
 
 ## 合同对照及边界
 
-权威文档 D:\OneDrive\4、董娣相关\3、绿洲慧写3.0\绿洲前端\API接口文档-用户端.md 第 322、324、325 行列出 current 的 GET /api/files、GET /api/files/{fileId}、GET /api/files/{fileId}/metadata。
+权威文档 %OASIS_SYNC_ROOT%\3、绿洲慧写3.0\绿洲前端\API接口文档-用户端.md 第 322、324、325 行列出 current 的 GET /api/files、GET /api/files/{fileId}、GET /api/files/{fileId}/metadata。
 
-只读代码核对：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\website-import-client.js；项目文件分支使用 /api/files?projectId=...&page=...&pageSize=20，要求分页/身份/大小合同，并在下载前查元数据。此次 UI 错误不能区分 HTTP 错误、网络错误或响应合同不符；文档 current 标签也不代替运行证据。不猜测备用接口、不绕过项目归属、不使用历史附件代替该分支，不改服务端。
+只读代码核对：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\website-import-client.js；项目文件分支使用 /api/files?projectId=...&page=...&pageSize=20，要求分页/身份/大小合同，并在下载前查元数据。此次 UI 错误不能区分 HTTP 错误、网络错误或响应合同不符；文档 current 标签也不代替运行证据。不猜测备用接口、不绕过项目归属、不使用历史附件代替该分支，不改服务端。
 
 下一步仅需限定诊断这一请求的安全状态码/响应结构，再决定最小修正；列表恢复后请用户指定一个真实项目文件，方可做单项下载、无覆盖及哈希核验。现无可选项目文件清单，不请求用户重复下载历史附件。

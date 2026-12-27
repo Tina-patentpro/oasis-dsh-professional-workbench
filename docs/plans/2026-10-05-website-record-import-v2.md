@@ -30,13 +30,13 @@
 - 未新增模板、运行环境、网络接口或宿主补丁。离线包装器仅复用既有验证器，输出在本批新目录；未启动Desktop或Host。
 
 ## 新鲜证据
-执行入口：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\website-record-import-work.py
+执行入口：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\website-record-import-work.py
 最终定向：test-1791165911859267300.log，102通过/0失败/0跳过，退出0。
 最终完整：verify-1791165923739439700.log及同名JSON，构建/测试/pack各退出0，110包文件。
 最终输入：verified-1791165923739439700.json，199项SHA-256与主源码及固定构建逐项一致，后置复核退出0。
-以上证据均在D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\website-record-import-20261005。
+以上证据均在%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\website-record-import-20261005。
 git diff --check按仓库原有配置退出0；临时禁用autocrlf的检查会把原CRLF当作尾空白，未据此改写无关行或修改Git配置。
-详细结论：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\2026-10-05-website-record-import-v2.md。当前STATIC_ONLY，不是安装包/生产验收。
+详细结论：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\2026-10-05-website-record-import-v2.md。当前STATIC_ONLY，不是安装包/生产验收。
 
 ## 验收及停止条件
 离线测试：输入JSON、结构包装、空位、多地址、重排、越权、详情部分失败、选择变化、流式超限、无凭据附件、重定向拒绝、文件保全/旧清单、零文件关联、跨页选择及协议不匹配。

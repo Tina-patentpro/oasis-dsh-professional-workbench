@@ -52,7 +52,7 @@
 在 Windows cmd 中运行并保存 stdout、stderr 和退出码：
 
 ```cmd
-cd /d D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研
+cd /d %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研
 where dsh
 dsh --version
 node --version
@@ -68,7 +68,7 @@ Expected: DSH 为 `0.1.1-rc.2`；Git 命令明确报告当前目录不是仓库�
 
 **Step 3: 建立真实 Profile 只读基线**
 
-显式解析并核对 `C:\Users\TinaD\.dsh\profiles\web`；记录每个文件的相对路径、大小和 SHA-256。若目标解析到符号链接、junction 或非预期根，立即停止。
+显式解析并核对 `%USERPROFILE%\.dsh\profiles\web`；记录每个文件的相对路径、大小和 SHA-256。若目标解析到符号链接、junction 或非预期根，立即停止。
 
 **Step 4: 建立需求追溯表**
 
@@ -516,8 +516,8 @@ Expected: exit 0；生成 normal、expanded、hidden 和 A/B 项目切换截图�
 不得向全局 Python 静默安装 PyYAML。优先使用工作区已配置运行时或声明清晰的隔离环境；执行：
 
 ```cmd
-python C:\Users\TinaD\.codex\skills\.system\skill-creator\scripts\quick_validate.py .dsh\skills\dsh-plugin-development
-python C:\Users\TinaD\.codex\skills\.system\skill-creator\scripts\quick_validate.py .dsh\skills\oasis-rd-intake
+python %USERPROFILE%\.codex\skills\.system\skill-creator\scripts\quick_validate.py .dsh\skills\dsh-plugin-development
+python %USERPROFILE%\.codex\skills\.system\skill-creator\scripts\quick_validate.py .dsh\skills\oasis-rd-intake
 ```
 
 如果实际系统路径不同，先通过 Skill 根解析，不硬编码不存在的路径。缺少依赖且未获安装许可时记录工具链缺口，状态不能写成全部通过。
@@ -525,9 +525,9 @@ python C:\Users\TinaD\.codex\skills\.system\skill-creator\scripts\quick_validate
 **Step 2: 运行全量验证**
 
 ```cmd
-cd /d D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service
+cd /d %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service
 pnpm run verify
-cd /d D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研
+cd /d %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研
 node scripts\verify-week1-supplement.mjs
 ```
 

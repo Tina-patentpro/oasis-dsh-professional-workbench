@@ -1,2 +1,2 @@
-path=C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-VJNxGb
+path=%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-VJNxGb
 removed=true

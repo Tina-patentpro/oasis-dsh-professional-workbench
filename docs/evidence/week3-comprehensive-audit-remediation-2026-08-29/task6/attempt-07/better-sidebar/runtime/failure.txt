@@ -1,6 +1,6 @@
-AssertionError [ERR_ASSERTION]: isolated Profile reparse target escapes declared root: home/profiles/node_modules/@anthropic-ai/sdk -> C:\Users\TinaD\AppData\Roaming\npm\node_modules\@deepseek-ai\dsh\node_modules\@anthropic-ai\sdk
+AssertionError [ERR_ASSERTION]: isolated Profile reparse target escapes declared root: home/profiles/node_modules/@anthropic-ai/sdk -> %USERPROFILE%\AppData\Roaming\npm\node_modules\@deepseek-ai\dsh\node_modules\@anthropic-ai\sdk
 
 false !== true
 
-    at assertReparseTargetsWithin (file:///D:/OneDrive/4%E3%80%81%E8%91%A3%E5%A8%A3%E7%9B%B8%E5%85%B3/9%E3%80%81%E7%BB%BF%E6%B4%B2%E6%85%A7%E5%86%994.0%E9%A2%84%E7%A0%94/scripts/verify-week3-local-loop.mjs:231:12)
-    at async main (file:///D:/OneDrive/4%E3%80%81%E8%91%A3%E5%A8%A3%E7%9B%B8%E5%85%B3/9%E3%80%81%E7%BB%BF%E6%B4%B2%E6%85%A7%E5%86%994.0%E9%A2%84%E7%A0%94/scripts/verify-week3-local-loop.mjs:1014:7)
+    at assertReparseTargetsWithin (file:///D:/SYNC_ROOT/9%E3%80%81%E7%BB%BF%E6%B4%B2%E6%85%A7%E5%86%994.0%E9%A2%84%E7%A0%94/scripts/verify-week3-local-loop.mjs:231:12)
+    at async main (file:///D:/SYNC_ROOT/9%E3%80%81%E7%BB%BF%E6%B4%B2%E6%85%A7%E5%86%994.0%E9%A2%84%E7%A0%94/scripts/verify-week3-local-loop.mjs:1014:7)

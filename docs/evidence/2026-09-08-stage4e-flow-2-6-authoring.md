@@ -13,7 +13,7 @@
 ## 本次交付
 
 当前文稿入口：
-D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\stage4e-authoring\flow-2-6\0.2.0\SKILL.md
+%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\stage4e-authoring\flow-2-6\0.2.0\SKILL.md
 
 同目录仍只有四资源及manifest：
 
@@ -26,7 +26,7 @@ D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\stage4e-authori
 源码/客户端/公开测试不包含本次私有正文。当前包不在DSH/Codex原生Skills目录。编写状态单独记录为authored_pending_model_validation，不使用版本后缀表达生命周期。
 
 来源覆盖与案例审阅表（仅本地编写材料）：
-D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\stage4e-authoring\flow-2-6\source-coverage.md
+%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\stage4e-authoring\flow-2-6\source-coverage.md
 
 附带文档只记录本次写作与静态检查，不加入运行资源或新的诊断工具链。AGENTS.md及阶段4E计划已追加当前身份/入口，旧记录没有重写。
 
@@ -42,13 +42,13 @@ D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\stage4e-authori
 
 ## 新鲜静态验证
 
-执行目录：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研。
+执行目录：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研。
 
 | 检查 | 实际结果 |
 |---|---|
 | node .dsh-test\stage4e-authoring\flow-2-6-revision-check.mjs baseline | 退出0；读取2745个原有文件指纹，目标目录当时不存在 |
 | node .dsh-test\stage4e-authoring\flow-2-6-revision-check.mjs finalize | 退出0；生成新manifest及编写记录；身份、四路径/顺序/指纹、UTF-8、资源上限、十输出字段与十项案例编号检查完成 |
-| C:\Users\TinaD\AppData\Local\Python\bin\python.exe -X utf8 C:\Users\TinaD\.codex\skills\.system\skill-creator\scripts\quick_validate.py .dsh-test\stage4e-authoring\flow-2-6\0.2.0 | 退出0；Skill is valid!；只证明该脚本覆盖的元信息/占位检查，不证明模型行为 |
+| %USERPROFILE%\AppData\Local\Python\bin\python.exe -X utf8 %USERPROFILE%\.codex\skills\.system\skill-creator\scripts\quick_validate.py .dsh-test\stage4e-authoring\flow-2-6\0.2.0 | 退出0；Skill is valid!；只证明该脚本覆盖的元信息/占位检查，不证明模型行为 |
 | git diff --check -- AGENTS.md docs/plans/2026-09-08-stage4e-builtin-skills.md | 退出0；AGENTS.md有Git行尾提示，无本次空白错误；未跟踪文档不据此冒充已由Git检查 |
 | node .dsh-test\stage4e-authoring\flow-2-6-revision-check.mjs check | 退出0；成文后的资源指纹、旧文件保全再次检查一致；两份未跟踪计划/证据文档另检查无冲突标记或行末空白 |
 
@@ -59,7 +59,7 @@ D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\stage4e-authori
 新manifest SHA-256：63254666e5e1af582b2251423a003686cc2f112f655b35ed088900fbb5cdaaa1。
 
 编写记录（含各资源指纹）：
-D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\stage4e-authoring\flow-2-6-revision-record.json
+%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\stage4e-authoring\flow-2-6-revision-record.json
 
 原有2745个基线文件中，2743个内容不变；只有已限定的AGENTS.md、阶段4E计划追加了当前文稿定位。旧文稿、旧证据、产品源码、构建文件和公开替身保持原指纹。五个包文件均由Git忽略，不进入本次版本控制变更；没有重新打包或改包配置，亦不复用旧pack结果声称新发行包已验证。
 

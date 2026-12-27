@@ -26,15 +26,15 @@
 ## 2. 目标契约及写入白名单
 
 执行阶段唯一新增工作区根：
-D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-path-existence-2026-09-03\attempt-001
+%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-api-path-existence-2026-09-03\attempt-001
 
 其父目录也仅在执行批准后排他新建。若该日期目录或 attempt-001 已存在，停止；不自动换号、不复用、无清理/回滚旧证据。
 
 新增源码仅四个文件：
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-path-existence-2026-09-03\attempt-001\owner-once.mjs
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-path-existence-2026-09-03\attempt-001\comparison-worker.mjs
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-path-existence-2026-09-03\attempt-001\comparison.test.mjs
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-path-existence-2026-09-03\attempt-001\test-runner.mjs
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-api-path-existence-2026-09-03\attempt-001\owner-once.mjs
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-api-path-existence-2026-09-03\attempt-001\comparison-worker.mjs
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-api-path-existence-2026-09-03\attempt-001\comparison.test.mjs
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-api-path-existence-2026-09-03\attempt-001\test-runner.mjs
 
 新增证据仅在同一根：baseline.json、inputs.json、red-tests.json、green-tests.json、syntax.json、ready.json、owner-native-attempt.json、owner-dispatch.json、worker-attempt.json、owner-context.json、worker-context.json、parent-setup.json、control-result.json、intervention-intent.json、intervention-result.json、treatment-result.json、comparison-result.json、owner-command-result.json、owner-result.json、commands.json、evidence-ledger.json、source-hashes.json、preservation.json、report.md、closing-check.json。使用 wx；失败记录保留。正常红绿步骤之外的失败先停下审查，不自动增加原生尝试或覆盖失败记录。
 
@@ -47,11 +47,11 @@ D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-p
 两项均为一次非递归 mkdir，拒绝 EEXIST；不从 API 返回值拼接写路径。每次先确认解析目标在本次根内，逐层 lstat，拒绝文件/链接/junction、无法核实的路径与 realpath 不一致，再创建并复查。原有探针还会检查 FileAttributes.ReparsePoint。路径检查不构成对恶意并发替换的原子防护保证；发现并发变化即停止，不修 ACL、不删路径。
 
 所有既有文件均只读，尤其：
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\scripts\verify-oasis-api-phase4.mjs
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\scripts\diagnose-oasis-api-path-parity.mjs
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\scripts\oasis-api-path-parity-probe.ps1
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-path-parity-2026-09-03\attempt-001\n3-supervision-001\owner-once.mjs 及 N3/native-once 全部证据
-- D:\OneDrive\4、董娣相关\3、绿洲慧写3.0\绿洲前端\API接口文档-用户端.md
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\scripts\verify-oasis-api-phase4.mjs
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\scripts\diagnose-oasis-api-path-parity.mjs
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\scripts\oasis-api-path-parity-probe.ps1
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-api-path-parity-2026-09-03\attempt-001\n3-supervision-001\owner-once.mjs 及 N3/native-once 全部证据
+- %OASIS_SYNC_ROOT%\3、绿洲慧写3.0\绿洲前端\API接口文档-用户端.md
 
 业务 API 文档仍是唯一业务契约权威，SHA256=429357F3E60E39AEAAE1C879C475D629633E88F5A1F71975C618C6899768FEB1；本实验不发业务 API 请求、不重新解释或修改该契约。
 
@@ -131,7 +131,7 @@ test-runner 只运行该新增测试文件并收集退出码，红灯因目标�
 再次核验基线、新源码/工具 hash、attempt 未消耗且准备门禁通过。Shell=cmd.exe，工作目录为项目根；短路径先 realpath/hash 证明与固定 Node 相同，命令：
 
 ~~~bat
-C:\Progra~1\nodejs\node.exe "D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-path-existence-2026-09-03\attempt-001\owner-once.mjs"
+C:\Progra~1\nodejs\node.exe "%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-api-path-existence-2026-09-03\attempt-001\owner-once.mjs"
 ~~~
 
 除这个固定入口外，不直接运行 worker 或旧 N3 入口。平台如要求额外运行权限，照常审批；不扩大到 browser/DSH/业务 API。一次逻辑尝试失败即保留证据停止，不换目录、换身份、调 flags 或重复采集。
@@ -161,8 +161,8 @@ C:\Progra~1\nodejs\node.exe "D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预
 
 ## 本规划证据
 
-D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-path-existence-plan-2026-09-03\attempt-001\readonly-findings.json
-D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-path-existence-plan-2026-09-03\attempt-001\baseline.json
-D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-path-existence-plan-2026-09-03\attempt-001\closing-check.json
+%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-api-path-existence-plan-2026-09-03\attempt-001\readonly-findings.json
+%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-api-path-existence-plan-2026-09-03\attempt-001\baseline.json
+%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-api-path-existence-plan-2026-09-03\attempt-001\closing-check.json
 
 本规划本身只新增上述规划证据及本文，不创建未来实验根。执行前必须再次验证规划时观察到的事实。

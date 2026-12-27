@@ -14,7 +14,7 @@
 
 - 当前仓库没有 commit，全部既有项目文件是 untracked 基线；本计划不暂存、不提交、不重置。
 - 每个生产行为先写失败测试并确认失败原因，再写最小实现。
-- 所有 Host/Browser 重启验证使用 `%TEMP%\oasis-dsh-week2-*`；真实 `C:\Users\TinaD\.dsh` 只读。
+- 所有 Host/Browser 重启验证使用 `%TEMP%\oasis-dsh-week2-*`；真实 `%USERPROFILE%\.dsh` 只读。
 - 不引入 Typert 应用级 BFF：当前 DSH 明确提供 `ctx.connection.rpc.handle()` / `call()` 的 generic logical channel，外部分发插件用独立 channel 可避免修改 DSH `api-remotes` 固定能力集合。
 - 不实现专业生成、材料正文、下载、写回、Dify 或收费管理。
 

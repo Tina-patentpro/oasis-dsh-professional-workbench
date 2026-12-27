@@ -1,7 +1,7 @@
 
 dependencies:
-+ oasis-professional-service link:C:/Users/TinaD/AppData/Local/Temp/oasis-portability-copy-20260830-renamed/packages/oasis-professional-service
++ oasis-professional-service link:%USERPROFILE%/AppData/Local/Temp/oasis-portability-copy-20260830-renamed/packages/oasis-professional-service
 
 Already up to date
 Done in 348ms using pnpm v11.19.0
-dsh: initialized profile web at C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week1-remediation-ik5XHi\profiles\web
+dsh: initialized profile web at %USERPROFILE%\AppData\Local\Temp\oasis-dsh-week1-remediation-ik5XHi\profiles\web

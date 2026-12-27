@@ -26,7 +26,7 @@
 
 ## 原网站参考与本地测试
 
-权威文档位于 D:\OneDrive\4、董娣相关\3、绿洲慧写3.0\绿洲前端：
+权威文档位于 %OASIS_SYNC_ROOT%\3、绿洲慧写3.0\绿洲前端：
 - API接口文档-用户端.md：SHA-256 429357f3e60e39aeaae1c879c475d629633e88f5a1f71975c618c6899768feb1。
 - API接口需求落地映射-独立文件.md：SHA-256 1aa86c3fafb34169ba46ebaca74e685ff750bb63a23be420f3dccd27edf63714。
 

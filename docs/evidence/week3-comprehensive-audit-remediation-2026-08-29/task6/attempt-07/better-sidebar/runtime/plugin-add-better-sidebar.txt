@@ -10,7 +10,7 @@ Progress: resolved 152, reused 4, downloaded 148, added 0
 [WARN] Issues with peer dependencies found. Run "pnpm peers check" to list them.
 
 dependencies:
-+ dsh-better-sidebar file:C:/Users/TinaD/AppData/Local/Temp/oasis-dsh-week3-qCx3PA/tarballs/dsh-better-sidebar-0.15.2.tgz
++ dsh-better-sidebar file:C:/USER_HOME/AppData/Local/Temp/oasis-dsh-week3-qCx3PA/tarballs/dsh-better-sidebar-0.15.2.tgz
 
 Packages: +159
 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++

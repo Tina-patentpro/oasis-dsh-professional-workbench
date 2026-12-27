@@ -1,10 +1,10 @@
 # 开发指引维护计划 — 2026-09-12
 
 ## 目标与授权
-用户已批准审计后的跨根目录方案。本地项目没有 OpenSpec；本文件是等价 scoped record，主变更为 D:\OneDrive\4、董娣相关\Codex\openspec\changes\refine-agents-and-custom-skills-for-astra。
+用户已批准审计后的跨根目录方案。本地项目没有 OpenSpec；本文件是等价 scoped record，主变更为 %OASIS_SYNC_ROOT%\Codex\openspec\changes\refine-agents-and-custom-skills-for-astra。
 
 ## 写入范围
-仅本项目 AGENTS.md、.dsh/skills/dsh-plugin-development/SKILL.md 及 references/official-contracts.md；新增本计划、docs/project-current-state.md 与 docs/governance/agents-history-2026-09-12.md。完整路径、基线和逐文件候选见 D:\OneDrive\4、董娣相关\Codex\reports\agents-skills-astra-20260912\baseline.json。
+仅本项目 AGENTS.md、.dsh/skills/dsh-plugin-development/SKILL.md 及 references/official-contracts.md；新增本计划、docs/project-current-state.md 与 docs/governance/agents-history-2026-09-12.md。完整路径、基线和逐文件候选见 %OASIS_SYNC_ROOT%\Codex\reports\agents-skills-astra-20260912\baseline.json。
 
 ## 实施
 1. 保存原文及哈希，保留未提交/staged 工作；候选先放新报告目录。

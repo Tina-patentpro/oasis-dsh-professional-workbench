@@ -1,9 +1,9 @@
-Junction created for C:\Users\TinaD\AppData\Local\Temp\oasis-portability-copy-20260830-renamed\packages\oasis-professional-service\node_modules <<===>> D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\node_modules
+Junction created for %USERPROFILE%\AppData\Local\Temp\oasis-portability-copy-20260830-renamed\packages\oasis-professional-service\node_modules <<===>> %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\node_modules
  Volume in drive C is Windows-SSD
  Volume Serial Number is 7EBF-E2CE
 
- Directory of C:\Users\TinaD\AppData\Local\Temp\oasis-portability-copy-20260830-renamed\packages\oasis-professional-service
+ Directory of %USERPROFILE%\AppData\Local\Temp\oasis-portability-copy-20260830-renamed\packages\oasis-professional-service
 
-2026/08/30  10:41    <JUNCTION>     node_modules [D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\node_modules]
+2026/08/30  10:41    <JUNCTION>     node_modules [%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\node_modules]
                0 File(s)              0 bytes
                1 Dir(s)  174,263,582,720 bytes free

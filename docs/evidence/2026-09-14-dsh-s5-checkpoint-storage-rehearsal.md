@@ -9,7 +9,7 @@
 backup-s5-checkpoint.py 首先确认候选目录相关 DSH Desktop.exe/private node.exe 进程均不存在，拒绝链接/junction及已存在目标；校验安装元数据 pin 和剩余空间后才创建备份。
 
 备份目录：
-D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913\backups\s5-before-rehearsal-20260914
+%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913\backups\s5-before-rehearsal-20260914
 
 - 范围：home、userdata、workspace-a、workspace-b，包括空目录；另含启动脚本、候选/安装 pin 及当前 tgz。
 - 13629 个文件、1007 个目录、407452014 字节。
@@ -33,7 +33,7 @@ rehearse-s5-native-storage.mjs 在新目录中顺序执行：
 6. 从新备份还原两份已保存产物至全新路径，Markdown 与 oasis.json 哈希分别为 66255a3d3d947d8a700bfa3dac2cf06de56344e86a7157fd28a10d5fdbddee74、eaff6d21e268faad72b56006743ea4de2074558baf7bd100e4e2ecd74883a187，均一致。
 
 演练目录：
-D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913\rehearsal-s5-storage-20260914
+%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913\rehearsal-s5-storage-20260914
 
 该目录放置 DO-NOT-LAUNCH.txt：业务记录原路径未重绑定，这些数据克隆不是 DSH Home，禁止拿它们启动 Host。真实模块是 JSON backend、domain 和当前 repository；仅 backend 路由及事件/日志 context 为测试接线。没有旧业务插件整体兼容或 Desktop UI 的证明。
 

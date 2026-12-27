@@ -1,7 +1,7 @@
 Cleanup was not retried after the desktop permission-review channel rejected the recursive-delete command during an approval-service disconnect.
 
 Pending roots created by this verification work:
-- C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week1-supplement-92Nlr8
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\.tmp-npm-cache
+- %USERPROFILE%\AppData\Local\Temp\oasis-dsh-week1-supplement-92Nlr8
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\.tmp-npm-cache
 
-The previously successful verifier root C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week1-supplement-bRnZ39 was verified absent, and its port 4582 had listener_count=0.
+The previously successful verifier root %USERPROFILE%\AppData\Local\Temp\oasis-dsh-week1-supplement-bRnZ39 was verified absent, and its port 4582 had listener_count=0.

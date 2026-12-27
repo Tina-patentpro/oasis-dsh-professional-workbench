@@ -4,7 +4,7 @@
 - Git 起点：`02b3eb7e40ff230689be8cae4218180869de836e`
 - 固定运行基线：Node.js `v22.19.0`、DSH `0.1.1-rc.2`
 - Git 边界：保留 Week 3 未提交工作树；未暂存、未提交、未重置
-- 真实 Profile：`C:\Users\TinaD\.dsh` 只读强基线
+- 真实 Profile：`%USERPROFILE%\.dsh` 只读强基线
 - 最终状态：`PASS`
 
 ## 目标合同

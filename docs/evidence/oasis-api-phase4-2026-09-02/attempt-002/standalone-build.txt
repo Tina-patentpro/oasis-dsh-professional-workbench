@@ -2,7 +2,7 @@ node:internal/modules/package_json_reader:266
   throw new ERR_MODULE_NOT_FOUND(packageName, fileURLToPath(base), null);
         ^
 
-Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'ansis' imported from C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-p4-rSYbJi\standalone\product\node_modules\tsdown\dist\run.mjs
+Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'ansis' imported from %USERPROFILE%\AppData\Local\Temp\oasis-dsh-p4-rSYbJi\standalone\product\node_modules\tsdown\dist\run.mjs
     at Object.getPackageJSONURL (node:internal/modules/package_json_reader:266:9)
     at packageResolve (node:internal/modules/esm/resolve:767:81)
     at moduleResolve (node:internal/modules/esm/resolve:853:18)

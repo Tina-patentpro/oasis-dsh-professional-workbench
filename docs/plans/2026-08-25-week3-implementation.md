@@ -15,7 +15,7 @@
 - 执行前再次读取 `docs/plans/2026-08-25-week3-design.md`，不得临场扩大范围。
 - 每批先运行 `git status --short --branch`；发现无关 dirty/staged 变更即停止，不 reset/restore/stage/commit 它们。
 - 每项生产行为先写 RED，确认因缺少目标行为失败，再做最小实现并转绿。
-- 所有文件系统测试只写全新 `%TEMP%\oasis-dsh-week3-*`；真实 `C:\Users\TinaD\.dsh` 和当前仓库业务文件只读。
+- 所有文件系统测试只写全新 `%TEMP%\oasis-dsh-week3-*`；真实 `%USERPROFILE%\.dsh` 和当前仓库业务文件只读。
 - 仅在目标测试和 `git diff --check` 通过后，按任务列出的文件精确暂存；不使用 `git add .`。
 - 建议提交点只在用户已批准执行且工作树边界清楚时使用；每次提交后复查未纳入无关文件。
 - 本计划不实现 Dify、收费、账户、报价、异步远程任务、真实下载或专业 Skills。

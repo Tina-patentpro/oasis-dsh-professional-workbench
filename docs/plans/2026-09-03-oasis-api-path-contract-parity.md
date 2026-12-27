@@ -15,9 +15,9 @@
 已重新核对 HEAD=3c2bd5a469b67ed4070b0b9beacc30212cd038e3，暂存区为空；上一批五个目标源码、API 权威文档、Node/Edge/Playwright 文件哈希均未漂移。既有业务脏工作树继续保护。git 只读命令提示用户全局 ignore 文件无读取权限；本轮没有修改权限/配置，也不把这一观察称为全工作树审计通过。
 
 本轮依据：
-D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-browser-diagnostics-2026-09-03\attempt-001\report.md
-D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-browser-diagnostics-2026-09-03\attempt-001\native-probe\native-result.json
-D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-browser-diagnostics-2026-09-03\attempt-001\source-change-manifest.json
+%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-api-browser-diagnostics-2026-09-03\attempt-001\report.md
+%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-api-browser-diagnostics-2026-09-03\attempt-001\native-probe\native-result.json
+%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-api-browser-diagnostics-2026-09-03\attempt-001\source-change-manifest.json
 
 - 上一批原生探针只测 SHGetKnownFolderPath(hToken=NULL, flags=0x4000)，四项 HRESULT=0；LocalAppData 返回路径在采集后 lstat 为 ENOENT。它证明的是该调用取得了字符串。微软标志文档明确：未设置 DONT_VERIFY 时会尝试验证目录是否存在，缺失或不可访问会导致失败。[标志契约](https://learn.microsoft.com/en-us/windows/win32/api/shlobj_core/ne-shlobj_core-known_folder_flag)
 - 历史 Edge 日志同时出现 PathService key=112、无法取得 local app data、非默认数据目录警告；日志已有独立 --user-data-dir，不能再次把“补上该参数”当成修复。
@@ -36,24 +36,24 @@ D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-b
 | 立刻引入 WMI/ETW/Job | 暂缓 | 属于进程观测/托管架构扩围，不能为本次路径假设顺带实施 |
 
 **允许新增且仅新增三个实现文件：**
-1. D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\scripts\diagnose-oasis-api-path-parity.mjs
-2. D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\scripts\oasis-api-path-parity-probe.ps1
-3. D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\tests\scripts\oasis-api-path-parity.test.mjs
+1. %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\scripts\diagnose-oasis-api-path-parity.mjs
+2. %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\scripts\oasis-api-path-parity-probe.ps1
+3. %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\tests\scripts\oasis-api-path-parity.test.mjs
 
 实现/运行证据只允许新建在：
-D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-path-parity-2026-09-03\attempt-001
+%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-api-path-parity-2026-09-03\attempt-001
 
 该目录当前必须不存在；已存在则停止，不复用/覆盖、不自动选 attempt-002。所有临时根由已有 createInspectionNativeContext 排他分配在 ASCII 临时目录，保留失败根，不删除旧输出。实现只复用公共导出，不为复用重构现有验证器。
 
 **不做：** 修改上一批源码/诊断协议、业务源码、API 文档、package/lockfile、安装包、Skill/记忆、全局权限/策略；不启动浏览器、DSH、HTTP 服务；不发业务请求；不重放旧 PID；不提交；不补建、重定向或测写 LocalAppData；不读真实 Profile 内容。
 
 业务权威仍为：
-D:\OneDrive\4、董娣相关\3、绿洲慧写3.0\绿洲前端\API接口文档-用户端.md
+%OASIS_SYNC_ROOT%\3、绿洲慧写3.0\绿洲前端\API接口文档-用户端.md
 SHA-256 429357F3E60E39AEAAE1C879C475D629633E88F5A1F71975C618C6899768FEB1。九接口、鉴权、收费边界不变；本次操作系统路径诊断与业务接口实现分开。
 
 ## 3. N0 — 冻结与契约（本地，无原生调用）
 
-1. 读取本计划及项目 Skill，复核本轮九项源码/API/工具指纹、HEAD、暂存区；发生漂移先停，不自动更新“期望值”。本轮指纹见：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-path-parity-plan-2026-09-03\attempt-001\baseline.json。
+1. 读取本计划及项目 Skill，复核本轮九项源码/API/工具指纹、HEAD、暂存区；发生漂移先停，不自动更新“期望值”。本轮指纹见：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-api-path-parity-plan-2026-09-03\attempt-001\baseline.json。
 2. 重新枚举、哈希全部可见既有文件，建立实施 baseline.json；本批没有允许修改的既有文件。保存 target-contract.json，标明 N0–N2 授权与 N3 未授权。
 3. 独立新建上面的实现证据根；保存 commands.json、evidence-ledger.json、source-hashes.json。每条结果记录时间、实际 executable/argv/cwd、输入指纹、层级和退出码。
 4. 定义 parseParityArgs、parseParityReport、collectPathParity、runPathParity 四个导出。CLI 只接收 --evidence 与 --offline，重复/未知/缺失参数拒绝；没有 API/flags/PID/executable/env/URL 自定义参数。导入模块不执行任何进程。
@@ -103,8 +103,8 @@ SHA-256 429357F3E60E39AEAAE1C879C475D629633E88F5A1F71975C618C6899768FEB1。九�
 4. 精确命令（未来执行；Shell=cmd.exe）：
 
 ~~~bat
-"C:\Program Files\nodejs\node.exe" --check "D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\scripts\diagnose-oasis-api-path-parity.mjs"
-"C:\Program Files\nodejs\node.exe" --test "D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\tests\scripts\oasis-api-path-parity.test.mjs"
+"C:\Program Files\nodejs\node.exe" --check "%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\scripts\diagnose-oasis-api-path-parity.mjs"
+"C:\Program Files\nodejs\node.exe" --test "%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\tests\scripts\oasis-api-path-parity.test.mjs"
 ~~~
 
 5. 在新证据根新建 regression-runner.mjs，仅 root-safe/package 两种固定选择；显式枚举文件、隔离环境、项目根 cwd、120 秒上限并保存实际 argv/退出码。参考上一批 runner 但不能原地运行去写旧目录。根回归继续排除 inspection CLI timeout terminates its owned nested process tree on Windows，精确报告新计数；旧 132/271 只作历史参考，不能充当本轮结果。
@@ -118,7 +118,7 @@ SHA-256 429357F3E60E39AEAAE1C879C475D629633E88F5A1F71975C618C6899768FEB1。九�
 2. 固定 Node 命令执行一次，不换身份重试：
 
 ~~~bat
-"C:\Program Files\nodejs\node.exe" "D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\scripts\diagnose-oasis-api-path-parity.mjs" --evidence "D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-path-parity-2026-09-03\attempt-001\native-once" --offline
+"C:\Program Files\nodejs\node.exe" "%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\scripts\diagnose-oasis-api-path-parity.mjs" --evidence "%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-api-path-parity-2026-09-03\attempt-001\native-once" --offline
 ~~~
 
 3. 仅新子进程获得所有者上下文；外层监管 60 秒上限，探针 15 秒。父/子 close、退出码、是否超时、完整三项返回、资源释放和安全路径元数据逐项保存。
@@ -139,8 +139,8 @@ SHA-256 429357F3E60E39AEAAE1C879C475D629633E88F5A1F71975C618C6899768FEB1。九�
 
 ## 8. 本轮规划证据
 
-D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-path-parity-plan-2026-09-03\attempt-001\baseline.json
-D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-path-parity-plan-2026-09-03\attempt-001\readonly-findings.json
-D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-path-parity-plan-2026-09-03\attempt-001\validation.json
+%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-api-path-parity-plan-2026-09-03\attempt-001\baseline.json
+%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-api-path-parity-plan-2026-09-03\attempt-001\readonly-findings.json
+%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-api-path-parity-plan-2026-09-03\attempt-001\validation.json
 
 规划只新增本文和上述新规划证据根。没有创建新工作树、子代理或提交；现有五个源码文件和上一批原始证据均只读。

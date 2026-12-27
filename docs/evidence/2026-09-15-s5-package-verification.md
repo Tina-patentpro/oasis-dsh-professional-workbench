@@ -2,7 +2,7 @@
 
 ## 范围
 
-延续已批准 V2，单代理自审。仅候选测试/隔离执行助手和证据记录；不升级版本、不安装包、不访问真实模型/API、不发送草稿，不操作日常实例。候选根为 D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913。
+延续已批准 V2，单代理自审。仅候选测试/隔离执行助手和证据记录；不升级版本、不安装包、不访问真实模型/API、不发送草稿，不操作日常实例。候选根为 %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913。
 
 ## 新鲜验证
 
@@ -29,9 +29,9 @@
 
 verify-s5-current.py 保留历史基线，日常程序/选定 Profile 元数据改用用户升级后已建立的基线，其他控制文件仍对最初基线；36618 项检查退出 1，仅三项控制文件不同：
 
-- C:\Users\TinaD\.dsh\settings.yaml
-- C:\Users\TinaD\Desktop\DSH Desktop.lnk
-- C:\Users\TinaD\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\DSH Desktop.lnk
+- %USERPROFILE%\.dsh\settings.yaml
+- %USERPROFILE%\Desktop\DSH Desktop.lnk
+- %USERPROFILE%\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\DSH Desktop.lnk
 
 记录 evidence\s5-current-artifact-verification-20260915.json。日常当前程序树、旧副本程序树、候选 pins、归档内容、主业务源快照检查未报失败；source_changes 是候选相对初始源快照的已发生差异列表，不是新的主仓库修改。旧归档 SHA 仍为 4957e97d2663d69f742639414d0322631a8ebc243d4f3a947bd339444d09ce2b。
 

@@ -36,7 +36,7 @@
 ## 3. 本轮新鲜源码证据
 
 安装包根目录：
-`D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\stage3-desktop-app\resources\app.asar.unpacked\node_modules\@deepseek-ai`
+`%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\stage3-desktop-app\resources\app.asar.unpacked\node_modules\@deepseek-ai`
 
 | 固定包内位置 | 本轮确认内容 |
 |---|---|
@@ -69,10 +69,10 @@
 
 首批不写生产 `src/dsh-generation-adapter.js`。只在既有测试体系验证真实原生服务接点：
 
-- 新增候选测试：`D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\tests\integration\stage4a-native-llm.test.mjs`。
+- 新增候选测试：`%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\tests\integration\stage4a-native-llm.test.mjs`。
 - 复用阶段 3 隔离包与既有 Host/测试装配，不新建诊断平台；使用正常初始化的原生服务及必要父会话，不用自制 llm 对象的绿色结果代替原生合同。
-- 输出一次证据到 `D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\2026-09-07-stage4a-native-llm.md`，包括实际包指纹、挂载监听器、样本路线、请求次数、终态和检查的输出面。
-- 执行命令（cmd）：`node --test "D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\tests\integration\stage4a-native-llm.test.mjs"`。
+- 输出一次证据到 `%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\2026-09-07-stage4a-native-llm.md`，包括实际包指纹、挂载监听器、样本路线、请求次数、终态和检查的输出面。
+- 执行命令（cmd）：`node --test "%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\tests\integration\stage4a-native-llm.test.mjs"`。
 
 测试只覆盖：正常文本与原生配置/凭据所有权、明确失败/超时/工具返回、跨项目拒绝、运行中配置冻结、普通记录与导出不含 canary、普通 DSH 会话原有导出不变。离线成功后，在同一固定隔离 Desktop 用一个样本检查正常展示/导出；不为完成此步骤反复重建环境。
 

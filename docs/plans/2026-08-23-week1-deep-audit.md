@@ -24,11 +24,11 @@
 
 ## 目标契约
 
-- **目标对象：** `D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研` 第一周交付结果。
+- **目标对象：** `%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研` 第一周交付结果。
 - **成功标准：** 每项第一周声明都有需求来源、代码实现、自动测试和对应证据层级；所有发现按 P0-P3 分级并给出可复现证据；最终只给一个 V4.1 状态桶。
 - **不修改范围：** 不修改 Dify、收费管理、用户真实 Profile、现有插件源代码、PRD 或商业方案；不发布 npm，不连接生产服务。
-- **允许新增：** `D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\第一周-深度反思与审计报告.md`、`D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\week1-audit-2026-08-23` 和 `D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\output\playwright\week1-audit`。
-- **关键约束：** 全新 `DSH_HOME` 必须位于经核验的临时目录；用户真实 `C:\Users\TinaD\.dsh\profiles\web` 只读并做前后哈希比对。
+- **允许新增：** `%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\第一周-深度反思与审计报告.md`、`%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\week1-audit-2026-08-23` 和 `%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\output\playwright\week1-audit`。
+- **关键约束：** 全新 `DSH_HOME` 必须位于经核验的临时目录；用户真实 `%USERPROFILE%\.dsh\profiles\web` 只读并做前后哈希比对。
 - **证据分层：** 静态、构建、单元/合同测试、隔离 Host、HTTP Client、浏览器、外部服务七层分别下结论，不跨层推断。
 - **停止条件：** 命令解析到真实 Profile、需要生产凭据、将访问非 loopback 地址、待写目标不在声明的新目录、或发现现有文件可能被覆盖时立即停止。
 
@@ -55,19 +55,19 @@
 ### Task 1：冻结审计基线和证据账本
 
 **读取：**
-- `D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\PRD-DSH免费工作台.md`
-- `D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\第一周-DSH插件技术验证记录.md`
-- `D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\README.md`
+- `%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\PRD-DSH免费工作台.md`
+- `%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\第一周-DSH插件技术验证记录.md`
+- `%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\README.md`
 
 **新增：**
-- `D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\week1-audit-2026-08-23\evidence-ledger.md`
+- `%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\week1-audit-2026-08-23\evidence-ledger.md`
 - 同目录下的 `environment.txt`、`source-hashes-before.txt`、`profile-hashes-before.txt`
 
 **步骤：**
 1. 用 `where dsh`、`dsh --version`、`node --version`、`pnpm --version` 记录实际工具链和解析路径。
 2. 记录工作区文件清单；排除 `node_modules`、`.pnpm-store`、`.dsh-test` 和新证据目录。
 3. 因工作区没有 Git，使用 SHA-256 记录所有第一周源文件和文档基线。
-4. 用显式 `powershell -NoProfile -Command` 只读枚举并哈希 `C:\Users\TinaD\.dsh\profiles\web`；PowerShell 仅用于 cmd 难以安全表达的递归哈希。
+4. 用显式 `powershell -NoProfile -Command` 只读枚举并哈希 `%USERPROFILE%\.dsh\profiles\web`；PowerShell 仅用于 cmd 难以安全表达的递归哈希。
 5. 证据账本每条记录：声明、证据文件、命令、退出码、证明层级、不能证明的内容。
 
 **通过条件：** 基线文件完整，真实 Profile 只读，所有新增路径均位于允许目录。
@@ -91,11 +91,11 @@
 ### Task 3：核对官方合同、本机合同和包分发合同
 
 **重点文件：**
-- `D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh\skills\dsh-plugin-development\SKILL.md`
-- `D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh\skills\dsh-plugin-development\references\official-contracts.md`
-- `D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\package.json`
-- `D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\cordis.patch.yml`
-- `D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\tsdown.config.mjs`
+- `%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh\skills\dsh-plugin-development\SKILL.md`
+- `%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh\skills\dsh-plugin-development\references\official-contracts.md`
+- `%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\package.json`
+- `%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\cordis.patch.yml`
+- `%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\tsdown.config.mjs`
 
 **步骤：**
 1. 先以本机已安装 `0.1.1-rc.2` 的 `package.json`、导出和实际源码为当前运行合同。
@@ -110,12 +110,12 @@
 ### Task 4：逐文件代码、架构、安全和专业能力审查
 
 **重点文件：**
-- `D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\status.js`
-- `D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\index.js`
-- `D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\client.js`
-- `D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\scripts\dsh-isolated.cmd`
-- `D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\scripts\dsh-local-api-smoke.mjs`
-- `D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh\skills\oasis-rd-intake\SKILL.md`
+- `%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\status.js`
+- `%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\index.js`
+- `%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\client.js`
+- `%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\scripts\dsh-isolated.cmd`
+- `%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\scripts\dsh-local-api-smoke.mjs`
+- `%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh\skills\oasis-rd-intake\SKILL.md`
 
 **步骤：**
 1. 按正确性、边界条件、错误处理、可维护性、可移植性、供应链和最小权限逐行审查。
@@ -133,9 +133,9 @@
 **验证命令：**
 
 ```cmd
-cd /d D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service
+cd /d %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service
 pnpm run build
-cd /d D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研
+cd /d %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研
 node --test tests\skills\dsh-plugin-development.test.mjs tests\skills\dsh-plugin-development-discovery.test.mjs packages\oasis-professional-service\test\bundle-contract.test.mjs packages\oasis-professional-service\test\client-build-contract.test.mjs packages\oasis-professional-service\test\host-tool.test.mjs packages\oasis-professional-service\test\skill-contract.test.mjs packages\oasis-professional-service\test\status.test.mjs
 ```
 
@@ -160,7 +160,7 @@ node --test tests\skills\dsh-plugin-development.test.mjs tests\skills\dsh-plugin
 5. 通过 `session.create` 创建工作区会话，再通过 `skill.list` 验证两个项目 Skill；保存原始请求和响应。
 6. Host 状态工具只有在真实运行清单或真实调用证据存在时才标为 runtime verified；“服务器无报错 + mock 单测”只能标为组合证据，不能升级为真实调用。
 7. Playwright 先 snapshot，再验证目标按钮、Client 模块、控制台 Errors/Warnings，并在页面注册一次临时事件监听后点击按钮，核对事件名与 `detail.source`。
-8. 保存 screenshot、snapshot、console 和事件结果到 `D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\output\playwright\week1-audit`。
+8. 保存 screenshot、snapshot、console 和事件结果到 `%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\output\playwright\week1-audit`。
 9. 关闭浏览器和 Host，确认测试端口无监听；复制必要日志后，仅在确认绝对路径属于声明的 `%TEMP%` 子目录时清理新建临时目录。
 10. 重新生成真实 Profile 哈希并与 Task 1 逐字节比较；差异即 P0，并立即停止。
 
@@ -169,7 +169,7 @@ node --test tests\skills\dsh-plugin-development.test.mjs tests\skills\dsh-plugin
 ### Task 7：形成 findings-first 审计报告和下一阶段门禁
 
 **新增：**
-- `D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\第一周-深度反思与审计报告.md`
+- `%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\第一周-深度反思与审计报告.md`
 
 **报告结构：**
 1. 先列 P0→P3 发现，每条包含文件/行号、证据、影响、为何旧验证未发现、最小修复方向。

@@ -10,7 +10,7 @@
 
 ## 验证
 
-cmd.exe，目录 D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service。
+cmd.exe，目录 %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service。
 
 - 初次测试因模块未实现无法导入；补导出占位后红灯明确2失败/2通过，退出1，原因Document mapping not implemented。
 - 实现后原44项通过，退出0；增加已有uploadFile的FormData契约集成测试与非法Unicode断言。

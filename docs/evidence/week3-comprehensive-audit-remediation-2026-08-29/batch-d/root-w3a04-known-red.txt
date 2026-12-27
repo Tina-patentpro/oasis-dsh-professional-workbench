@@ -4,7 +4,7 @@ not ok 1 - Week 1 and Week 2 browser verification receives the workspace display
   ---
   duration_ms: 4.4552
   type: 'test'
-  location: 'D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\tests\\scripts\\verification-fixture-compatibility.test.mjs:25:1'
+  location: '%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\tests\\scripts\\verification-fixture-compatibility.test.mjs:25:1'
   failureType: 'testCodeFailure'
   error: |-
     The input did not match the regular expression /OASIS_WORKSPACE_DISPLAY_NAME/. Input:
@@ -540,7 +540,7 @@ not ok 1 - Week 1 and Week 2 browser verification receives the workspace display
     
   operator: 'match'
   stack: |-
-    TestContext.<anonymous> (file:///D:/OneDrive/4%E3%80%81%E8%91%A3%E5%A8%A3%E7%9B%B8%E5%85%B3/9%E3%80%81%E7%BB%BF%E6%B4%B2%E6%85%A7%E5%86%994.0%E9%A2%84%E7%A0%94/tests/scripts/verification-fixture-compatibility.test.mjs:33:12)
+    TestContext.<anonymous> (file:///D:/SYNC_ROOT/9%E3%80%81%E7%BB%BF%E6%B4%B2%E6%85%A7%E5%86%994.0%E9%A2%84%E7%A0%94/tests/scripts/verification-fixture-compatibility.test.mjs:33:12)
     async Test.run (node:internal/test_runner/test:1054:7)
     async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
   ...

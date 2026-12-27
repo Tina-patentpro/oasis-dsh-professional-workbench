@@ -5,4 +5,4 @@ lib/client.js
 package.json
 src/index.js
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\tarballs\oasis-client-layout-probe-0.0.1.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\tarballs\oasis-client-layout-probe-0.0.1.tgz

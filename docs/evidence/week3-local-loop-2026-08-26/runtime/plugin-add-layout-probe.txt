@@ -1,6 +1,6 @@
 
 dependencies:
-+ oasis-client-layout-probe link:C:/Users/TinaD/AppData/Local/Temp/oasis-dsh-week3-RkiZG5/packages/oasis-client-layout-probe
++ oasis-client-layout-probe link:%USERPROFILE%/AppData/Local/Temp/oasis-dsh-week3-RkiZG5/packages/oasis-client-layout-probe
 
 Already up to date
 Done in 358ms using pnpm v11.19.0

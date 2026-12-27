@@ -35,7 +35,7 @@
 ### 2. 对照权威文档，还缺什么？
 
 唯一业务权威：
-D:\OneDrive\4、董娣相关\3、绿洲慧写3.0\绿洲前端\API接口文档-用户端.md
+%OASIS_SYNC_ROOT%\3、绿洲慧写3.0\绿洲前端\API接口文档-用户端.md
 SHA256：429357F3E60E39AEAAE1C879C475D629633E88F5A1F71975C618C6899768FEB1。
 
 文档中 2026-09-01 的真实验证快照只证明其中列明的登录、项目只读等操作，不是插件九端点的真实端到端验证。保留 legacy 方法/字段和后端转接 Dify 的边界，不退回旧 PRD 的 /v1 设想，也不补做全站 176 个接口。
@@ -75,22 +75,22 @@ SHA256：429357F3E60E39AEAAE1C879C475D629633E88F5A1F71975C618C6899768FEB1。
 
 **实施文件范围（不触碰诊断 scripts）：**
 新增：
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\client\OasisConnectionSettings.js
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\client\oasis-connection-settings.js
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\test\oasis-connection-settings.test.mjs
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\test\oasis-connection-settings-ui.test.mjs
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\client\OasisConnectionSettings.js
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\client\oasis-connection-settings.js
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\test\oasis-connection-settings.test.mjs
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\test\oasis-connection-settings-ui.test.mjs
 
 修改仅限接线与说明：
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\client.js
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\client\OasisWorkbenchSurface.js
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\client\workbench-store.js
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\client\ProfessionalServicePanel.js
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\lib\client.js
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\lib\client.js.map
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\client.js
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\client\OasisWorkbenchSurface.js
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\client\workbench-store.js
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\client\ProfessionalServicePanel.js
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\lib\client.js
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\lib\client.js.map
 
 复用现有公共服务，不加包/锁文件或跨插件私有 import。单元测试先红后绿，只覆盖上述行为和秘密/误提交风险；新代码单独冻结，与原 dirty 差异区分。若运行时服务缺失、需要变更依赖或其他 Host 文件，先报告实际缺口，不临场扩围。
 
-**验证命令：** Shell=cmd.exe，工作目录 D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service；先运行下列业务范围测试，再用既有 verify 一次完成标准构建、包测试和打包检查（不重复跑构建）。
+**验证命令：** Shell=cmd.exe，工作目录 %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service；先运行下列业务范围测试，再用既有 verify 一次完成标准构建、包测试和打包检查（不重复跑构建）。
 
 ~~~bat
 C:\Progra~1\nodejs\node.exe --test test\oasis-connection-settings.test.mjs test\oasis-connection-settings-ui.test.mjs test\oasis-runtime-config.test.mjs test\client-panel-contract.test.mjs test\panel-local-loop-ui.test.mjs test\workbench-store.test.mjs
@@ -146,10 +146,10 @@ pnpm --config.verify-deps-before-run=false run verify
 
 ## 五、现有证据入口与本轮核对
 
-- 本地业务闭环（2026-08-29 修复后）：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\第三周-全面复审修复报告.md
-- 当前 API 本地链路及明确缺口：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase3-reaudit-2026-09-02\audit-report.md
-- 当前 Host 安装/启动及浏览器阻塞：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase4-2026-09-02\attempt-006\audit-report.md
-- 自动化入口的剩余限制：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase4-browser-remediation-2026-09-03\attempt-001\audit-report.md
+- 本地业务闭环（2026-08-29 修复后）：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\第三周-全面复审修复报告.md
+- 当前 API 本地链路及明确缺口：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase3-reaudit-2026-09-02\audit-report.md
+- 当前 Host 安装/启动及浏览器阻塞：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase4-2026-09-02\attempt-006\audit-report.md
+- 自动化入口的剩余限制：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase4-browser-remediation-2026-09-03\attempt-001\audit-report.md
 - 已核对权威 API hash；当前 lib/client.js hash 与第三批产物一致：009546E17BB871F33C43768AEE90A4FB759067950C9BFACBDC6BD551D641B604。读取历史原始浏览器节点身份、Workspace 文件新增与 Host 恢复记录；没有将它们冒充当前重跑。
 - 当前 Client 配置源码不存在，旧完整浏览器集成测试也不存在。只读检查不等于执行测试，本轮不引用测试计数作为进度。
 

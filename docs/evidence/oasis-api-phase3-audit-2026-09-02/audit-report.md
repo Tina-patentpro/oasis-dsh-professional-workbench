@@ -10,8 +10,8 @@
 
 ## 1. 审计合同与冻结范围
 
-- 工作区：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研
-- 包：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service
+- 工作区：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研
+- 包：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service
 - 基线 HEAD：`3c2bd5a469b67ed4070b0b9beacc30212cd038e3`。
 - 第三批范围：相对该 HEAD 的 24 个已跟踪修改文件，以及已有第三批目标合同/证据台账 2 个未跟踪文件。开始时暂存区为空。
 - 审计顺序：冻结哈希 → 权威文档到代码契约 → Host/回写/Client 独立反例 → 全量和聚焦测试 → 隔离构建/打包 → 前后保护校验。
@@ -20,15 +20,15 @@
 
 冻结证据：
 
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase3-audit-2026-09-02\baseline-before.json
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase3-audit-2026-09-02\baseline-after.json
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase3-audit-2026-09-02\reviewed-working-tree.diff
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase3-audit-2026-09-02\baseline-before.json
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase3-audit-2026-09-02\baseline-after.json
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase3-audit-2026-09-02\reviewed-working-tree.diff
 
 ## 2. 必须修复的发现
 
 ### F1 / P1：允许的文件来源不等于无凭证 URL，远程回写会原样发布 URL 凭证
 
-定位：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\writeback-service.js:219-240，重点 222-224、239-240。
+定位：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\writeback-service.js:219-240，重点 222-224、239-240。
 
 - **触发**：允许来源的 `file_url` 含 URL userinfo 或令牌查询参数。审计使用 `audit-user:audit-pass` 和 `AUDIT_DUMMY_ONLY`，不是真实凭证。
 - **实证**：真实 API adapter（mock fetch）→ Host 完成运行 → Domain 严格解析 → 人工批准 → WorkbenchService → 真实本地文件回写。Markdown 和 `.oasis.json` 都包含合成凭证。
@@ -40,7 +40,7 @@
 
 ### F2 / P2：观察历史运行前未校验环境身份，会关联到另一个环境的同号流水
 
-定位：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\oasis-remote-service.js:575-581。
+定位：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\oasis-remote-service.js:575-581。
 
 - **触发**：A 环境完成的运行保留在 Workspace；用户更改非生产 API 配置、重启后以 B 环境观察旧运行。两个环境记录号均为 90。
 - **实证**：运行快照为 `https://oasis-staging.example`；active runtime 为 `https://oasis-other-staging.example`。Host 发出 1 次 B 流水读取，并把 B 的 money=999 返回为旧运行的 `observed`；Client schema 接受。
@@ -52,9 +52,9 @@
 
 ### F3 / P2：未先验证整个流水页，畸形数据被静默转换为“当前页未观察到”
 
-定位：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\oasis-remote-service.js:576-583。
+定位：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\oasis-remote-service.js:576-583。
 
-关联位置：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\oasis-api-contract.js:265-283。
+关联位置：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\oasis-api-contract.js:265-283。
 
 - **触发**：流水项返回 `link_id: "90"` 而不是文档示例中的数值 90，或另一个未命中项字段畸形。
 - **实证**：normalizer 不验证项字段类型；Host `find` 跳过字符串 ID，返回 `not-observed`、total=1、item=null；该结果完整通过 Client schema。
@@ -66,9 +66,9 @@
 
 ### F4 / P2：创建与查询的 recordId 冲突时，查询值会覆盖已记录的关联锚点
 
-定位：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\oasis-remote-service.js:264-267。
+定位：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\oasis-remote-service.js:264-267。
 
-关联位置：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\oasis-api-contract.js:251-258。
+关联位置：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\oasis-api-contract.js:251-258。
 
 - **触发**：同一个请求 key 的 create receipt 为 recordId=90，后续已被实现接受的 query result 为 recordId=91。
 - **实证**：运行完成，90 被静默改成 91；观察据此返回 91 的 `observed`。
@@ -80,7 +80,7 @@
 
 ### F5 / P2：Workspace 移除期间收到观察结果，会保留永久 busy 状态
 
-定位：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\client\workbench-store.js:787-800。
+定位：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\client\workbench-store.js:787-800。
 
 - **触发**：启动观察；`syncWorkspaces` 临时移除该 Workspace；响应完成；随后恢复同一 workspaceId。
 - **实证**：success 更新抛出 `action requires a known Workspace`，catch 再次尝试同一更新并抛错。恢复后 activeOperation 仍为 `running-water-observe`、status 仍为 loading；再次观察被“已有操作”拒绝。
@@ -92,7 +92,7 @@
 
 ## 3. 权威文档 → 生产者 → 消费者契约表
 
-唯一 API 依据：D:\OneDrive\4、董娣相关\3、绿洲慧写3.0\绿洲前端\API接口文档-用户端.md
+唯一 API 依据：%OASIS_SYNC_ROOT%\3、绿洲慧写3.0\绿洲前端\API接口文档-用户端.md
 
 SHA-256：`429357f3e60e39aeaae1c879c475d629633e88f5a1f71975c618c6899768feb1`。
 
@@ -113,14 +113,14 @@ SHA-256：`429357f3e60e39aeaae1c879c475d629633e88f5a1f71975c618c6899768feb1`。
 | requestKeySha256 | 插件内部输出合同 | WorkbenchService | writeback metadata | 原 key 不输出；不输出 provider.price | 正常路径白名单正确；URL 凭证是另一入口 |
 | artifact / review / revision | 插件本地合同 | Domain + reviewRun + prepare | commit → mkdir/wx/fsync/hash/rename | 必须 approved、revision 一致、新目录、单次 token | 正常链路和竞态控制通过；旧 artifact 等价性缺口另列 |
 
-文档原文摘录：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase3-audit-2026-09-02\authority-excerpts.json。
+文档原文摘录：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase3-audit-2026-09-02\authority-excerpts.json。
 
 ## 4. 其他发现、旧风险与证据缺口（不重复计入上述 5 项）
 
 1. **关联唯一性尚未证明**：mock 页内同 linkId 的充值和消费并存时，代码选择第一条充值。文档允许混合类型，但未定义 link_id 的命名空间/唯一性。该反例用于证明实现的假设，不能据此断言真实后端一定重复。真实联调前应取得用户认可的契约证据；无法证明时只显示未验证候选，不声称已关联。不要静默排除 refund 后再声称完整观察。
-2. **响应 schema 的交叉字段不变量不足**：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\workbench-contract.js:430-439 接受 `recordId=90,item.linkId=999,total=null,status=observed`。真实 Client RPC wrapper 也接受。当前 Host 正常路径会构造相等 ID，因此单列为防御纵深缺口；宜随 F3 加入相等性和 total 状态校验。
-3. **旧 Domain 的预览/产物等价性缺口**：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\workbench-domain.js 的远程分支分别校验 answer/fileUrls 响应哈希与 artifact 自身哈希，没有验证 artifact 是其确定性渲染。修改 Host 存储 artifact 并重算其哈希后，仍能批准并写出不同于 answerText 的正文。本次没有证明公开 RPC 可以进行这种修改；Domain 文件也不在第三批 diff，不能包装为第三批新引入的远程注入漏洞。应列为历史完整性风险。
-4. **停止按钮与流水读取不匹配**：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\client\ProfessionalServicePanel.js:153-156 对所有 busy 展示停止按钮；观察流水时调用 stop 返回 `{stopped:false}`。该按钮只会停止工作流轮询，不能取消流水读取。宜按 operation 类型显示，或单独实现取消读取；本次未模拟真实网络无限挂起。
+2. **响应 schema 的交叉字段不变量不足**：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\workbench-contract.js:430-439 接受 `recordId=90,item.linkId=999,total=null,status=observed`。真实 Client RPC wrapper 也接受。当前 Host 正常路径会构造相等 ID，因此单列为防御纵深缺口；宜随 F3 加入相等性和 total 状态校验。
+3. **旧 Domain 的预览/产物等价性缺口**：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\workbench-domain.js 的远程分支分别校验 answer/fileUrls 响应哈希与 artifact 自身哈希，没有验证 artifact 是其确定性渲染。修改 Host 存储 artifact 并重算其哈希后，仍能批准并写出不同于 answerText 的正文。本次没有证明公开 RPC 可以进行这种修改；Domain 文件也不在第三批 diff，不能包装为第三批新引入的远程注入漏洞。应列为历史完整性风险。
+4. **停止按钮与流水读取不匹配**：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\client\ProfessionalServicePanel.js:153-156 对所有 busy 展示停止按钮；观察流水时调用 stop 返回 `{stopped:false}`。该按钮只会停止工作流轮询，不能取消流水读取。宜按 operation 类型显示，或单独实现取消读取；本次未模拟真实网络无限挂起。
 5. **构建非逐字节复现**：现有 bundle 与 tsdown 原始构建在 2082、2090、2125、2133 行不同；统一去除行尾 tab/space 后完全相同。map 的 mappings、sourcesContent 以及解析后的源文件路径相同。4 处位于依赖生成的模板字符串附近，不声称完全没有行为差异，也不误报为主要业务构建失败。应把需要的后处理纳入构建链，或保留标准生成结果；不要手改 bundle 后称构建逐字节一致。
 6. **台账新鲜度**：既有台账记录聚焦 108/108，本次相同 9 个文件为 109/109；完整总数仍为 254。可能源于补测时点不同，不能据此断言伪造。历史 TDD 红阶段无独立归档，不能由本次绿测倒推。
 7. **尚无真实 Host/浏览器/API 证据**：本次增强了 `apply → RPC → repository → real local files` 的模拟周边服务链路验证，仍不是真实 DSH 进程、Profile、Credential UI 或浏览器交互；不补充这类结论。
@@ -152,18 +152,18 @@ Shell：cmd（通过 `cmd /c`）；审计脚本使用 Node child_process 的 arg
 
 主要机器证据：
 
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase3-audit-2026-09-02\verification-results.json
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase3-audit-2026-09-02\full-tests.stdout.log
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase3-audit-2026-09-02\focused-tests.stdout.log
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase3-audit-2026-09-02\rerun-probes-IGpLDX\probe-results.json
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase3-audit-2026-09-02\rerun-lifecycle-ieF5ym\lifecycle-results.json
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase3-audit-2026-09-02\verification-results.json
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase3-audit-2026-09-02\full-tests.stdout.log
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase3-audit-2026-09-02\focused-tests.stdout.log
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase3-audit-2026-09-02\rerun-probes-IGpLDX\probe-results.json
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase3-audit-2026-09-02\rerun-lifecycle-ieF5ym\lifecycle-results.json
 
 可重复命令（新建另一个审计输出子目录，不覆盖第一次证据）：
 
 ```cmd
-node "D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase3-audit-2026-09-02\audit-verify.mjs" --rerun
-node "D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase3-audit-2026-09-02\audit-probes.mjs" --rerun-probes
-node "D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase3-audit-2026-09-02\audit-lifecycle.mjs" --rerun-lifecycle
+node "%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase3-audit-2026-09-02\audit-verify.mjs" --rerun
+node "%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase3-audit-2026-09-02\audit-probes.mjs" --rerun-probes
+node "%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase3-audit-2026-09-02\audit-lifecycle.mjs" --rerun-lifecycle
 ```
 
 后两条已按上述形式再次执行，退出码均为 0。完整验证首次运行的命令/argv/cwd/起止时间与各阶段退出码在 verification-results.json。只运行隔离分解验证，未执行会覆盖 lib 的原地 `pnpm run verify`。

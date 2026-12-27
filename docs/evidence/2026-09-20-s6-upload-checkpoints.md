@@ -9,10 +9,10 @@
 Ruling：在把统一输入接入既有引擎前，先修复已复现的上传/创建检查点缺陷；否则新增接线会继承重复外传或未保存意图即创建的风险。取舍是暂不启用统一 API 入口，3b 仍未完成；不是重新建设诊断器或状态机。
 
 实际生产代码只修改：
-D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\oasis-remote-service.js
+%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\oasis-remote-service.js
 
 新增测试：
-D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\test\oasis-upload-checkpoints.test.mjs
+%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\test\oasis-upload-checkpoints.test.mjs
 
 ## 根因与修正
 
@@ -30,7 +30,7 @@ D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-profession
 命令执行器为显式 `cmd.exe`，沿用已批准隔离运行器与私有 Node，DSH_HOME、用户目录及 npm 缓存仍指向隔离测试树；没有安装依赖或修改主 node_modules。
 
 日志根目录：
-D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\source-promotion-20260915
+%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\source-promotion-20260915
 
 | 检查 | 收据和日志名（.json/.log） | 结果 |
 |---|---|---|
@@ -45,7 +45,7 @@ D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\source-promotio
 最终 164 项源/测试/固定配置与隔离副本一致；相对上批只有上述1个源文件变化和1个新增测试，两个 lib 重新构建后未变，package/lock/补丁配置未变，两项候选 pin 文件哈希保持。没有重新启动候选或日常 DSH，也未安装、暂存、提交或推送。
 
 全部输入哈希与命令/退出码/日志哈希清单：
-D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\s6-receipts-20260920\verification.json
+%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\s6-receipts-20260920\verification.json
 
 复核为单代理代码复核，不称独立审计。核对所有内部状态提交后再发请求、外部调用没有新增自动重试、已提交记录走原查询、回执和材料字段对应、旧记录不迁移以及未启用统一API；`git diff --check` 退出0。
 

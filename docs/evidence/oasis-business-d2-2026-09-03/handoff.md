@@ -12,9 +12,9 @@
 - 合成后端 http://127.0.0.1:13536；交接前上传/创建次数均为 0，无接口契约违规。候选 Client SHA256：390C21FAEF36350E25C5F5DB6E36456023D33E38D084F4E3E7062EFEDB66FB47。
 
 ## 本次目录与控制
-- 独立运行根：C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-business-d2-20260903-01
-- 只读 SDK：C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-p4-tkV7sm\standalone\runtime
-- 人工双击启动：C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-business-d2-20260903-01\open-browser.cmd
+- 独立运行根：%USERPROFILE%\AppData\Local\Temp\oasis-dsh-business-d2-20260903-01
+- 只读 SDK：%USERPROFILE%\AppData\Local\Temp\oasis-dsh-p4-tkV7sm\standalone\runtime
+- 人工双击启动：%USERPROFILE%\AppData\Local\Temp\oasis-dsh-business-d2-20260903-01\open-browser.cmd
 - 启动文件只负责新浏览器数据目录、常规关闭同步/扩展和代理限制、记录自有 PID/退出；不做浏览器自动化或诊断，不连接已有浏览器。它由用户在交互会话执行，本轮助手未启动浏览器。
 - 浏览器代理拒绝普通外网请求但不是 OS 级零外联保证；不得登录账号或输入真实凭据。
 - Host 最迟 2026/9/3 16:33:58（北京时间）自动关闭；启动器退出时关闭本次合成后端。为手动保存配置后的 Host 重启，可由当前任务保留合成后端并在同端口重新启动。

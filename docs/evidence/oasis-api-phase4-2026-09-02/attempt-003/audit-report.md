@@ -8,9 +8,9 @@
 
 用户已明确确认“DSH 任务已暂停”。执行范围依照：
 
-D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\plans\2026-09-02-oasis-api-follow-up.md 的阶段 A。
+%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\plans\2026-09-02-oasis-api-follow-up.md 的阶段 A。
 
-Shell：cmd；工作目录：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研。
+Shell：cmd；工作目录：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研。
 
 ```cmd
 node scripts/verify-oasis-api-phase4.mjs --stage prepare --evidence docs/evidence/oasis-api-phase4-2026-09-02/attempt-003 --modes standalone,better-sidebar --offline
@@ -48,7 +48,7 @@ client.js SHA256：`009546E17BB871F33C43768AEE90A4FB759067950C9BFACBDC6BD551D641
 - 冻结的 2,766 个既有工作区文件全部无变化，0 个读取错误；API、HEAD、暂存区及新增路径检查均通过。
 - HEAD 仍为 `3c2bd5a469b67ed4070b0b9beacc30212cd038e3`，暂存区仍空。既有 dirty 变更没有被覆盖、恢复、暂存或提交。
 - 权威 API SHA256 仍为 `429357F3E60E39AEAAE1C879C475D629633E88F5A1F71975C618C6899768FEB1`。
-- 仅新建本 attempt 下的证据/复核/报告及系统临时根 C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-p4-dOwJbR；临时副本与旧现场均保留。
+- 仅新建本 attempt 下的证据/复核/报告及系统临时根 %USERPROFILE%\AppData\Local\Temp\oasis-dsh-p4-dOwJbR；临时副本与旧现场均保留。
 - runner 的 resources 检查执行时包含前 9 条命令，后续又执行 3 条只读 Git 后检；独立复核已对完整 12 条记录确认退出 0 且已关闭，未将中间计数当成最终计数。
 
 ## 限制及下一步

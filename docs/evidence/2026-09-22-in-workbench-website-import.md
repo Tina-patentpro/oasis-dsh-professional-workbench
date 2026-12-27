@@ -20,7 +20,7 @@
 执行器：显式 PowerShell；实际构建/测试使用原隔离副本的私有 Node 与既有 source-promotion 构建目录，未新增运行环境。
 
 共同证据根目录：
-D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\s6-import-20260922
+%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\s6-import-20260922
 
 | 证据 | 结果 |
 |---|---|
@@ -45,7 +45,7 @@ D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\s6-import-20260
 
 ## 原开发副本安装与启动（2026-09-22）
 
-目标根目录：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913
+目标根目录：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913
 
 执行器：PowerShell 显式调用既有 Python 与私有 Node；辅助脚本 `.dsh-test/s6-import-deploy.py` 和 `.dsh-test/s6-import-launch.py` 复用既有有界安装/启动逻辑，仅调整批次路径和已核实输入。未运行全局 DSH 或修改日常 Profile。
 

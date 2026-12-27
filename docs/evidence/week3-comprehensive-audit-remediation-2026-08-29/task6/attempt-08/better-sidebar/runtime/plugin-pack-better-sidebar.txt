@@ -219,4 +219,4 @@ src/tools.ts
 src/trust-fence.ts
 src/wire.ts
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-vnFu4p\tarballs\dsh-better-sidebar-0.15.2.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-vnFu4p\tarballs\dsh-better-sidebar-0.15.2.tgz

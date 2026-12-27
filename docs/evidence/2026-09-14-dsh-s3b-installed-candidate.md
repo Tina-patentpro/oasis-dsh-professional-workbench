@@ -5,7 +5,7 @@
 用户确认“开发副本已退出”后，进程核查确认开发 Desktop 无残留，日常主进程 8880 保持运行。沿用已批准 V2，本批不改源码、不修改日常/旧副本，不调用真实模型/API。执行器为 cmd.exe，Python 子进程显式调用私有 Node 与固定 pnpm 入口。
 
 候选根：
-D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913
+%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913
 
 ## 备份与安装
 

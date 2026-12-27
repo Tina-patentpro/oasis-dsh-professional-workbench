@@ -4,7 +4,7 @@
 - 范围：隔离 DSH Host1/Host2、schema v1→v2、临时 Workspace A/B、材料/运行/审核/回写、真实浏览器、布局与网络审计
 - 明确排除：Dify、收费管理、外部模型调用、生产环境、专业正确性与法律结论
 - Git 起点：`main` / `02b3eb7e40ff230689be8cae4218180869de836e`；保留同一 Week 3 Task 1～7 尚未提交改动
-- Profile 规则：只读捕获 `C:\Users\TinaD\.dsh` 强基线；所有 DSH 命令必须使用 `%TEMP%\oasis-dsh-week3-*` 下的新 Home
+- Profile 规则：只读捕获 `%USERPROFILE%\.dsh` 强基线；所有 DSH 命令必须使用 `%TEMP%\oasis-dsh-week3-*` 下的新 Home
 
 ## 目标合同
 
@@ -38,7 +38,7 @@
 | 根合同 | `node --test tests\scripts\... tests\skills\...` | 26/26 通过 | 覆盖基线、隔离 Home、loopback API 和项目 Skill |
 | 网络 | `browser/browser-requests.json` | 198 个 HTTP(S) 请求；唯一来源 `http://127.0.0.1:10789`；禁用业务请求 0 | 端口为本次临时 Host；无 Dify、billing、payment、charge |
 | Workspace | `filesystem/workspace-diff.json` | A 仅新增 6 个声明回写文件，unexpected 0；B changes 0 | 每个新增文件均按最终 Domain 记录核对 SHA-256；原材料未修改 |
-| 真实 Profile | `filesystem/real-profile-compare.json` | 13711→13711，digest 相同，changes 0 | `C:\Users\TinaD\.dsh` 全树 lstat/长度/哈希；未执行写命令 |
+| 真实 Profile | `filesystem/real-profile-compare.json` | 13711→13711，digest 相同，changes 0 | `%USERPROFILE%\.dsh` 全树 lstat/长度/哈希；未执行写命令 |
 | 临时根 | `filesystem/temporary-root-cleanup.txt` | 最终成功根 `oasis-dsh-week3-8rIRrP` 已删除 | 只在全部断言通过、Host 端口关闭且路径复核后递归清理 |
 
 ## 领域与交互覆盖

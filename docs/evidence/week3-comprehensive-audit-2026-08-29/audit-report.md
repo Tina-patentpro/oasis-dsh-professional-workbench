@@ -2,7 +2,7 @@
 
 - 审计日期：2026-08-29
 - 审计基线：`02b3eb7e40ff230689be8cae4218180869de836e`
-- 证据根：`D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\week3-comprehensive-audit-2026-08-29`
+- 证据根：`%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\week3-comprehensive-audit-2026-08-29`
 - 最终裁决：**FAIL**
 
 本报告独立复核当前文件系统中的全部 Week 3 tracked/untracked 实现，不继承此前关闭结论。审计没有修复产品代码，没有启动真实 Profile 中的 DSH，也没有涉及 Dify、收费管理、真实模型、生产环境或真实专业服务。
@@ -31,8 +31,8 @@
 **位置**
 
 - `packages/oasis-professional-service/src/client/layout-adapter.js:202-203`
-- `C:\Users\TinaD\.dsh\profiles\web\package.json`
-- `C:\Users\TinaD\.dsh\profiles\web\node_modules\dsh-better-sidebar\src\client\index.tsx:209`
+- `%USERPROFILE%\.dsh\profiles\web\package.json`
+- `%USERPROFILE%\.dsh\profiles\web\node_modules\dsh-better-sidebar\src\client\index.tsx:209`
 
 真实 Web Profile 已把用户有意安装的 `dsh-better-sidebar@0.15.2` 列入 bundles。该插件挂载时必然创建 `[data-dsh-better-sidebar]`；绿洲适配器发现任何该标记便返回 `better-sidebar-present`，进入 conflict 并把面板隐藏。
 
@@ -119,7 +119,7 @@
 - 没有接入 Dify、收费管理、真实模型、真实专业服务或生产环境。
 - 没有证明技术研发结论或中国发明专利正式稿的专业质量。
 - 没有执行新增对抗性安全探针；只使用源码审查、标准测试、普通损坏/生命周期故障注入、loopback Host 和本地浏览器。
-- 没有写入真实 `C:\Users\TinaD\.dsh`；真实 better-sidebar 兼容性结论来自当前配置和双方挂载代码，未做真实 Profile 浏览器安装实验。
+- 没有写入真实 `%USERPROFILE%\.dsh`；真实 better-sidebar 兼容性结论来自当前配置和双方挂载代码，未做真实 Profile 浏览器安装实验。
 - 没有暂存、提交、重置、恢复或推送任何现有工作树内容；仅新增本次审计证据。
 
 ## 6. 最终裁决

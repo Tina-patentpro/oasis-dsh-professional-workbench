@@ -2,12 +2,12 @@
 File Not Found
  Volume Serial Number is 7EBF-E2CE
 
- Directory of C:\Users\TinaD\AppData\Local\Temp\oasis-portability-copy-20260830-renamed\packages\oasis-professional-service
+ Directory of %USERPROFILE%\AppData\Local\Temp\oasis-portability-copy-20260830-renamed\packages\oasis-professional-service
 
  Volume in drive D is Data
  Volume Serial Number is BED8-1047
 
- Directory of D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\node_modules
+ Directory of %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\node_modules
 
 2026/08/25  20:52    <DIR>          .
 2026/08/30  10:39    <DIR>          ..
@@ -17,9 +17,9 @@ File Not Found
 2026/08/25  20:52    <DIR>          .pnpm
 2026/08/25  20:52               746 .pnpm-workspace-state-v1.json
 2026/08/25  20:52    <DIR>          @deepseek-ai
-2026/08/25  20:52    <JUNCTION>     react [D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\node_modules\.pnpm\react@18.2.0\node_modules\react]
-2026/08/25  20:52    <JUNCTION>     react-dom [D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\node_modules\.pnpm\react-dom@18.2.0_react@18.2.0\node_modules\react-dom]
-2026/08/25  20:52    <JUNCTION>     tsdown [D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\node_modules\.pnpm\tsdown@0.22.14\node_modules\tsdown]
-2026/08/25  20:52    <JUNCTION>     zod [D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\node_modules\.pnpm\zod@4.4.3\node_modules\zod]
+2026/08/25  20:52    <JUNCTION>     react [%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\node_modules\.pnpm\react@18.2.0\node_modules\react]
+2026/08/25  20:52    <JUNCTION>     react-dom [%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\node_modules\.pnpm\react-dom@18.2.0_react@18.2.0\node_modules\react-dom]
+2026/08/25  20:52    <JUNCTION>     tsdown [%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\node_modules\.pnpm\tsdown@0.22.14\node_modules\tsdown]
+2026/08/25  20:52    <JUNCTION>     zod [%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\node_modules\.pnpm\zod@4.4.3\node_modules\zod]
                3 File(s)        175,566 bytes
                9 Dir(s)  255,631,462,400 bytes free

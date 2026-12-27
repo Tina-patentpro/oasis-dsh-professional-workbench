@@ -7,7 +7,7 @@
 - 审计对象：第二周第一批（Domain、Repository、Host loopback RPC、Host 生命周期）与第二批（Client remote/model/store、hydrate、串行保存、冲突与错误 UI）。
 - 审计基线：`docs/plans/2026-08-25-week2-design.md`、`docs/plans/2026-08-25-week2-implementation.md`、本机 DSH `0.1.1-rc.2` 合同与当前工作树。
 - 排除项：Dify、收费管理、专业生成服务、材料正文、产物下载、项目文件写回、第三周功能。
-- 变更边界：不修改产品源码、不暂存、不提交、不重置；只新增本审计证据与报告；真实 `C:\Users\TinaD\.dsh` 只读。
+- 变更边界：不修改产品源码、不暂存、不提交、不重置；只新增本审计证据与报告；真实 `%USERPROFILE%\.dsh` 只读。
 - 证明分层：静态审查、本地单测、构建、打包、真实 Host 重启、浏览器、生产分别报告，不相互替代。
 
 ## 验收门槛

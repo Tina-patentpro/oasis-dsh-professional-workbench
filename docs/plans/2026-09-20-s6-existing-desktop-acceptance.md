@@ -4,7 +4,7 @@
 
 ## 目标与范围
 
-在 D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913 内，仅离线更新绿洲插件并验收本批无外传界面。固定 Desktop 2.0.9 / DSH 0.1.5-rc.1 / Sidebar 0.19.1 + safe-native-files-2 / Cordis 4.0.2 不变。依据同项目 openspec\changes\bind-unified-oasis-api\specs\unified-execution\spec.md；已完成源码证据见 docs\evidence\2026-09-20-s6-unified-api-execution.md。
+在 %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913 内，仅离线更新绿洲插件并验收本批无外传界面。固定 Desktop 2.0.9 / DSH 0.1.5-rc.1 / Sidebar 0.19.1 + safe-native-files-2 / Cordis 4.0.2 不变。依据同项目 openspec\changes\bind-unified-oasis-api\specs\unified-execution\spec.md；已完成源码证据见 docs\evidence\2026-09-20-s6-unified-api-execution.md。
 
 ## 步骤与证据
 
@@ -32,6 +32,6 @@ API 保持未配置、本地模型关闭；不读取真实账户目录，不上�
 
 ## 执行记录
 
-2026-09-20 用户退出后已完成预检、13,648文件备份、97文件包离线安装/差异校验、显式启动模式的2项红绿测试、准入与首次启动。原开发PID20856，07:18:07Z renderer healthy；待用户实际界面及正常退出/同模式重开验收。完整证据见 D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\2026-09-20-s6-existing-desktop-install.md。
+2026-09-20 用户退出后已完成预检、13,648文件备份、97文件包离线安装/差异校验、显式启动模式的2项红绿测试、准入与首次启动。原开发PID20856，07:18:07Z renderer healthy；待用户实际界面及正常退出/同模式重开验收。完整证据见 %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\2026-09-20-s6-existing-desktop-install.md。
 
 Ruling：保留既有启动入口和默认合成模式；新--s6-ui-check通过已核对原生设置的本地admission及当前精确字节校验启动，不增加启动器YAML依赖。设置变化使证明失效，须重新只读核对，绝不自动改设置或启用真实调用。包安装peer告警不作为更新固定依赖的理由；安装已验证其他依赖/锁条目保持。

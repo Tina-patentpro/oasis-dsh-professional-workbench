@@ -8,9 +8,9 @@
 
 先证明日常与开发副本的限定并行隔离，再迁移专业插件。不是日常安装升级，也不是操作系统级沙箱。禁止复制日常凭据、会话、材料；禁止真实模型/API、上传、费用、协议注册、自动更新、发布与提交。旧开发副本保留。
 
-- 日常：`C:\Users\TinaD\AppData\Local\Programs\DSH Desktop`，Desktop 2.0.5 / 内置 DSH 0.1.2-rc.1；本次活动 Profile 为 `C:\Users\TinaD\.dsh\profiles\web`，Better Sidebar 0.18.0；Electron 数据为 `C:\Users\TinaD\AppData\Roaming\DSH Desktop`。
-- 新候选：`D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913`。
-- 旧候选：`D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\sidebar-native-20260913`，只读保留。
+- 日常：`%USERPROFILE%\AppData\Local\Programs\DSH Desktop`，Desktop 2.0.5 / 内置 DSH 0.1.2-rc.1；本次活动 Profile 为 `%USERPROFILE%\.dsh\profiles\web`，Better Sidebar 0.18.0；Electron 数据为 `%USERPROFILE%\AppData\Roaming\DSH Desktop`。
+- 新候选：`%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913`。
+- 旧候选：`%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\sidebar-native-20260913`，只读保留。
 - 开发目标：Desktop 2.0.9、内置 DSH 与相关依赖 0.1.5-rc.1、Better Sidebar 0.19.1、Cordis 4.0.2、业务 Skill flow-2-6/0.2.2。
 - 全局 DSH、日常安装、快捷方式、默认应用及真实 Profile 不变。开发候选目标不自动修改全局固定基线。
 

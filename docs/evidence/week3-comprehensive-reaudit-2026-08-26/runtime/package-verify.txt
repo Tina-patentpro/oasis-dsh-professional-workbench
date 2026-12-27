@@ -1,6 +1,6 @@
 $ tsdown --config tsdown.config.mjs && node --test test/*.test.mjs && npm pack --dry-run --json
 ℹ tsdown v0.22.14 powered by rolldown v1.2.5
-ℹ config file: D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\tsdown.config.mjs 
+ℹ config file: %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\tsdown.config.mjs 
 ℹ [oasis-professional-service/client] entry: src/client.js
 ℹ [oasis-professional-service/client] target: es2022
 ℹ Build start
@@ -1064,16 +1064,16 @@ ok 170 - staging and hard-link failures clean only operation-owned paths and pre
 # duration_ms 695.3751
 npm error code EPERM
 npm error syscall mkdir
-npm error path C:\Users\TinaD\AppData\Local\npm-cache\_cacache\tmp
+npm error path %USERPROFILE%\AppData\Local\npm-cache\_cacache\tmp
 npm error errno -4048
-npm error Error: EPERM: operation not permitted, mkdir 'C:\Users\TinaD\AppData\Local\npm-cache\_cacache\tmp'
+npm error Error: EPERM: operation not permitted, mkdir '%USERPROFILE%\AppData\Local\npm-cache\_cacache\tmp'
 npm error     at async Object.mkdir (node:internal/fs/promises:860:10)
-npm error     at async makeTmp (C:\Users\TinaD\AppData\Roaming\npm\node_modules\npm\node_modules\cacache\lib\content\write.js:156:3)
-npm error     at async handleContent (C:\Users\TinaD\AppData\Roaming\npm\node_modules\npm\node_modules\cacache\lib\content\write.js:103:15) {
+npm error     at async makeTmp (%USERPROFILE%\AppData\Roaming\npm\node_modules\npm\node_modules\cacache\lib\content\write.js:156:3)
+npm error     at async handleContent (%USERPROFILE%\AppData\Roaming\npm\node_modules\npm\node_modules\cacache\lib\content\write.js:103:15) {
 npm error   errno: -4048,
 npm error   code: 'EPERM',
 npm error   syscall: 'mkdir',
-npm error   path: 'C:\\Users\\TinaD\\AppData\\Local\\npm-cache\\_cacache\\tmp'
+npm error   path: '%USERPROFILE%\\AppData\\Local\\npm-cache\\_cacache\\tmp'
 npm error }
 npm error
 npm error The operation was rejected by your operating system.
@@ -1086,10 +1086,10 @@ npm error the command again as root/Administrator.
 {
   "error": {
     "code": "EPERM",
-    "summary": "Error: EPERM: operation not permitted, mkdir 'C:\\Users\\TinaD\\AppData\\Local\\npm-cache\\_cacache\\tmp'",
+    "summary": "Error: EPERM: operation not permitted, mkdir '%USERPROFILE%\\AppData\\Local\\npm-cache\\_cacache\\tmp'",
     "detail": "The operation was rejected by your operating system.\nIt's possible that the file was already in use (by a text editor or antivirus),\nor that you lack permissions to access it.\n\nIf you believe this might be a permissions issue, please double-check the\npermissions of the file and its containing directories, or try running\nthe command again as root/Administrator."
   }
 }
-npm error Log files were not written due to an error writing to the directory: C:\Users\TinaD\AppData\Local\npm-cache\_logs
+npm error Log files were not written due to an error writing to the directory: %USERPROFILE%\AppData\Local\npm-cache\_logs
 npm error You can rerun the command with `--loglevel=verbose` to see the logs in your terminal
 [ELIFECYCLE] Command failed with exit code 4294963248.

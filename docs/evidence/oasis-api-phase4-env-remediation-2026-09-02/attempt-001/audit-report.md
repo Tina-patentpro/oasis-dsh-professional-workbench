@@ -7,8 +7,8 @@
 ## 范围与根因
 
 本轮只修改：
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\scripts\verify-oasis-api-phase4.mjs
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\tests\scripts\oasis-api-phase4-contract.test.mjs
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\scripts\verify-oasis-api-phase4.mjs
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\tests\scripts\oasis-api-phase4-contract.test.mjs
 
 在历史 attempt-004 已验证缓存清单基础上，另执行批准的四文件精确删除。新增证据仅位于本目录；历史失败报告与原始证据保持不变。未改业务源码、生成文件、锁文件、权威 API 或真实 Profile；未提交、安装、联网联调或运行真实 DSH。
 

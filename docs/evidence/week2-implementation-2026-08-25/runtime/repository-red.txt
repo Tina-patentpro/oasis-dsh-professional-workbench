@@ -2,7 +2,7 @@ TAP version 13
 # node:internal/modules/esm/resolve:274
 #     throw new ERR_MODULE_NOT_FOUND(
 #           ^
-# Error [ERR_MODULE_NOT_FOUND]: Cannot find module 'D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service\\src\\workbench-repository.js' imported from D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service\\test\\workbench-repository.test.mjs
+# Error [ERR_MODULE_NOT_FOUND]: Cannot find module '%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service\\src\\workbench-repository.js' imported from %OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service\\test\\workbench-repository.test.mjs
 #     at finalizeResolution (node:internal/modules/esm/resolve:274:11)
 #     at moduleResolve (node:internal/modules/esm/resolve:859:10)
 #     at defaultResolve (node:internal/modules/esm/resolve:983:11)
@@ -11,7 +11,7 @@ TAP version 13
 #     at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:308:38)
 #     at ModuleJob._link (node:internal/modules/esm/module_job:183:49) {
 #   code: 'ERR_MODULE_NOT_FOUND',
-#   url: 'file:///D:/OneDrive/4%E3%80%81%E8%91%A3%E5%A8%A3%E7%9B%B8%E5%85%B3/9%E3%80%81%E7%BB%BF%E6%B4%B2%E6%85%A7%E5%86%994.0%E9%A2%84%E7%A0%94/packages/oasis-professional-service/src/workbench-repository.js'
+#   url: 'file:///D:/SYNC_ROOT/9%E3%80%81%E7%BB%BF%E6%B4%B2%E6%85%A7%E5%86%994.0%E9%A2%84%E7%A0%94/packages/oasis-professional-service/src/workbench-repository.js'
 # }
 # Node.js v22.19.0
 # Subtest: test\\workbench-repository.test.mjs
@@ -19,7 +19,7 @@ not ok 1 - test\\workbench-repository.test.mjs
   ---
   duration_ms: 49.074
   type: 'test'
-  location: 'D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service\\test\\workbench-repository.test.mjs:1:1'
+  location: '%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service\\test\\workbench-repository.test.mjs:1:1'
   failureType: 'testCodeFailure'
   exitCode: 1
   signal: ~

@@ -101,7 +101,7 @@
   - img
 - button "新建标签页":
   - img
-- textbox "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\.dsh-test\\stage2-workspaces\\workspace-b\\stage4c-native-20260908\\patent-claims.md":
+- textbox "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\.dsh-test\\stage2-workspaces\\workspace-b\\stage4c-native-20260908\\patent-claims.md":
   - /placeholder: 输入文件路径（相对会话目录或绝对路径），Enter 打开
   - text: stage4c-native-20260908/patent-claims.md
 - button "预览"

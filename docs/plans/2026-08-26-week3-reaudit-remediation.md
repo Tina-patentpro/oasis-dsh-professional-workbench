@@ -19,7 +19,7 @@
 - 不运行或扩展 `week3-comprehensive-reaudit-2026-08-26/findings` 下的对抗性探针。
 - 只运行项目已有标准测试、普通故障注入单元测试、loopback Host/浏览器验证和只读 Profile 基线。
 - 不调用 Dify、收费管理、真实模型、外部专业服务或生产系统。
-- 真实 `C:\Users\TinaD\.dsh` 只允许 lstat/readlink/read/hash；任何变化立即停止。
+- 真实 `%USERPROFILE%\.dsh` 只允许 lstat/readlink/read/hash；任何变化立即停止。
 - 修复证据只写入新目录：`docs/evidence/week3-reaudit-remediation-2026-08-27`。
 - 当前脏工作树不能安全拆成独立提交；除非用户另行明确授权精确文件集合，否则本轮不提交。
 
@@ -46,7 +46,7 @@
 1. 记录 Git HEAD、完整 `git status --short --branch`、Node/pnpm/DSH 版本、官方 Workspace 合同哈希。
 2. 对产品源码、测试、验证器、README、Week 3 计划/报告生成逐文件 before TSV。
 3. 对全部既有 evidence 根（包含独立复审根）生成冻结摘要；新 remediation 根必须排除自身。
-4. 对整个真实 `C:\Users\TinaD\.dsh` 以 lstat/readlink 不跟随策略生成 before TSV 和摘要。
+4. 对整个真实 `%USERPROFILE%\.dsh` 以 lstat/readlink 不跟随策略生成 before TSV 和摘要。
 5. 将允许变化路径精确写入 ledger；若 HEAD、历史证据或真实 Profile 与独立复审末态不同，停止执行。
 
 **Command**
@@ -266,7 +266,7 @@ git diff --check
 
 三个 verifier 都显式设置：
 
-- `OASIS_REAL_DSH_PROFILE=C:\Users\TinaD\.dsh`
+- `OASIS_REAL_DSH_PROFILE=%USERPROFILE%\.dsh`
 - Edge executable 为系统真实普通文件；
 - `OASIS_EVIDENCE_ROOT` 指向 remediation 下互不重叠的新目录。
 

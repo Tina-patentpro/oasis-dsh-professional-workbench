@@ -16,7 +16,7 @@ STATIC_ONLY。用户批准2026-10-05审计后的V2计划后实施了本地源码
 ## 环境与执行证据
 shell显式选择cmd.exe或powershell.exe，PowerShell login=false，无Profile启动。Node预检v22.19.0、pnpm11.25.0、全局DSH0.1.2-rc.1仅历史CLI，不代替运行目标。主目录旧Connection0.1.2-rc.1未升级，最终使用既有固定构建副本Connection0.1.5-rc.1、Cordis4.0.2。无依赖安装。
 
-入口D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\website-record-import-work.py仅复用fast-mapping-work.py离线验证器。新输出目录为D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\website-record-import-20261005。旧构建194项先与上一批last-build.json逐字节一致、与HEAD规范化内容一致；随后复制本批输入，使用网络阻断器和本批新临时HOME/DSH_HOME，未读取生产凭据。
+入口%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\website-record-import-work.py仅复用fast-mapping-work.py离线验证器。新输出目录为%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\website-record-import-20261005。旧构建194项先与上一批last-build.json逐字节一致、与HEAD规范化内容一致；随后复制本批输入，使用网络阻断器和本批新临时HOME/DSH_HOME，未读取生产凭据。
 
 | 验证 | 本次结果 |
 |---|---|

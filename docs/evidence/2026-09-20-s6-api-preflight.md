@@ -10,7 +10,7 @@
 
 ## 实现
 
-包根：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service
+包根：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service
 
 - src/oasis-remote-service.js：提取原本本地只读的 prepareClaimsMapping 供复用，新增 checkClaimsMapping；不改变 legacy start/continue、存储 schema 或上传状态机。
 - src/workbench-rpc.js、src/workbench-connection.js：新增精确 task/check-api；严格接收 Workspace/task、业务/原生设置 revision、准备哈希及 remoteReadConfirmed=true。额外正文、材料或身份参数拒绝；不自动调用该入口。
@@ -22,11 +22,11 @@
 
 ## 红绿及最终验证
 
-执行器：cmd.exe。复用隔离 runner：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\run-promotion-check.py。其 HOME/DSH_HOME/缓存/临时目录均在既有隔离构建树，不使用主项目旧 node_modules。
+执行器：cmd.exe。复用隔离 runner：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\run-promotion-check.py。其 HOME/DSH_HOME/缓存/临时目录均在既有隔离构建树，不使用主项目旧 node_modules。
 
 实际 Node v24.19.0；目标隔离 @deepseek-ai/dsh-client-connection 包版本 0.1.5-rc.1，沿用其精确 Fetch/RPC 接口。未执行全局 DSH/pnpm 或安装任何依赖。
 
-日志目录：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\source-promotion-20260915
+日志目录：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\source-promotion-20260915
 
 | 回执 | 结果 | 证据 |
 |---|---|---|
@@ -52,7 +52,7 @@ python .dsh-test\run-promotion-check.py --npm run verify
 - 开始时前批 164 项输入及两份 lib 与前批 SHA 一致；结束 165 项源码/测试/包输入与隔离测试副本逐项一致。
 - 相对前批仅三项源码变更、三项精确路由注册数断言更新及一个新测试文件。依赖/锁文件/补丁/构建配置、两份 lib 和已有候选 pin 文件哈希不变；主目录原有未提交修改保留。
 - 权威 API 文档 SHA-256 仍为 429357F3E60E39AEAAE1C879C475D629633E88F5A1F71975C618C6899768FEB1。
-- 机器可核查清单和日志 SHA：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\s6-preflight-20260920\verification.json；生成命令退出 0。git diff --check 退出 0，仅既有 LF/CRLF 提示。
+- 机器可核查清单和日志 SHA：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\s6-preflight-20260920\verification.json；生成命令退出 0。git diff --check 退出 0，仅既有 LF/CRLF 提示。
 - 单代理逐项自审：不重建引擎、不创建第二份用户草稿、不把观察结果升级为已验证服务；无独立审计证据。未声明日常安装全树重新验收，仅本批未写入/启动。
 
 ## 下一项真实前提

@@ -4,9 +4,9 @@
 
 ## 实际反馈与保全
 
-用户截图 C:\Users\TinaD\AppData\Local\Temp\codex-clipboard-2ec3a29a-8c79-43ff-b88c-9e139e65ff38.png 显示5项中3个Markdown已保存、2个DOCX返回IMPORT_ITEM_CHANGED。
+用户截图 %USERPROFILE%\AppData\Local\Temp\codex-clipboard-2ec3a29a-8c79-43ff-b88c-9e139e65ff38.png 显示5项中3个Markdown已保存、2个DOCX返回IMPORT_ITEM_CHANGED。
 
-实际清单位于 D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913\workspace-a\.oasis-import-0dc9273b-3c20-44f2-a198-669cd0a4e838.jsonl，而非此前建议的workspace-b。只读核对三份已保存文件SHA256均匹配清单intent；不移动或删除文件，不解除关联，不重新下载。未读取正文用于模型分析，未读取凭据或请求生产接口。
+实际清单位于 %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913\workspace-a\.oasis-import-0dc9273b-3c20-44f2-a198-669cd0a4e838.jsonl，而非此前建议的workspace-b。只读核对三份已保存文件SHA256均匹配清单intent；不移动或删除文件，不解除关联，不重新下载。未读取正文用于模型分析，未读取凭据或请求生产接口。
 
 ## 缺陷与范围
 
@@ -20,7 +20,7 @@
 
 执行器：显式PowerShell，私有Node，原固定依赖构建副本，独立临时HOME及既有network-guard；无真实上传、生成或费用。
 
-证据目录：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\import-url-repair-20260926。
+证据目录：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\import-url-repair-20260926。
 
 - 复用既有验证助手建立本批独立baseline，保留原R1证据及全部已有未提交变更；起始190项源码/构建一致。
 - 定向红灯 test-1790433271693715300.log：20项中19通过、1失败，失败为中文附件同址误报IMPORT_ITEM_CHANGED，退出1。
@@ -41,9 +41,9 @@
 4. 新启动run为4efff641-078b-4b0a-aca3-b2b08b501ade，2026-09-26T14:42:50.170Z开始，14:42:54.241Z完成且renderer healthy；未以历史启动日志冒充本批。
 5. runtime及import-url-repair-post.py退出0：108项安装文件与验证包一致，主源码/构建190项与本批verified清单一致；15项保护文件保持，三份已导入Markdown和原导入清单哈希均不变。
 
-备份：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913\backups\import-url-before-20260926。
+备份：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913\backups\import-url-before-20260926。
 
-安装/启动/保全证据：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913\evidence\import-url-repair-20260926。
+安装/启动/保全证据：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913\evidence\import-url-repair-20260926。
 
 本次采样的两项日常控制文件哈希保持；日常历史settings缺失/变化归因仍未解决，不能扩大为整个日常Profile已验证。未操作日常安装、未自动下载或生成、未读取凭据明文、未提交或推送。
 
@@ -51,7 +51,7 @@
 
 ## 安装后两附件重试回传
 
-用户截图 C:\Users\TinaD\AppData\Local\Temp\codex-clipboard-2eccdd2e-b666-40de-8df3-78a63a097e9d.png 显示：申请文件审计报告DOCX保存成功，权利要求书生成报告DOCX失败码已变为IMPORT_REQUEST_FAILED。
+用户截图 %USERPROFILE%\AppData\Local\Temp\codex-clipboard-2eccdd2e-b666-40de-8df3-78a63a097e9d.png 显示：申请文件审计报告DOCX保存成功，权利要求书生成报告DOCX失败码已变为IMPORT_REQUEST_FAILED。
 
 本轮只读检查退出0：实际清单为原workspace-a内的.oasis-import-914e2e40-fd52-4a7a-8b5a-faa5598566ef.jsonl。成功附件17,244字节，SHA256匹配intent，ZIP CRC检查及DOCX必要成员存在检查通过；没有读取正文用于模型分析，也未声称Word或DSH界面打开已验收。原三份Markdown哈希保持，当前108项安装文件仍匹配本批artifact。
 

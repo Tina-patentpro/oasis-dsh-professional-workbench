@@ -17,7 +17,7 @@
 
 ## 验证账本
 
-命令执行器：`cmd.exe`。包命令工作目录：`D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service`。
+命令执行器：`cmd.exe`。包命令工作目录：`%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service`。
 
 | 检查 | 本轮结果 | 边界 |
 | --- | --- | --- |

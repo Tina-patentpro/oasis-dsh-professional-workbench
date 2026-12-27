@@ -92,7 +92,7 @@
 
 两个旧工作区均保留未决运行，因此通过原生“添加工作区”目录选择器增加独立空目录，未复用或解除旧锁：
 
-- 路径：`D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\stage2-workspaces\workspace-c-4f`
+- 路径：`%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\stage2-workspaces\workspace-c-4f`
 - Workspace：`ed5eb80e-088f-4944-8f9a-773147c07f98`
 - 任务：**阶段4F-第二次授权验收**，`99620f95-241a-4006-b885-8a4208031c6e`
 - 原生模型：`deepseek-official / deepseek-v4-flash / high`

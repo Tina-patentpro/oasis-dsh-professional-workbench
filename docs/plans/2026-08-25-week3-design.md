@@ -49,7 +49,7 @@ Host 版本化工作流目录
 - 不实现异步轮询、取消、重试和远程结果下载，这些属于 Week 4；
 - 不解析 PDF、DOCX 或图片正文，不创建文件管理器，不引入 better-sidebar 的文件功能；
 - 不在 Week 3 宣称完成专业研发分析或中国发明专利正式撰写；专业规则属于 Week 5；
-- 不修改 DSH 左栏、中栏、AppFrame、原生 details 或真实 `C:\Users\TinaD\.dsh`；
+- 不修改 DSH 左栏、中栏、AppFrame、原生 details 或真实 `%USERPROFILE%\.dsh`；
 - 不建立可覆盖写回、自动选路径、自动批准或后台静默导出。
 
 ## 3. 方案比较
@@ -481,7 +481,7 @@ Week 4 再增加异步 `task/status`、`task/cancel`、`task/result` 和 `artifa
 6. 浏览器证明选择页原位转换、刷新恢复、运行历史、草稿偏离、审核和写回确认；
 7. normal/expanded/hidden、窄屏、原生 details、左栏和中栏回归不退化；
 8. console error/pageerror 为 0，网络无 Dify/收费/第三方请求；
-9. 真实 `C:\Users\TinaD\.dsh` 前后全树强哈希一致；
+9. 真实 `%USERPROFILE%\.dsh` 前后全树强哈希一致；
 10. 临时 Workspace 基线证明仅声明的新目录和文件被创建，A/B 既有文件均未改变。
 
 ### 14.3 Week 3 退出门

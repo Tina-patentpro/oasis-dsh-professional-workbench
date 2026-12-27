@@ -1,7 +1,7 @@
 # 绿洲统一专业工作台 UI 验收记录
 
 > 原型版本：V3.1<br>
-> 原型文件：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\design\oasis-unified-workbench-ui.html<br>
+> 原型文件：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\design\oasis-unified-workbench-ui.html<br>
 > 原型 SHA-256：`1d3adbbea8d372f392ae0493259a4206db27e0452cf9244613197cf0489b9c3e`<br>
 > 当前状态：用户已确认 V3.1 界面满足要求<br>
 > 确认日期：2026-09-06

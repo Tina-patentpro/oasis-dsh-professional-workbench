@@ -10,7 +10,7 @@
 
 
 dependencies:
-+ oasis-client-layout-probe link:C:/Users/TinaD/.codex/visualizations/2026/08/21/01a026ba-0115-7760-a697-cde3f3e68624/week3-comprehensive-audit-browser-2026-08-29/9、绿洲慧写4.0预研/tests/fixtures/oasis-client-layout-probe
++ oasis-client-layout-probe link:%USERPROFILE%/.codex/visualizations/2026/08/21/01a026ba-0115-7760-a697-cde3f3e68624/week3-comprehensive-audit-browser-2026-08-29/9、绿洲慧写4.0预研/tests/fixtures/oasis-client-layout-probe
 
 Already up to date
 Done in 344ms using pnpm v11.19.0

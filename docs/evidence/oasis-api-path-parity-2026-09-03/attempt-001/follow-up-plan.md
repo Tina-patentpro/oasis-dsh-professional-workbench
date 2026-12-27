@@ -4,9 +4,9 @@
 仅修正本轮新增回归运行器，防止再向历史证据根产生输出。继续冻结 N3、浏览器、DSH、业务 API 和所有既有源码。发现偏差后的本轮不继续执行测试。
 
 ## 允许的变更
-- 只修改 D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-path-parity-2026-09-03\attempt-001\regression-runner.mjs。
-- 仅在 D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-path-parity-2026-09-03\attempt-001 内新增排他的复验子目录和报告；保留当前全部红绿测试、偏差文件和原始报告，不覆盖、不删除。
-- 不修改 D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\tests\scripts\oasis-api-phase4-contract.test.mjs，不移动或删除越界生成的 context.json 与两个目录。
+- 只修改 %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-api-path-parity-2026-09-03\attempt-001\regression-runner.mjs。
+- 仅在 %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-api-path-parity-2026-09-03\attempt-001 内新增排他的复验子目录和报告；保留当前全部红绿测试、偏差文件和原始报告，不覆盖、不删除。
+- 不修改 %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\tests\scripts\oasis-api-phase4-contract.test.mjs，不移动或删除越界生成的 context.json 与两个目录。
 
 ## 执行步骤
 1. 冻结当前三项新增源码、旧测试、运行器、全部现有证据及已记录越界目录；再次核对原有 3118 文件、九项工具/API 指纹与 HEAD/暂存区。出现未解释漂移停止。

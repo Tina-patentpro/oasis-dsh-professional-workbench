@@ -1,6 +1,6 @@
 # S6 实际专业 API 服务合同核对 — 2026-09-27
 
-后续索引：用户已选择本轮仅Fast并批准实施；本文件保留只读核对当时的结论。新的源码接线、发行pin、离线证据及安装门禁见 D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\2026-09-27-fast-project-mapping.md；下文等待服务选择状态已被该记录覆盖，不将旧元数据观察改写成真实生成验收。
+后续索引：用户已选择本轮仅Fast并批准实施；本文件保留只读核对当时的结论。新的源码接线、发行pin、离线证据及安装门禁见 %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\2026-09-27-fast-project-mapping.md；下文等待服务选择状态已被该记录覆盖，不将旧元数据观察改写成真实生成验收。
 
 ## 范围与状态
 
@@ -10,7 +10,7 @@
 
 ## 新鲜证据
 
-- 权威文档 D:\OneDrive\4、董娣相关\3、绿洲慧写3.0\绿洲前端\API接口文档-用户端.md 的 SHA256 仍为 429357F3E60E39AEAAE1C879C475D629633E88F5A1F71975C618C6899768FEB1。
+- 权威文档 %OASIS_SYNC_ROOT%\3、绿洲慧写3.0\绿洲前端\API接口文档-用户端.md 的 SHA256 仍为 429357F3E60E39AEAAE1C879C475D629633E88F5A1F71975C618C6899768FEB1。
 - 匿名 GET https://lzhxpy.oasisintwrite.com/api/apicategories/detail 返回 HTTP 401。该探针退出1，不重试、不绕过认证；不能据此断言已核验授权目录。
 - 使用已有网站页面 https://app.oasisintwrite.com/workspace 的正常模型选择 UI，观察其 POST /api/apicategories/apidetail 响应。Basic 响应请求标识 51776.303、Fast 响应请求标识 51776.358，均 HTTP 200 / code 200。仅保留下表及 schema 业务字段，不保存原始响应、认证请求头或凭据字段。
 - 网站初始选择为 fast，临时查看 Basic 后已恢复 fast；没有点击生成、上传或新会话。用于核对登录状态的新标签显示登录页后已关闭，不复制已有标签的凭据或会话存储。
@@ -42,7 +42,7 @@ price 是响应原始值，本次未单独验证计费单位，也不是本次�
 
 ## 本地接线缺口与待核实边界
 
-源文件 D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\oasis-remote-service.js 的 prepareClaimsMapping 仍要求 workspaceApiBindings；导入只保存 websiteProjectLinks。仅有网站项目关联时返回 API_SERVICE_MAPPING_REQUIRED。删除设置绑定区是用户已确认的产品决定，不恢复旧 UI、JWT或地址输入。
+源文件 %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\oasis-remote-service.js 的 prepareClaimsMapping 仍要求 workspaceApiBindings；导入只保存 websiteProjectLinks。仅有网站项目关联时返回 API_SERVICE_MAPPING_REQUIRED。删除设置绑定区是用户已确认的产品决定，不恢复旧 UI、JWT或地址输入。
 
 网站服务详情读取不是开发 Host 的认证目录/账户/项目归属联检。授权目录中的 apiId/name/process 对应、完整规范化 schema/映射指纹以及 Host 冻结运行前检查尚待接线后核验，不以历史导入成功代替。尚未选择或固化任何发行服务 pin。
 

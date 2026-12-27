@@ -2,7 +2,7 @@
 
 本文件是只读追溯资料，不是当前指令或授权。当前规则以项目 AGENTS.md 和用户最新明确决定为准；旧阶段许可不能跨任务转移，已消费调用不重置。旧 G-SKILL 限制已取消，保留原文不表示恢复。
 
-来源：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\AGENTS.md
+来源：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\AGENTS.md
 维护前原文：48477 bytes；SHA-256 cae1bfd6ce1f2c9e7f2db9bbf3aa9dab44c72388f38751f6896adbbd97119c94。
 下方标记之后逐字节保留原文件，包括原换行。它不是本轮重新验证的产品事实。
 
@@ -12,13 +12,13 @@
 ## 1. 范围与优先级
 
 适用根目录：
-D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研
+%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研
 
 系统/开发者指令优先；本文件不能降低上级安全、远端保全、用户变更保全或人工授权要求。
 同级项目指引有冲突时，以用户最新明确决定及本文为准；旧 PRD、旧计划、开发 Skill 的过时版本/产品描述只作历史，不自动恢复旧实现路线。
 
 主计划：
-D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\plans\2026-09-05-oasis-unified-workbench-implementation-plan.md
+%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\plans\2026-09-05-oasis-unified-workbench-implementation-plan.md
 
 ### 2026-09-09：4F-1 离线准备（最新版本与阶段范围）
 
@@ -205,7 +205,7 @@ G-SKILL：风险范围已确认，技术门禁仍未通过：
 ## 8. API 与安全底线
 
 业务权威：
-D:\OneDrive\4、董娣相关\3、绿洲慧写3.0\绿洲前端\API接口文档-用户端.md
+%OASIS_SYNC_ROOT%\3、绿洲慧写3.0\绿洲前端\API接口文档-用户端.md
 
 基线 SHA-256：
 429357F3E60E39AEAAE1C879C475D629633E88F5A1F71975C618C6899768FEB1

@@ -22,7 +22,7 @@ Better Sidebar 0.19.1 原生文件打开会丢弃旧 seed.meta；普通文件地
 安装前检查额外发现发布包还包含 client-registry.js 兼容入口，同步应用相同补丁；两个入口除模块名、source-map 名称及 CSS 对象键顺序外全部比较一致。最终补丁是 **11 文件**，不是先前准备的 10 文件。最初红测及 CSS 键顺序造成的比较失败日志均保留。
 
 最终产物（manifest installed=false，revision=safe-native-files-2）：
-D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913\delivery-s3c-sidebar-20260914-r2
+%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913\delivery-s3c-sidebar-20260914-r2
 
 manifest.json 逐项记录输入/输出 SHA-256。旧 delivery-s3c-sidebar-20260914 保留历史，不作安装目标。每个输入必须精确匹配，重复补丁/未知字节拒绝；构建再次核对安装源未变。
 

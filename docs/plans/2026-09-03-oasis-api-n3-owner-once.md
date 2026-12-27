@@ -18,9 +18,9 @@
 - Git 全局 ignore 文件读取限制、旧四处行尾空白和上轮越界记录继续保留。
 
 ## 允许新增的路径
-1. D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-path-parity-2026-09-03\attempt-001\n3-supervision-001
+1. %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-api-path-parity-2026-09-03\attempt-001\n3-supervision-001
    仅新增 owner-once.mjs、owner-once.test.mjs、test-runner.mjs，以及 baseline、inputs、attempt、command、result、preservation、report 等本次证据。
-2. D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-path-parity-2026-09-03\attempt-001\native-once
+2. %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-api-path-parity-2026-09-03\attempt-001\native-once
    仅由当前 parity CLI 排他创建，用于 context.json 和 parity-result.json。
 
 不修改任何既有文件，包括回归运行器、三个 parity 文件及旧诊断测试。两个新目录如已存在则停止，不复用、不自动换号、不清理。临时根仍由现有 createInspectionNativeContext 排他分配；保留失败根，不补建返回的 Local 目录。
@@ -48,7 +48,7 @@
 2. 监管器创建 wx 标记、新隔离环境，执行一次固定 whoami，并与冻结的批准所有者用户名和 SID 完全匹配。然后执行下列固定子命令（Shell=cmd.exe；由监管器 shell=false 调用，不要求用户手工运行）：
 
 ~~~bat
-"C:\Program Files\nodejs\node.exe" "D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\scripts\diagnose-oasis-api-path-parity.mjs" --evidence "D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-path-parity-2026-09-03\attempt-001\native-once" --offline
+"C:\Program Files\nodejs\node.exe" "%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\scripts\diagnose-oasis-api-path-parity.mjs" --evidence "%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-api-path-parity-2026-09-03\attempt-001\native-once" --offline
 ~~~
 
 3. 原生探针只按顺序调用：
@@ -66,5 +66,5 @@
 - 不启动浏览器、真实 DSH、业务 API，不读取真实 Profile，不修复或测写 LocalAppData，不改全局策略/权限/依赖，不提交。阶段 B 继续冻结，另行批准并确认 DSH 写入暂停后才讨论复验。
 
 ## 本轮只读规划证据
-D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-n3-plan-2026-09-03\attempt-001\readonly-findings.json
-业务权威仍为 D:\OneDrive\4、董娣相关\3、绿洲慧写3.0\绿洲前端\API接口文档-用户端.md，SHA-256 429357F3E60E39AEAAE1C879C475D629633E88F5A1F71975C618C6899768FEB1。
+%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-api-n3-plan-2026-09-03\attempt-001\readonly-findings.json
+业务权威仍为 %OASIS_SYNC_ROOT%\3、绿洲慧写3.0\绿洲前端\API接口文档-用户端.md，SHA-256 429357F3E60E39AEAAE1C879C475D629633E88F5A1F71975C618C6899768FEB1。

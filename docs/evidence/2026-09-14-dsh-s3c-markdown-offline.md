@@ -4,7 +4,7 @@
 
 ## 范围与合同
 
-仅在 D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913\source 准备固定 DSH 0.1.5-rc.1 补丁。未改正在运行的开发 app/Profile、日常 DSH 或主业务源。
+仅在 %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913\source 准备固定 DSH 0.1.5-rc.1 补丁。未改正在运行的开发 app/Profile、日常 DSH 或主业务源。
 
 - opt-in `allowRemoteImages=false` 时，行内/引用图片不得进入远程或本地图片解析器；流式状态须清空旧缓存并走带策略的完整解析。
 - 缺省调用仍保持原生图片行为，不全局禁止日常图片。
@@ -18,7 +18,7 @@ cmd.exe 执行私有 Node 定向测试：test/s3c-native-markdown-policy.test.mj
 测试执行从固定上游提取的实际图片函数/组件逻辑；React hooks、JSX 和部分解析上下文使用测试替身。不能表述为完整 DOM、SSR 或网络安全验收。完整 SSR 尝试因缺失 clsx/anser 等开发依赖未能运行，保留 pending-ssr.mjs 和失败日志；未为测试自动安装依赖或假装该层通过。
 
 prepare-s3c-markdown.mjs 仅新建离线产物，两个 node --check 均退出 0，输入再次复核不变。产物目录：
-D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913\delivery-s3c-markdown-20260914
+%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913\delivery-s3c-markdown-20260914
 
 | 产物 | 输入 SHA-256 | 输出 SHA-256 |
 |---|---|---|

@@ -5,11 +5,11 @@
 ## 目标契约与状态卡
 
 - 目标来源：用户批准“同意修复”；执行已确认的 F1–F5 修复及本地复审方案。
-- 对象：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service。
+- 对象：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service。
 - 当前阶段：修复执行及本地复审完成；未进入真实 DSH、浏览器、真实 API 或生产验收。
 - 成功标准：原反例被安全拒绝，正常管线仍工作，测试/构建可重复，非修复范围字节不变。
-- 方案：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\plans\2026-09-02-oasis-api-phase3-remediation-reaudit.md。该历史方案保持原文，其“等待执行”状态是制定时快照；本台账记载批准后的执行状态。
-- 权威 API 文档：D:\OneDrive\4、董娣相关\3、绿洲慧写3.0\绿洲前端\API接口文档-用户端.md，SHA-256 `429357f3e60e39aeaae1c879c475d629633e88f5a1f71975c618c6899768feb1`，执行前后未变。不从前端实现或 query 的附加字段反推新 API 契约。
+- 方案：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\plans\2026-09-02-oasis-api-phase3-remediation-reaudit.md。该历史方案保持原文，其“等待执行”状态是制定时快照；本台账记载批准后的执行状态。
+- 权威 API 文档：%OASIS_SYNC_ROOT%\3、绿洲慧写3.0\绿洲前端\API接口文档-用户端.md，SHA-256 `429357f3e60e39aeaae1c879c475d629633e88f5a1f71975c618c6899768feb1`，执行前后未变。不从前端实现或 query 的附加字段反推新 API 契约。
 - 不修改：依赖/锁文件、历史审计证据、权威文档、Profile、全局 Skill/记忆；无提交、暂存、推送、安装或远程写入。
 - 执行方式：单代理，cmd，先红灯后最小修复，再写独立安全断言；复审不是第二位独立审计员背书。
 - 停止条件：沿用方案中的范围漂移、真实写入、新 P0–P2 等门槛；本轮未触发范围升级。
@@ -27,7 +27,7 @@
 
 ## 红绿验证记录
 
-证据目录：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase3-remediation-2026-09-02。
+证据目录：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase3-remediation-2026-09-02。
 
 以下 label 对应同目录的 `.json`（命令/参数/cwd/起止时间/退出码）、`.stdout.log`、`.stderr.log`。计数为用例，不重复汇总成独立覆盖数量。
 
@@ -40,7 +40,7 @@
 
 ## 最终命令与关键结果
 
-包工作目录：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service。
+包工作目录：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service。
 
 | label | 实际子命令（完整 argv 在 label.json） | 结果 |
 |---|---|---|
@@ -64,7 +64,7 @@
 
 - HEAD 未变：`3c2bd5a469b67ed4070b0b9beacc30212cd038e3`，暂存区为空。
 - `baseline.json` / `preservation.json`：前后基线及初次后检。
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase3-reaudit-2026-09-02\scope-and-inputs.json：严格白名单、新路径边界检查，包输入最终哈希、探针哈希。
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase3-reaudit-2026-09-02\scope-and-inputs.json：严格白名单、新路径边界检查，包输入最终哈希、探针哈希。
 - Git 输出曾提示读取用户全局 ignore 无权限；没有修改配置。实际基线枚举、内容哈希、暂存检查及限定输出目录检查均完成。
 - 新本地探针输出仅在新复审目录的 `run-*` 中，无真实文件下载或已有项目目录写回。
 

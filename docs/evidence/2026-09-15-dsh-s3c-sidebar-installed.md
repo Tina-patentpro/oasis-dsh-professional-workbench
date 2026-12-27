@@ -2,13 +2,13 @@
 
 当前文件打开 UI 验收状态：PASS。用户截图已显示 workspace-a 原生文件标签、原保存路径及合成 Markdown 正文，纯文本降级符合本批合同；不代表富 Markdown 或网络安全整体验收。
 
-2026-09-15 回传后只读复验 inspect-ui-receipt.py 退出 0：仍为原一次合成运行、approved、一次回写，Markdown/sidecar 哈希与下方记录一致。截图来源 C:\Users\TinaD\AppData\Local\Temp\codex-clipboard-46e98687-659a-4379-8c24-0a838ac0e4aa.png。截图中输入框为空，不据此推断发生了发送，也不沿用旧记录宣称草稿仍在。
+2026-09-15 回传后只读复验 inspect-ui-receipt.py 退出 0：仍为原一次合成运行、approved、一次回写，Markdown/sidecar 哈希与下方记录一致。截图来源 %USERPROFILE%\AppData\Local\Temp\codex-clipboard-46e98687-659a-4379-8c24-0a838ac0e4aa.png。截图中输入框为空，不据此推断发生了发送，也不沿用旧记录宣称草稿仍在。
 
 ## 授权与新日常基线
 
 用户确认开发副本已退出，随后告知日常正在升级；期间暂停安装。2026-09-15 用户确认日常 2.0.10 / 0.1.5-rc.2 / Sidebar 0.19.1 升级完成且运行正常后，恢复原批准范围。
 
-实际只读核对上述三个包版本。日常目录仍是 C:\Users\TinaD\AppData\Local\Programs\DSH Desktop，但资源已展开为 resources\app，而非 app.asar。首次沿用旧 ASAR 读取失败发生于任何安装前；改为读取实际展开包，不更改日常布局。日常 web Profile 中 Sidebar 包版本 0.19.1。
+实际只读核对上述三个包版本。日常目录仍是 %USERPROFILE%\AppData\Local\Programs\DSH Desktop，但资源已展开为 resources\app，而非 app.asar。首次沿用旧 ASAR 读取失败发生于任何安装前；改为读取实际展开包，不更改日常布局。日常 web Profile 中 Sidebar 包版本 0.19.1。
 
 新建 22178 项日常完整程序及选定 Profile 元数据哈希基线，安装前后无变化。未读取输出凭据，不把旧 2.0.5 哈希差异当作本轮破坏，也不覆盖旧基线。日常运行健康属于用户回传；本机进程及版本是本轮实测。
 
@@ -16,7 +16,7 @@
 
 ## 备份、安装与验证
 
-命令执行器 cmd.exe。以下脚本位于 D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913。
+命令执行器 cmd.exe。以下脚本位于 %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913。
 
 - s3c-daily-preflight.py：退出 0，新基线 evidence\s3c-daily-upgraded-baseline-20260915.json。
 - backup-s3c-checkpoint.py：复用精确哈希锁定的原 create-only 算法，新建 backups\s3c-before-sidebar-20260915；13631 文件、1009 目录、407468791 字节，源/副本/最终哈希及文件集一致，前后候选进程不存在，退出 0。

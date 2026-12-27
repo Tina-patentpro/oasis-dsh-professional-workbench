@@ -14,10 +14,10 @@
 
 - 本文是当前仓库的 **Beta 执行总计划**；历史 PRD、第一周技术记录和审计报告继续作为来源与证据，不因本文而改写历史结论。
 - UI 方案已经用户确认，以三张 V5 预览和一份 Codex 控件图标为视觉基线：
-  - `D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\output\ui-concepts\dsh-oasis-v5-state-1-panel-normal.png`
-  - `D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\output\ui-concepts\dsh-oasis-v5-state-2-panel-expanded.png`
-  - `D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\output\ui-concepts\dsh-oasis-v5-state-3-panel-hidden.png`
-  - `D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\output\ui-concepts\codex-controls\codex-right-panel-controls.svg`
+  - `%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\output\ui-concepts\dsh-oasis-v5-state-1-panel-normal.png`
+  - `%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\output\ui-concepts\dsh-oasis-v5-state-2-panel-expanded.png`
+  - `%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\output\ui-concepts\dsh-oasis-v5-state-3-panel-hidden.png`
+  - `%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\output\ui-concepts\codex-controls\codex-right-panel-controls.svg`
 - 用户已明确授权完成 Git 仓库与私有 GitHub 远端配置；第三周工作基于 `02b3eb7e40ff230689be8cae4218180869de836e`。独立全面复审修复已于 2026-08-29 完成并重新关闭；相关变更仍未提交，因此不暂存、不提交、不重置，继续用 Git diff、SHA-256 基线和证据账本保护变更。
 - DSH 当前仍是 developer preview。Beta 固定到本机已验证版本，升级必须单列兼容性工作，不随普通依赖安装漂移。
 
@@ -229,26 +229,26 @@ Skill 分为三层，避免把“入口存在”宣传成“完整专业能力�
 
 详细的第一周补充任务见：
 
-`D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\plans\2026-08-24-week1-supplement.md`
+`%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\plans\2026-08-24-week1-supplement.md`
 
 第一周审计修复的当前裁决与证据见：
 
-`D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\第一周-审计修复验证报告.md`
+`%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\第一周-审计修复验证报告.md`
 
 第二周关闭裁决与 Host/浏览器证据见：
 
-- `D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\第二周-第一二批修复复审报告.md`
-- `D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\第二周-持久化验证报告.md`
+- `%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\第二周-第一二批修复复审报告.md`
+- `%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\第二周-持久化验证报告.md`
 
 第三周历史关闭记录、独立全面复审与当前修复证据见：
 
-- `D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\第三周-本地闭环验证报告.md`
-- `D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\第三周-全面审计报告.md`
-- `D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\第三周-全面复审报告.md`
-- `D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\第三周-全面复审修复报告.md`
-- `D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\plans\2026-08-26-week3-reaudit-remediation.md`
-- `D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\week3-reaudit-remediation-2026-08-27\evidence-ledger.md`
-- `D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\week3-implementation-2026-08-26\task9\evidence-ledger.md`
+- `%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\第三周-本地闭环验证报告.md`
+- `%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\第三周-全面审计报告.md`
+- `%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\第三周-全面复审报告.md`
+- `%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\第三周-全面复审修复报告.md`
+- `%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\plans\2026-08-26-week3-reaudit-remediation.md`
+- `%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\week3-reaudit-remediation-2026-08-27\evidence-ledger.md`
+- `%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\week3-implementation-2026-08-26\task9\evidence-ledger.md`
 
 ## 6. 质量门与证据分层
 

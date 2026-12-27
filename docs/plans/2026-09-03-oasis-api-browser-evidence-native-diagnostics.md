@@ -18,13 +18,13 @@
 - 合同测试 SHA-256：495B93DE0B2C3209E74603C4DFD4D6C3CCE042C7F141ED750E34FF20D5A2E41A。
 - Playwright coreBundle SHA-256：9393FA79E1C67C74EDC26B610D65A4F7ED73D345A762465CC88340A33A2454AC。
 - Edge SHA-256：D26CC5367000F94F05664F33D7118B1BEDA5A4633CFF019D13CC113449B71B0C；Node SHA-256：995A3FB3CEFAD590CD3F4B321532A4B9582FB9C6575320ED2E3E894CAAC3E362。
-- API 唯一业务权威仍是 D:\OneDrive\4、董娣相关\3、绿洲慧写3.0\绿洲前端\API接口文档-用户端.md，SHA-256 429357F3E60E39AEAAE1C879C475D629633E88F5A1F71975C618C6899768FEB1。九接口、鉴权和收费行为均不调整。本次系统错误不是业务 JWT/API Key 诊断。
+- API 唯一业务权威仍是 %OASIS_SYNC_ROOT%\3、绿洲慧写3.0\绿洲前端\API接口文档-用户端.md，SHA-256 429357F3E60E39AEAAE1C879C475D629633E88F5A1F71975C618C6899768FEB1。九接口、鉴权和收费行为均不调整。本次系统错误不是业务 JWT/API Key 诊断。
 
 最近运行证据：
-D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase4-browser-remediation-2026-09-03\attempt-001\browser-preflight-owner
+%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase4-browser-remediation-2026-09-03\attempt-001\browser-preflight-owner
 
 对应执行报告/只读诊断：
-D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase4-browser-remediation-2026-09-03\attempt-001\owner-preflight-approval-001
+%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase4-browser-remediation-2026-09-03\attempt-001\owner-preflight-approval-001
 
 | 已证实事实 | 正确解释 |
 |---|---|
@@ -49,16 +49,16 @@ D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-p
 ## 3. 修改边界
 
 实施批准后仅允许修改这三个既有目标文件：
-1. D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\scripts\verify-oasis-api-phase4.mjs
-2. D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\scripts\oasis-api-phase4-browser-worker.mjs
-3. D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\tests\scripts\oasis-api-phase4-contract.test.mjs
+1. %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\scripts\verify-oasis-api-phase4.mjs
+2. %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\scripts\oasis-api-phase4-browser-worker.mjs
+3. %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\tests\scripts\oasis-api-phase4-contract.test.mjs
 
 允许新增两个诊断文件：
-4. D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\scripts\diagnose-oasis-api-phase4-windows.mjs
-5. D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\scripts\oasis-api-phase4-windows-probe.ps1
+4. %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\scripts\diagnose-oasis-api-phase4-windows.mjs
+5. %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\scripts\oasis-api-phase4-windows-probe.ps1
 
 新实施证据/一次性 runner：
-D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-browser-diagnostics-2026-09-03\attempt-001
+%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-api-browser-diagnostics-2026-09-03\attempt-001
 
 新 ASCII 临时目录只由现有 createInspectionNativeContext 创建，校验原路径、祖先及 realpath；不存在才排他创建，保留失败目录。禁止复用旧 A/B 目录运行。上列目标以外的业务源码/产物、package/lockfile、真实 Profile、API 文档、第三方安装包、全局配置和远端均排除。发现必须扩围时先停下。
 
@@ -162,20 +162,20 @@ D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-b
 
 ### 运行命令与记录
 
-Shell：cmd.exe。工作目录固定为 D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研。以下是批准后未来命令，本轮未执行。
+Shell：cmd.exe。工作目录固定为 %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研。以下是批准后未来命令，本轮未执行。
 
 ~~~bat
-"C:\Program Files\nodejs\node.exe" --check "D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\scripts\verify-oasis-api-phase4.mjs"
-"C:\Program Files\nodejs\node.exe" --check "D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\scripts\oasis-api-phase4-browser-worker.mjs"
-"C:\Program Files\nodejs\node.exe" --check "D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\scripts\diagnose-oasis-api-phase4-windows.mjs"
-"C:\Program Files\nodejs\node.exe" --test --test-skip-pattern="inspection CLI timeout terminates its owned nested process tree on Windows" "D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\tests\scripts\oasis-api-phase4-contract.test.mjs"
+"C:\Program Files\nodejs\node.exe" --check "%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\scripts\verify-oasis-api-phase4.mjs"
+"C:\Program Files\nodejs\node.exe" --check "%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\scripts\oasis-api-phase4-browser-worker.mjs"
+"C:\Program Files\nodejs\node.exe" --check "%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\scripts\diagnose-oasis-api-phase4-windows.mjs"
+"C:\Program Files\nodejs\node.exe" --test --test-skip-pattern="inspection CLI timeout terminates its owned nested process tree on Windows" "%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\tests\scripts\oasis-api-phase4-contract.test.mjs"
 ~~~
 
 固定实际可执行文件为 C:\Program Files\nodejs\node.exe。实施目录新增一次性 regression-runner.mjs，只支持 root-safe/package 两种固定选择；复用已检查旧 runner 的显式文件枚举、隔离 env、超时及命令落盘，不修改/运行旧证据 runner 去写旧目录。根回归 cwd 必须项目根。记录准确通过/失败/跳过计数，原生树终止旧单项明确排除，不能宣称同上下文全量通过；本批不修改该函数，因此不为复用历史绿灯额外提升执行此单项。
 
 ~~~bat
-"C:\Program Files\nodejs\node.exe" "D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-browser-diagnostics-2026-09-03\attempt-001\regression-runner.mjs" root-safe
-"C:\Program Files\nodejs\node.exe" "D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-browser-diagnostics-2026-09-03\attempt-001\regression-runner.mjs" package
+"C:\Program Files\nodejs\node.exe" "%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-api-browser-diagnostics-2026-09-03\attempt-001\regression-runner.mjs" root-safe
+"C:\Program Files\nodejs\node.exe" "%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-api-browser-diagnostics-2026-09-03\attempt-001\regression-runner.mjs" package
 ~~~
 
 普通回归通过后，用测试直接读取旧 A/B lifecycle、stderr、runtime 作为只读输入，运行纯解析/评估函数，将带输入 hash 的结果写新 evidence/replay；不执行日志内命令，不使用历史 PID 做当前清理。
@@ -183,7 +183,7 @@ Shell：cmd.exe。工作目录固定为 D:\OneDrive\4、董娣相关\9、绿洲�
 只有用户明确批准 P0–P3（包含所有者原生探针）后，才运行下面的固定命令一次；拒绝/失败后停止，不自动改身份重试：
 
 ~~~bat
-"C:\Program Files\nodejs\node.exe" "D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\scripts\diagnose-oasis-api-phase4-windows.mjs" --evidence "D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-browser-diagnostics-2026-09-03\attempt-001\native-probe" --offline
+"C:\Program Files\nodejs\node.exe" "%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\scripts\diagnose-oasis-api-phase4-windows.mjs" --evidence "%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-api-browser-diagnostics-2026-09-03\attempt-001\native-probe" --offline
 ~~~
 
 收尾重新比较所有非目标 Git 可见文件、API 文档、HEAD、暂存区、工具 hash；核对只有白名单源码变化及允许路径新增。报告完整命令、退出码、生成时间、输入 hash、日志缺口、采集边界和残余风险。旧业务产物尾随空白属于既有问题，不能顺手修复。

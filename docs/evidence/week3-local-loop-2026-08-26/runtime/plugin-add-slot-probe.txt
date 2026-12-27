@@ -1,6 +1,6 @@
 
 dependencies:
-+ oasis-slot-evidence-probe link:C:/Users/TinaD/AppData/Local/Temp/oasis-dsh-week3-RkiZG5/packages/oasis-slot-evidence-probe
++ oasis-slot-evidence-probe link:%USERPROFILE%/AppData/Local/Temp/oasis-dsh-week3-RkiZG5/packages/oasis-slot-evidence-probe
 
 Already up to date
 Done in 342ms using pnpm v11.19.0

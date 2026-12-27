@@ -27,7 +27,7 @@
 5. 日常 PID33784 监听127.0.0.1:43120；候选 Host PID45764（父PID13036）监听127.0.0.1:43121。不同端口/进程不单独等同于完整业务隔离。
 
 修复证据位于：
-`D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913\evidence`
+`%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913\evidence`
 
 包括 profile-installation-pin.json、launch-1789361924595.json、after-metadata-repair.json 及对应原生 lifecycle/log。未进行真实模型/API/上传/费用、日常升级、提交或发布。S3业务适配尚未开始。
 
@@ -37,7 +37,7 @@
 
 ## 2026-09-14 13:44 后续确认与快捷方式实施
 
-用户回复“确认”，确认新窗口正常进入主界面并批准快捷方式方案。已新建 `C:\Users\TinaD\Desktop\DSH 开发测试.lnk`，采用 Windows PowerShell 内置终端图标；TargetPath 为固定 cmd.exe，参数指向候选 start-development.cmd，不直启 Desktop exe。创建后用 COM 重新读取目标、参数、工作目录及图标，逐项一致，命令退出0。日常 `DSH Desktop.lnk` 前后 SHA-256 一致；未重复启动候选，未修改任务栏/托盘标识。记录：候选 evidence/desktop-shortcut-*.json。
+用户回复“确认”，确认新窗口正常进入主界面并批准快捷方式方案。已新建 `%USERPROFILE%\Desktop\DSH 开发测试.lnk`，采用 Windows PowerShell 内置终端图标；TargetPath 为固定 cmd.exe，参数指向候选 start-development.cmd，不直启 Desktop exe。创建后用 COM 重新读取目标、参数、工作目录及图标，逐项一致，命令退出0。日常 `DSH Desktop.lnk` 前后 SHA-256 一致；未重复启动候选，未修改任务栏/托盘标识。记录：候选 evidence/desktop-shortcut-*.json。
 
 上述补充覆盖上一段“待用户确认、未创建”的当前性。仍需候选合成文件保存/重开、正常退出与启动顺序验收；不将主界面确认扩大为完整隔离通过。
 

@@ -32,7 +32,7 @@
 
 API 唯一业务权威仍是：
 
-`D:\OneDrive\4、董娣相关\3、绿洲慧写3.0\绿洲前端\API接口文档-用户端.md`
+`%OASIS_SYNC_ROOT%\3、绿洲慧写3.0\绿洲前端\API接口文档-用户端.md`
 
 本轮不扩展既有九接口，不更改其请求、响应、鉴权或收费行为。Windows `ERROR_NO_TOKEN` 不是该文档中的业务 JWT 或模型 API Key 错误。
 
@@ -40,7 +40,7 @@ API 唯一业务权威仍是：
 
 证据目录：
 
-`D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase4-2026-09-02\attempt-006`
+`%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase4-2026-09-02\attempt-006`
 
 - 外层退出码 1。standalone 复制、构建、43 文件打包、离线安装、Host 启动已经发生。
 - 记录的 15 个命令均退出 0，不包含“浏览器阶段成功”这一含义。
@@ -54,8 +54,8 @@ attempt-005 在第一次只读 Git 查询因 sandbox 用户与仓库所有者不
 
 历史浏览器成功记录已重读实际 TAP，而不只是报告：
 
-- `D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\week3-comprehensive-audit-remediation-2026-08-29\task6\attempt-09\standalone\runtime\browser-tap.txt`
-- `D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\week3-comprehensive-audit-remediation-2026-08-29\task6\attempt-09\better-sidebar\runtime\browser-tap.txt`
+- `%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\week3-comprehensive-audit-remediation-2026-08-29\task6\attempt-09\standalone\runtime\browser-tap.txt`
+- `%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\week3-comprehensive-audit-remediation-2026-08-29\task6\attempt-09\better-sidebar\runtime\browser-tap.txt`
 
 两份均为 1/1 通过，但历史路径采用 `chromium.launch()` + `browser.newContext()`，并继承父进程环境。当前同时改成 persistent context 和严格环境，且未证明浏览器工具版本、执行令牌完全相同。因此旧成功不能排除环境问题，也不能直接证明换回非 persistent 即可修复。
 
@@ -67,7 +67,7 @@ attempt-005 在第一次只读 Git 查询因 sandbox 用户与仓库所有者不
 
 本机源码：
 
-`C:\Users\TinaD\.cache\codex-runtimes\codex-primary-runtime\dependencies\node\node_modules\playwright-core\lib\coreBundle.js`
+`%USERPROFILE%\.cache\codex-runtimes\codex-primary-runtime\dependencies\node\node_modules\playwright-core\lib\coreBundle.js`
 
 - 8898 行起的 `launchProcess` 传递 `options.env`、`options.cwd`。
 - 39538 行附近的浏览器启动调用提供 env，却没有提供 cwd，浏览器因此继承调用进程工作目录。
@@ -79,7 +79,7 @@ attempt-005 在第一次只读 Git 查询因 sandbox 用户与仓库所有者不
 
 ### F2 / P1：启动失败被误记为关闭成功，缺少完整退出证明
 
-文件：`D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\scripts\verify-oasis-api-phase4.mjs`
+文件：`%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\scripts\verify-oasis-api-phase4.mjs`
 
 584–645 行：只有 `launchPersistentContext` 完成才赋值 browser；643 行即使 browser 不存在，也无条件设置 `closed = true`。实际证据确实出现 `started: false, closed: true`。
 
@@ -119,7 +119,7 @@ Microsoft 定义 `0x3F0` 为 `ERROR_NO_TOKEN`；Windows 已知文件夹 API 的�
 | react-dom | 18.2.0 | 19.2.8，链接指向 runtime 内 dsh-client-ui-trajectory 的嵌套依赖 |
 | 其余 11 个 peer | 各自精确版本 | 本次物理清单一致 |
 
-两个链接位于：`C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-p4-tkV7sm\standalone\home\profiles\node_modules`
+两个链接位于：`%USERPROFILE%\AppData\Local\Temp\oasis-dsh-p4-tkV7sm\standalone\home\profiles\node_modules`
 
 该路径仅为保留证据，后续不复用或修改。实际 Client 产物用 `window.__ModuleLoader__.load`，factory 内 require react/react-dom；官方 Client loader 的 seed/模块表与 Node 物理解析不同。因此不能据以上版本直接断言页面加载了 React DOM 19，也不能把 peer warning 忽略为已兼容。
 
@@ -141,13 +141,13 @@ Microsoft 定义 `0x3F0` 为 `ERROR_NO_TOKEN`；Windows 已知文件夹 API 的�
 
 实现批次仅允许修改：
 
-1. `D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\scripts\verify-oasis-api-phase4.mjs`
-2. `D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\tests\scripts\oasis-api-phase4-contract.test.mjs`
+1. `%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\scripts\verify-oasis-api-phase4.mjs`
+2. `%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\tests\scripts\oasis-api-phase4-contract.test.mjs`
 
 允许新增：
 
-3. `D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\scripts\oasis-api-phase4-browser-worker.mjs`
-4. 新证据目录：`D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase4-browser-remediation-2026-09-03\attempt-001`
+3. `%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\scripts\oasis-api-phase4-browser-worker.mjs`
+4. 新证据目录：`%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase4-browser-remediation-2026-09-03\attempt-001`
 
 临时运行根使用经检查不存在链接/重解析歧义的系统 temp 下新建 ASCII 随机目录，登记真实绝对路径；不写默认 Profile，不复用 attempt-006 目录。证据目录采用排他创建，存在则停止，不覆盖旧日志。
 
@@ -213,16 +213,16 @@ Microsoft 定义 `0x3F0` 为 `ERROR_NO_TOKEN`；Windows 已知文件夹 API 的�
 执行 shell：`cmd.exe`。下列是后续实现的验收命令，本次未执行：
 
 ```bat
-"C:\Program Files\nodejs\node.exe" --check "D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\scripts\verify-oasis-api-phase4.mjs"
-"C:\Program Files\nodejs\node.exe" --check "D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\scripts\oasis-api-phase4-browser-worker.mjs"
-"C:\Program Files\nodejs\node.exe" --test "D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\tests\scripts\oasis-api-phase4-contract.test.mjs"
-"C:\Program Files\nodejs\node.exe" "D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase4-browser-remediation-2026-09-03\attempt-001\regression-runner.mjs" root
-"C:\Program Files\nodejs\node.exe" "D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase4-browser-remediation-2026-09-03\attempt-001\regression-runner.mjs" package
-"C:\Program Files\nodejs\node.exe" "D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\scripts\verify-oasis-api-phase4.mjs" --stage browser-preflight --evidence "D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase4-browser-remediation-2026-09-03\attempt-001\browser-preflight" --offline
-git -C "D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研" diff --check
+"C:\Program Files\nodejs\node.exe" --check "%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\scripts\verify-oasis-api-phase4.mjs"
+"C:\Program Files\nodejs\node.exe" --check "%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\scripts\oasis-api-phase4-browser-worker.mjs"
+"C:\Program Files\nodejs\node.exe" --test "%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\tests\scripts\oasis-api-phase4-contract.test.mjs"
+"C:\Program Files\nodejs\node.exe" "%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase4-browser-remediation-2026-09-03\attempt-001\regression-runner.mjs" root
+"C:\Program Files\nodejs\node.exe" "%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase4-browser-remediation-2026-09-03\attempt-001\regression-runner.mjs" package
+"C:\Program Files\nodejs\node.exe" "%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\scripts\verify-oasis-api-phase4.mjs" --stage browser-preflight --evidence "%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase4-browser-remediation-2026-09-03\attempt-001\browser-preflight" --offline
+git -C "%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研" diff --check
 ```
 
-在新证据目录生成一次性 `regression-runner.mjs`，只接受 root/package 两个固定选择：分别以 fs.readdir 读取 `D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\tests\scripts` 和 `D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\test`，筛选普通文件且名称以 `.test.mjs` 结尾，排序后传显式绝对路径 argv 给固定 Node 的 `--test`。先保存测试文件清单/hash；空集合报错；不得依赖 cmd 或 Node 22 对通配符的隐式展开。复用现有安全原生环境/命令监管，单次回归期限 120 秒，保存 stdout/stderr、退出码及超时清理记录；helper 不调用 build/install/DSH/browser。
+在新证据目录生成一次性 `regression-runner.mjs`，只接受 root/package 两个固定选择：分别以 fs.readdir 读取 `%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\tests\scripts` 和 `%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\test`，筛选普通文件且名称以 `.test.mjs` 结尾，排序后传显式绝对路径 argv 给固定 Node 的 `--test`。先保存测试文件清单/hash；空集合报错；不得依赖 cmd 或 Node 22 对通配符的隐式展开。复用现有安全原生环境/命令监管，单次回归期限 120 秒，保存 stdout/stderr、退出码及超时清理记录；helper 不调用 build/install/DSH/browser。
 
 每条原子执行，使用适合该测试的隔离 cwd/env，命令输出写入新证据目录。新 worker/未跟踪文件另做内容空白检查；不能只依赖 Git diff --check。99/99 和 271/271 仅为历史参考；实际应记录新增后准确总数、失败/跳过与退出码，禁止用固定旧计数代替新验证。
 
@@ -240,7 +240,7 @@ git -C "D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研" diff --check
 未来命令（证据子目录不存在才允许执行）：
 
 ```bat
-"C:\Program Files\nodejs\node.exe" "D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\scripts\verify-oasis-api-phase4.mjs" --stage inspect --evidence "D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase4-browser-remediation-2026-09-03\attempt-001\stage-b" --modes standalone,better-sidebar --offline
+"C:\Program Files\nodejs\node.exe" "%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\scripts\verify-oasis-api-phase4.mjs" --stage inspect --evidence "%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase4-browser-remediation-2026-09-03\attempt-001\stage-b" --modes standalone,better-sidebar --offline
 ```
 
 ## 5. 证据账本、失败分类与停止条件

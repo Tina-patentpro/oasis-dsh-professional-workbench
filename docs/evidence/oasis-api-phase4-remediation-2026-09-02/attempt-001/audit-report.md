@@ -8,8 +8,8 @@
 
 仅修改两个批准文件：
 
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\scripts\verify-oasis-api-phase4.mjs
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\tests\scripts\oasis-api-phase4-contract.test.mjs
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\scripts\verify-oasis-api-phase4.mjs
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\tests\scripts\oasis-api-phase4-contract.test.mjs
 
 其他新增文件均为本 attempt 内的冻结快照、RED/GREEN、命令记录及报告。业务源码/产物/依赖清单/锁文件、API 文档、原 fixture、旧验证器与所有旧 attempt 均未修改；未暂存、未提交、未切换分支。
 
@@ -52,9 +52,9 @@
 
 ## 尚未完成与下一步
 
-用户确认 C:\Users\TinaD\.dsh 的写入已暂停后，才能运行以下已批准的正式准备复验：
+用户确认 %USERPROFILE%\.dsh 的写入已暂停后，才能运行以下已批准的正式准备复验：
 
-工作目录：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研
+工作目录：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研
 
 ```cmd
 node scripts/verify-oasis-api-phase4.mjs --stage prepare --evidence docs/evidence/oasis-api-phase4-2026-09-02/attempt-003 --modes standalone,better-sidebar --offline

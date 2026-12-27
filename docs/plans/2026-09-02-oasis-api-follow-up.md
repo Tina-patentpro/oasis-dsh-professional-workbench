@@ -15,20 +15,20 @@
 2026-09-02 已核验：
 
 - HEAD 为 `3c2bd5a469b67ed4070b0b9beacc30212cd038e3`，暂存区为空；第三批业务变更和第四批资产仍在 dirty 工作树，全部按既有内容保护。
-- 权威 API 文档：D:\OneDrive\4、董娣相关\3、绿洲慧写3.0\绿洲前端\API接口文档-用户端.md。SHA256 为 `429357F3E60E39AEAAE1C879C475D629633E88F5A1F71975C618C6899768FEB1`。
+- 权威 API 文档：%OASIS_SYNC_ROOT%\3、绿洲慧写3.0\绿洲前端\API接口文档-用户端.md。SHA256 为 `429357F3E60E39AEAAE1C879C475D629633E88F5A1F71975C618C6899768FEB1`。
 - 验证器 SHA256 为 `514D097779CB1BE7330CCC9D767840D1B7031EC0635792E67AD2D658D885FB83`；合同测试为 `0335C2E735856A6B7F335729D4632B7406FE625500361EF7C666C6D7D5E85A7E`，均与修复报告一致。
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase4-2026-09-02\attempt-003 尚不存在；正式 prepare 没有运行。
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\tests\integration\oasis-api-phase4-browser.test.mjs 尚不存在；当前完整 integration 入口在任何安装/启动之前明确拒绝。
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase4-2026-09-02\attempt-003 尚不存在；正式 prepare 没有运行。
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\tests\integration\oasis-api-phase4-browser.test.mjs 尚不存在；当前完整 integration 入口在任何安装/启动之前明确拒绝。
 - 本机官方设置插件静态源码要求同时存在 Host 命名空间和 Client 设置卡；Oasis 目前只有前者。公共服务候选为 settingsScope、connection.api.credentials 和 remote 通知；候选卡槽为 settings.plugin.item。**这些是静态候选，不是已取得的 live Slot 契约。**
 - 43/43 专项、79/79 根测试、271/271 包测试是上一轮修复报告的结果，本轮未重跑。79 已包含 43，不重复计算。
 - 全局 Git ignore 不可读警告仍存在；不修改全局配置，不把受限列举说成完整磁盘审计。
 
 依据：
 
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase4-remediation-2026-09-02\attempt-001\audit-report.md
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\plans\2026-09-02-oasis-api-phase4-remediation.md
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\plans\2026-09-02-oasis-api-phase4-isolated-validation.md
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh\skills\dsh-plugin-development\SKILL.md
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase4-remediation-2026-09-02\attempt-001\audit-report.md
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\plans\2026-09-02-oasis-api-phase4-remediation.md
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\plans\2026-09-02-oasis-api-phase4-isolated-validation.md
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh\skills\dsh-plugin-development\SKILL.md
 
 ### 方案选择
 
@@ -39,7 +39,7 @@
 ## 2. 全程适用的保护与证据规则
 
 1. 唯一业务依据仍是上述 API 文档；继续只覆盖既有九端点，不从其他源码、猜测或现网试探扩充合同。不修改权威文档或降低来源/鉴权/写回校验。
-2. C:\Users\TinaD\.dsh 只读保护，凭据文件只做哈希，不解析、输出或复制秘密。每次实际隔离运行前由用户确认暂停真实 DSH 写入，再执行三次间隔至少五秒的强快照；执行中和结束时继续检查。
+2. %USERPROFILE%\.dsh 只读保护，凭据文件只做哈希，不解析、输出或复制秘密。每次实际隔离运行前由用户确认暂停真实 DSH 写入，再执行三次间隔至少五秒的强快照；执行中和结束时继续检查。
 3. 静止门禁失败时停止，不循环刷新基线、不排除 session/cache、不代停用户进程。历史 Profile 漂移原因仍未确认。
 4. 每次运行使用全新 ASCII 系统临时根，前缀 oasis-dsh-p4-；模式之间使用独立 Home、Profile、缓存、工作区、产物和端口。不得回链真实 Profile、仓库依赖或另一模式；旧 attempt/临时目录保留。
 5. 先冻结已知保护文件、HEAD、暂存区、API、链接与输出白名单；所有检查独立执行并保留失败。文件列举结合 Git 与已有冻结集合，不忽略 unreadable。
@@ -51,12 +51,12 @@
 
 **入口门禁：** 用户明确确认真实 DSH 写入已暂停。现有修复授权只覆盖本阶段，不覆盖下述新 UI 或 Host 工作。
 
-**文件：** 不修改任何代码；仅独占新建 D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase4-2026-09-02\attempt-003 和全新临时根。若目标已存在则停止，另定新 attempt，不复用覆盖。
+**文件：** 不修改任何代码；仅独占新建 %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase4-2026-09-02\attempt-003 和全新临时根。若目标已存在则停止，另定新 attempt，不复用覆盖。
 
 **步骤：**
 
 1. 复核本计划记录的输入哈希、HEAD、暂存区与第三批冻结集合；漂移先审查，不把新内容自动当成批准基线。
-2. 用 cmd，在 D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研 执行下列现有命令：
+2. 用 cmd，在 %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研 执行下列现有命令：
 
 ```cmd
 node scripts/verify-oasis-api-phase4.mjs --stage prepare --evidence docs/evidence/oasis-api-phase4-2026-09-02/attempt-003 --modes standalone,better-sidebar --offline
@@ -74,14 +74,14 @@ node scripts/verify-oasis-api-phase4.mjs --stage prepare --evidence docs/evidenc
 
 **拟修改：**
 
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\scripts\verify-oasis-api-phase4.mjs
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\tests\scripts\oasis-api-phase4-contract.test.mjs
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\scripts\verify-oasis-api-phase4.mjs
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\tests\scripts\oasis-api-phase4-contract.test.mjs
 
 **拟新增（仅测试探针）：**
 
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\tests\fixtures\oasis-api-phase4-slot-probe\package.json
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\tests\fixtures\oasis-api-phase4-slot-probe\cordis.patch.yml
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\tests\fixtures\oasis-api-phase4-slot-probe\src\index.js
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\tests\fixtures\oasis-api-phase4-slot-probe\package.json
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\tests\fixtures\oasis-api-phase4-slot-probe\cordis.patch.yml
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\tests\fixtures\oasis-api-phase4-slot-probe\src\index.js
 
 **步骤与实现决策：**
 
@@ -102,17 +102,17 @@ node scripts/verify-oasis-api-phase4.mjs --stage prepare --evidence docs/evidenc
 
 **拟修改：**
 
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\client.js
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\package.json（仅必要 Client 生命周期依赖声明）
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\lib\client.js
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\lib\client.js.map
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\client.js
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\package.json（仅必要 Client 生命周期依赖声明）
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\lib\client.js
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\lib\client.js.map
 
 **拟新增：**
 
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\client\OasisSettingsCard.js
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\client\oasis-settings-controller.js
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\test\oasis-settings-controller.test.mjs
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\test\oasis-settings-card.test.mjs
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\client\OasisSettingsCard.js
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\client\oasis-settings-controller.js
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\test\oasis-settings-controller.test.mjs
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\test\oasis-settings-card.test.mjs
 
 **产品决策：**
 
@@ -138,14 +138,14 @@ node scripts/verify-oasis-api-phase4.mjs --stage prepare --evidence docs/evidenc
 
 **拟修改：**
 
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\scripts\verify-oasis-api-phase4.mjs
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\tests\scripts\oasis-api-phase4-contract.test.mjs
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\scripts\verify-oasis-api-phase4.mjs
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\tests\scripts\oasis-api-phase4-contract.test.mjs
 
 **拟新增：**
 
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\tests\integration\oasis-api-phase4-browser.test.mjs
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\tests\integration\oasis-api-phase4-browser.test.mjs
 
-既有 D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\tests\fixtures\oasis-api-phase4-server.mjs 默认不改；能力不足时先提交 fixture 的定界变更，不通过跳过用例绕开。
+既有 %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\tests\fixtures\oasis-api-phase4-server.mjs 默认不改；能力不足时先提交 fixture 的定界变更，不通过跳过用例绕开。
 
 **步骤：**
 
@@ -184,6 +184,6 @@ node scripts/verify-oasis-api-phase4.mjs --stage prepare --evidence docs/evidenc
 
 ## 8. 执行交接
 
-推荐下一次只执行阶段 A：不再改验证器，先取得真实副本构建/打包与保护证据。当前唯一前置输入是用户确认 C:\Users\TinaD\.dsh 的写入已暂停。
+推荐下一次只执行阶段 A：不再改验证器，先取得真实副本构建/打包与保护证据。当前唯一前置输入是用户确认 %USERPROFILE%\.dsh 的写入已暂停。
 
 B、C、D 各有独立批准与证据门禁；本计划获原则同意也不取消真实 Profile 静止要求，不自动授权真实 API、凭据、费用、提交或上线。平台契约探测结果需要改变方案时，先修订计划再继续。

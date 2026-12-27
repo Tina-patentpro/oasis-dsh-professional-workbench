@@ -4,9 +4,9 @@
 
 ## 范围、依据与方法
 
-目标对象：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service。
+目标对象：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service。
 
-唯一业务 API 权威来源：D:\OneDrive\4、董娣相关\3、绿洲慧写3.0\绿洲前端\API接口文档-用户端.md，SHA-256 `429357f3e60e39aeaae1c879c475d629633e88f5a1f71975c618c6899768feb1`。按 5.6 流水及 8.5 create、8.7 queryprocess 的已验证边界审查；query 附加 ID/完成结果并非扩展出的权威契约。未新增端点或请求参数。
+唯一业务 API 权威来源：%OASIS_SYNC_ROOT%\3、绿洲慧写3.0\绿洲前端\API接口文档-用户端.md，SHA-256 `429357f3e60e39aeaae1c879c475d629633e88f5a1f71975c618c6899768feb1`。按 5.6 流水及 8.5 create、8.7 queryprocess 的已验证边界审查；query 附加 ID/完成结果并非扩展出的权威契约。未新增端点或请求参数。
 
 基线：本次修复前的 dirty 工作树，而非 HEAD 的全部第三批差异。审阅 8 个源码的逐次 diff，结合历史审计与已批准目标合同；新建安全断言，不改旧漏洞复现脚本，不导入注册测试的模块。
 
@@ -14,10 +14,10 @@
 
 复审资产：
 
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase3-reaudit-2026-09-02\safety-probes.test.mjs。
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase3-reaudit-2026-09-02\artifact-checks.json。
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase3-reaudit-2026-09-02\scope-and-inputs.json。
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase3-remediation-2026-09-02\implementation-report.md，含逐项红绿记录、最终命令及退出码。
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase3-reaudit-2026-09-02\safety-probes.test.mjs。
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase3-reaudit-2026-09-02\artifact-checks.json。
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase3-reaudit-2026-09-02\scope-and-inputs.json。
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase3-remediation-2026-09-02\implementation-report.md，含逐项红绿记录、最终命令及退出码。
 
 ## F1–F5 逐项结论
 
@@ -33,14 +33,14 @@
 
 ## 关键源码位置
 
-- URL 安全纯函数：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\oasis-origin-policy.js，第 34–54 行。
-- adapter 完整页及白名单：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\oasis-api-contract.js，第 266–291、309–320 行。
-- 环境/身份/来源/候选：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\oasis-remote-service.js，第 28–48、233–300、492–496、566–576、591–633 行。
-- Domain/观察合同：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\workbench-contract.js，第 345–348、414–453、464–505、530–535 行。
-- 请求 runId 绑定：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\client\workbench-remote.js，第 123–135 行。
-- 观察生命周期：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\client\workbench-store.js，pendingObservations、invalidateObservation、syncWorkspaces、observeRunningWater、dispose。
-- 候选/停止按钮：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\client\ProfessionalServicePanel.js，第 153–177 行。
-- 出口安全与五字段投影：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\writeback-service.js，第 216–238 行。
+- URL 安全纯函数：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\oasis-origin-policy.js，第 34–54 行。
+- adapter 完整页及白名单：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\oasis-api-contract.js，第 266–291、309–320 行。
+- 环境/身份/来源/候选：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\oasis-remote-service.js，第 28–48、233–300、492–496、566–576、591–633 行。
+- Domain/观察合同：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\workbench-contract.js，第 345–348、414–453、464–505、530–535 行。
+- 请求 runId 绑定：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\client\workbench-remote.js，第 123–135 行。
+- 观察生命周期：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\client\workbench-store.js，pendingObservations、invalidateObservation、syncWorkspaces、observeRunningWater、dispose。
+- 候选/停止按钮：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\client\ProfessionalServicePanel.js，第 153–177 行。
+- 出口安全与五字段投影：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\writeback-service.js，第 216–238 行。
 
 ## 生产者 → 消费者字段合同
 

@@ -38,4 +38,4 @@ src/workflow-catalog.js
 src/workspace-materials.js
 src/writeback-service.js
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\tarballs\oasis-professional-service-0.0.1.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\tarballs\oasis-professional-service-0.0.1.tgz

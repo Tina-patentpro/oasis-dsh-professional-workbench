@@ -1,1 +1,1 @@
-generated_at_utc=2026-08-24T08:06:28.1383144Z verifier_home=C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week1-supplement-CquOcb verifier_home_exists=False remaining_temp_homes=0 known_port_14329_lines=0
+generated_at_utc=2026-08-24T08:06:28.1383144Z verifier_home=%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week1-supplement-CquOcb verifier_home_exists=False remaining_temp_homes=0 known_port_14329_lines=0

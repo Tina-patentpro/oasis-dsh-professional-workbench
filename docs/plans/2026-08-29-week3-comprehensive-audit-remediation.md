@@ -15,7 +15,7 @@
 - Modify only Oasis product/tests/verifiers/project Skill and new remediation evidence.
 - Preserve all unrelated tracked, untracked, staged, and unstaged work.
 - Do not stage, commit, reset, restore, clean, or push during remediation.
-- Do not modify or install into `C:\Users\TinaD\.dsh`.
+- Do not modify or install into `%USERPROFILE%\.dsh`.
 - Do not modify `dsh-better-sidebar` or import its private source.
 - Do not involve Dify, billing, real models, production, or additional adversarial security work.
 

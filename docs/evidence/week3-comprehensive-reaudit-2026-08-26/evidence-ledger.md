@@ -5,7 +5,7 @@
 - 目标对象：Week 3 设计、实现、测试、Host/浏览器证据、最终 tarball
 - 当前阶段：审计 / 标准回归与追踪矩阵
 - Git 边界：保留现有未提交工作树；不暂存、不提交、不重置
-- 真实 Profile：`C:\Users\TinaD\.dsh` 只读强基线
+- 真实 Profile：`%USERPROFILE%\.dsh` 只读强基线
 - 外部边界：不调用 Dify、收费管理、真实专业服务或生产系统
 
 ## 目标合同

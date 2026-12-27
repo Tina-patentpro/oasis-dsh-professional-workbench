@@ -19,11 +19,11 @@ PASS：本次目录/详情身份分离修正及开发Desktop只读核对目标�
 
 ## 命令与证据
 
-执行器：C:\Users\TinaD\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\powershell\pwsh.exe，login=false；Python C:\Users\TinaD\AppData\Local\Python\pythoncore-3.14-64\python.exe。
+执行器：%USERPROFILE%\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\powershell\pwsh.exe，login=false；Python %USERPROFILE%\AppData\Local\Python\pythoncore-3.14-64\python.exe。
 
-离线包装器：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\catalog-identity-work.py，使用固定构建、私有Node及原网络隔离guard，不读真实Profile。
+离线包装器：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\catalog-identity-work.py，使用固定构建、私有Node及原网络隔离guard，不读真实Profile。
 
-证据根：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\catalog-identity-20260927
+证据根：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\catalog-identity-20260927
 
 | 检查 | 原始记录 | 结果 |
 | --- | --- | --- |
@@ -48,9 +48,9 @@ PASS：本次目录/详情身份分离修正及开发Desktop只读核对目标�
 
 用户明确“开发副本已退出”，新鲜进程检查为空后执行。沿用已检查的限定安装器，仅将包装器候选清单及证据/备份目录指向本批；无源码再改、无新增依赖或新运行环境。
 
-- 包装器：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\catalog-identity-install.py；deploy backup/pack/install/finalize及launch refresh/check/start/runtime全部退出0。
-- 备份：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913\backups\catalog-identity-before-20260927。13,707项原文件逐一复制及哈希核验，两项日常控制文件记录基线；进程退出状态在备份前后复核。
-- 安装证据：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913\evidence\catalog-identity-20260927。artifact.json包含109项，包SHA256为28605680c965ecdfb9ef99bcbdf2038fecba13c61afac3de78c897edc100805c。
+- 包装器：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\catalog-identity-install.py；deploy backup/pack/install/finalize及launch refresh/check/start/runtime全部退出0。
+- 备份：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913\backups\catalog-identity-before-20260927。13,707项原文件逐一复制及哈希核验，两项日常控制文件记录基线；进程退出状态在备份前后复核。
+- 安装证据：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913\evidence\catalog-identity-20260927。artifact.json包含109项，包SHA256为28605680c965ecdfb9ef99bcbdf2038fecba13c61afac3de78c897edc100805c。
 - installation-verified.json：13项获准插件/包管理元数据变化，13,694原文件保持，其他依赖内容/锁文件条目保持；既有peer依赖警告未通过升级处理。
 - 仅刷新准入v3固定pin哈希，21项设置/业务/项目文件保持，不写settings或launcher。check-1790513376841742900.json及start-1790513391297285600.json均退出0。
 - 新启动run 3154a598-d6e6-4f5b-80f3-c8a481919f5f：12:49:49.328Z开始，12:49:53.522Z完成且renderer healthy；主PID51444，Host仅监听127.0.0.1:43121。

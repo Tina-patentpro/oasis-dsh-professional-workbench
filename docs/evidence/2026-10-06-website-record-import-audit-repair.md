@@ -3,7 +3,7 @@
 ## 结论与范围
 **STATIC_ONLY**：四项审计反例已在本地源码修复并有新鲜红绿证据；固定环境构建/完整测试/离线包装检查完成。未安装/启动Desktop或Host、真实请求下载/上传/生成、改Profile/日常/远端、提交推送。仅当前V2候选，不宣称生产故障已修复或整个项目完成。
 
-用户授权“按此计划执行”；实施合同及裁决见D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\plans\2026-10-06-website-record-import-audit-repair.md。
+用户授权“按此计划执行”；实施合同及裁决见%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\plans\2026-10-06-website-record-import-audit-repair.md。
 
 ## 变更
 1. 已知response/output/outputs及data、outputs、data.outputs层分别提取附件，不覆盖上层附件；不任意递归，不从正文找URL。未知包装显式unsupported，输入回显不误归为输出。
@@ -12,11 +12,11 @@
 4. 切换项目时设置本次请求页码；新项目第1页失败后显式重试仍请求第1页，同项目翻页失败保留此前成功页/选择；不自动重试。
 
 ## 新鲜执行证据
-执行器：PowerShell（显式选择、无Profile）调用既有Python；离线包装器D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\website-record-repair-work.py。复用原fast-mapping验证器，输出仅本批新目录；不安装验证工具。
+执行器：PowerShell（显式选择、无Profile）调用既有Python；离线包装器%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\website-record-repair-work.py。复用原fast-mapping验证器，输出仅本批新目录；不安装验证工具。
 
 环境：固定副本Connection0.1.5-rc.1/Cordis4.0.2，Node v24.19.0，独立HOME/DSH_HOME/APPDATA/TEMP、非回环fetch拦截及离线pack。主目录Connection0.1.2-rc.1旧依赖未升级，不拿它作固定版兼容结论。
 
-证据根：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\website-record-repair-20261006。
+证据根：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\website-record-repair-20261006。
 
 | 阶段 | 原始证据 | 结果 |
 | --- | --- | --- |

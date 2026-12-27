@@ -1,9 +1,9 @@
-verification failed; preserved isolated diagnostics at C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-ZhhRbh
+verification failed; preserved isolated diagnostics at %USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-ZhhRbh
 Error: C:\Program Files\nodejs\node.exe exited 1
-dsh: initialized profile web at C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-ZhhRbh\home\profiles\web
-dsh: pnpm failed in profile directory C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-ZhhRbh\home\profiles\web
+dsh: initialized profile web at %USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-ZhhRbh\home\profiles\web
+dsh: pnpm failed in profile directory %USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-ZhhRbh\home\profiles\web
 
-    at ChildProcess.<anonymous> (file:///D:/OneDrive/4%E3%80%81%E8%91%A3%E5%A8%A3%E7%9B%B8%E5%85%B3/9%E3%80%81%E7%BB%BF%E6%B4%B2%E6%85%A7%E5%86%994.0%E9%A2%84%E7%A0%94/scripts/verify-week3-local-loop.mjs:78:36)
+    at ChildProcess.<anonymous> (file:///D:/SYNC_ROOT/9%E3%80%81%E7%BB%BF%E6%B4%B2%E6%85%A7%E5%86%994.0%E9%A2%84%E7%A0%94/scripts/verify-week3-local-loop.mjs:78:36)
     at Object.onceWrapper (node:events:634:26)
     at ChildProcess.emit (node:events:519:28)
     at maybeClose (node:internal/child_process:1101:16)

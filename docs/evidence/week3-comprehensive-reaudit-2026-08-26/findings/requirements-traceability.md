@@ -16,7 +16,7 @@
 
 - 包级：`runtime/package-verify-isolated-cache.txt`，173 tests / 173 pass / 0 fail。
 - 根级：`runtime/root-tests.txt`，29 tests / 29 pass / 0 fail。
-- Week 1：整个 `C:\Users\TinaD\.dsh` 口径失败；`profiles\\web` 口径通过。
+- Week 1：整个 `%USERPROFILE%\.dsh` 口径失败；`profiles\\web` 口径通过。
 - Week 2：`runtime/week2-verifier.txt`，exit 0。
 - Week 3：`runtime/week3-verifier.txt`，exit 0；浏览器 console/page errors 均为空，网络请求均为 `127.0.0.1:3412`。
 - tarball：33 entries、219313 bytes、SHA-256 `392276fc9f70a57aec4305b66fe423b3d040a6c82584af95b4a04ff712970488`；现有 closure 审计器报告 21 checks / 0 findings。

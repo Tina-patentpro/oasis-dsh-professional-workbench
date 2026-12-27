@@ -41,11 +41,11 @@
 
 修订run：run-28da9d6a-d4df-4849-a1ea-fed45fd5a9bf；SHA256：b193a98e3e58653b3897192c5d07dd9bf5c9f2fafba210a564b98f4af885d907。
 
-保存位置：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\stage2-workspaces\workspace-c-4f\stage4g-fifth-low-20260912\claims_20260912142913_abf2be94.md。
+保存位置：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\stage2-workspaces\workspace-c-4f\stage4g-fifth-low-20260912\claims_20260912142913_abf2be94.md。
 
 ## 验证与保全
 
-证据目录：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\stage4f-fifth-20260912。
+证据目录：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\stage4f-fifth-20260912。
 
 - low序列化固定原生无网络用例2/2（含父测试）、退出0；thinking enabled/low/max16384核对。临时canary仅合成输入，没有保存推理或密钥。
 - 一次发送标记dispatch-once.json；observed-run/result.json、generated-original.md保存此次原始运行证据。4g-*.aria.txt为实际Desktop证据，本次未新增截图。

@@ -11,7 +11,7 @@
 
 ## 当前阻塞与最小后续修改
 
-现有测试 D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\test\client-panel-contract.test.mjs 第 104 行将可选注入精确写死为仅 betterSidebar。此次批准的 settingsScope/remote 接线导致该旧断言失败。它不在 D1 文件白名单中，本轮未修改，也未绕过/跳过测试。
+现有测试 %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\test\client-panel-contract.test.mjs 第 104 行将可选注入精确写死为仅 betterSidebar。此次批准的 settingsScope/remote 接线导致该旧断言失败。它不在 D1 文件白名单中，本轮未修改，也未绕过/跳过测试。
 
 建议仅将期望改为 [['settingsScope', 'remote'], ['betterSidebar']]，保留 Better Sidebar 注册/卸载断言及精确列表检查。批准后做这一处调整并复验，不增加诊断工具。
 

@@ -9,7 +9,7 @@ LICENSE
 package.json
 README.md
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\antfu-install-pkg-1.1.0.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\antfu-install-pkg-1.1.0.tgz
 # @braintree/sanitize-url@7.1.2
 package: @braintree/sanitize-url@7.1.2
 Tarball Contents
@@ -38,7 +38,7 @@ src/index.ts
 tsconfig.json
 vitest.config.ts
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\braintree-sanitize-url-7.1.2.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\braintree-sanitize-url-7.1.2.tgz
 # @chevrotain/types@11.1.2
 package: @chevrotain/types@11.1.2
 Tarball Contents
@@ -46,7 +46,7 @@ api.d.ts
 LICENSE.txt
 package.json
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\chevrotain-types-11.1.2.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\chevrotain-types-11.1.2.tgz
 # @codemirror/autocomplete@6.20.3
 package: @codemirror/autocomplete@6.20.3
 Tarball Contents
@@ -59,7 +59,7 @@ LICENSE
 package.json
 README.md
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\codemirror-autocomplete-6.20.3.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\codemirror-autocomplete-6.20.3.tgz
 # @codemirror/commands@6.11.0
 package: @codemirror/commands@6.11.0
 Tarball Contents
@@ -72,7 +72,7 @@ LICENSE
 package.json
 README.md
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\codemirror-commands-6.11.0.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\codemirror-commands-6.11.0.tgz
 # @codemirror/lang-cpp@6.0.3
 package: @codemirror/lang-cpp@6.0.3
 Tarball Contents
@@ -86,7 +86,7 @@ LICENSE
 package.json
 README.md
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\codemirror-lang-cpp-6.0.3.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\codemirror-lang-cpp-6.0.3.tgz
 # @codemirror/lang-css@6.3.1
 package: @codemirror/lang-css@6.3.1
 Tarball Contents
@@ -100,7 +100,7 @@ LICENSE
 package.json
 README.md
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\codemirror-lang-css-6.3.1.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\codemirror-lang-css-6.3.1.tgz
 # @codemirror/lang-go@6.0.1
 package: @codemirror/lang-go@6.0.1
 Tarball Contents
@@ -114,7 +114,7 @@ LICENSE
 package.json
 README.md
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\codemirror-lang-go-6.0.1.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\codemirror-lang-go-6.0.1.tgz
 # @codemirror/lang-html@6.4.12
 package: @codemirror/lang-html@6.4.12
 Tarball Contents
@@ -127,7 +127,7 @@ LICENSE
 package.json
 README.md
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\codemirror-lang-html-6.4.12.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\codemirror-lang-html-6.4.12.tgz
 # @codemirror/lang-java@6.0.2
 package: @codemirror/lang-java@6.0.2
 Tarball Contents
@@ -141,7 +141,7 @@ LICENSE
 package.json
 README.md
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\codemirror-lang-java-6.0.2.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\codemirror-lang-java-6.0.2.tgz
 # @codemirror/lang-javascript@6.2.5
 package: @codemirror/lang-javascript@6.2.5
 Tarball Contents
@@ -155,7 +155,7 @@ LICENSE
 package.json
 README.md
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\codemirror-lang-javascript-6.2.5.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\codemirror-lang-javascript-6.2.5.tgz
 # @codemirror/lang-json@6.0.2
 package: @codemirror/lang-json@6.0.2
 Tarball Contents
@@ -169,7 +169,7 @@ LICENSE
 package.json
 README.md
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\codemirror-lang-json-6.0.2.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\codemirror-lang-json-6.0.2.tgz
 # @codemirror/lang-markdown@6.5.2
 package: @codemirror/lang-markdown@6.5.2
 Tarball Contents
@@ -182,7 +182,7 @@ LICENSE
 package.json
 README.md
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\codemirror-lang-markdown-6.5.2.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\codemirror-lang-markdown-6.5.2.tgz
 # @codemirror/lang-php@6.0.2
 package: @codemirror/lang-php@6.0.2
 Tarball Contents
@@ -195,7 +195,7 @@ LICENSE
 package.json
 README.md
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\codemirror-lang-php-6.0.2.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\codemirror-lang-php-6.0.2.tgz
 # @codemirror/lang-python@6.2.1
 package: @codemirror/lang-python@6.2.1
 Tarball Contents
@@ -209,7 +209,7 @@ LICENSE
 package.json
 README.md
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\codemirror-lang-python-6.2.1.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\codemirror-lang-python-6.2.1.tgz
 # @codemirror/lang-rust@6.0.2
 package: @codemirror/lang-rust@6.0.2
 Tarball Contents
@@ -223,7 +223,7 @@ LICENSE
 package.json
 README.md
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\codemirror-lang-rust-6.0.2.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\codemirror-lang-rust-6.0.2.tgz
 # @codemirror/lang-sql@6.10.0
 package: @codemirror/lang-sql@6.10.0
 Tarball Contents
@@ -237,7 +237,7 @@ LICENSE
 package.json
 README.md
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\codemirror-lang-sql-6.10.0.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\codemirror-lang-sql-6.10.0.tgz
 # @codemirror/lang-xml@6.1.0
 package: @codemirror/lang-xml@6.1.0
 Tarball Contents
@@ -251,7 +251,7 @@ LICENSE
 package.json
 README.md
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\codemirror-lang-xml-6.1.0.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\codemirror-lang-xml-6.1.0.tgz
 # @codemirror/lang-yaml@6.1.3
 package: @codemirror/lang-yaml@6.1.3
 Tarball Contents
@@ -265,7 +265,7 @@ LICENSE
 package.json
 README.md
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\codemirror-lang-yaml-6.1.3.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\codemirror-lang-yaml-6.1.3.tgz
 # @codemirror/language@6.12.4
 package: @codemirror/language@6.12.4
 Tarball Contents
@@ -278,7 +278,7 @@ LICENSE
 package.json
 README.md
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\codemirror-language-6.12.4.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\codemirror-language-6.12.4.tgz
 # @codemirror/legacy-modes@6.5.3
 package: @codemirror/legacy-modes@6.5.3
 Tarball Contents
@@ -598,7 +598,7 @@ package.json
 README.md
 rollup.config.js
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\codemirror-legacy-modes-6.5.3.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\codemirror-legacy-modes-6.5.3.tgz
 # @codemirror/lint@6.9.7
 package: @codemirror/lint@6.9.7
 Tarball Contents
@@ -611,7 +611,7 @@ LICENSE
 package.json
 README.md
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\codemirror-lint-6.9.7.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\codemirror-lint-6.9.7.tgz
 # @codemirror/search@6.7.1
 package: @codemirror/search@6.7.1
 Tarball Contents
@@ -624,7 +624,7 @@ LICENSE
 package.json
 README.md
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\codemirror-search-6.7.1.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\codemirror-search-6.7.1.tgz
 # @codemirror/state@6.7.1
 package: @codemirror/state@6.7.1
 Tarball Contents
@@ -637,7 +637,7 @@ LICENSE
 package.json
 README.md
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\codemirror-state-6.7.1.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\codemirror-state-6.7.1.tgz
 # @codemirror/view@6.43.9
 package: @codemirror/view@6.43.9
 Tarball Contents
@@ -650,7 +650,7 @@ LICENSE
 package.json
 README.md
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\codemirror-view-6.43.9.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\codemirror-view-6.43.9.tgz
 # @iconify/types@2.0.0
 package: @iconify/types@2.0.0
 Tarball Contents
@@ -663,7 +663,7 @@ README.md
 types.d.ts
 types.js
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\iconify-types-2.0.0.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\iconify-types-2.0.0.tgz
 # @iconify/utils@3.1.4
 package: @iconify/utils@3.1.4
 Tarball Contents
@@ -821,7 +821,7 @@ license.txt
 package.json
 readme.md
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\iconify-utils-3.1.4.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\iconify-utils-3.1.4.tgz
 # @lezer/common@1.5.2
 package: @lezer/common@1.5.2
 Tarball Contents
@@ -833,7 +833,7 @@ LICENSE
 package.json
 README.md
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\lezer-common-1.5.2.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\lezer-common-1.5.2.tgz
 # @lezer/cpp@1.1.6
 package: @lezer/cpp@1.1.6
 Tarball Contents
@@ -862,7 +862,7 @@ test/statements.txt
 test/test-cpp.js
 test/types.txt
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\lezer-cpp-1.1.6.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\lezer-cpp-1.1.6.tgz
 # @lezer/css@1.3.6
 package: @lezer/css@1.3.6
 Tarball Contents
@@ -885,7 +885,7 @@ test/selector.txt
 test/statements.txt
 test/test-css.js
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\lezer-css-1.3.6.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\lezer-css-1.3.6.tgz
 # @lezer/go@1.0.1
 package: @lezer/go@1.0.1
 Tarball Contents
@@ -909,7 +909,7 @@ test/statements.txt
 test/test-go.js
 test/types.txt
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\lezer-go-1.0.1.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\lezer-go-1.0.1.tgz
 # @lezer/highlight@1.2.3
 package: @lezer/highlight@1.2.3
 Tarball Contents
@@ -921,7 +921,7 @@ LICENSE
 package.json
 README.md
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\lezer-highlight-1.2.3.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\lezer-highlight-1.2.3.tgz
 # @lezer/html@1.3.13
 package: @lezer/html@1.3.13
 Tarball Contents
@@ -948,7 +948,7 @@ test/test-html.js
 test/test-incremental.js
 test/vue.txt
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\lezer-html-1.3.13.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\lezer-html-1.3.13.tgz
 # @lezer/java@1.1.3
 package: @lezer/java@1.1.3
 Tarball Contents
@@ -972,7 +972,7 @@ test/literals.txt
 test/test-java.js
 test/types.txt
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\lezer-java-1.1.3.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\lezer-java-1.1.3.tgz
 # @lezer/javascript@1.5.4
 package: @lezer/javascript@1.5.4
 Tarball Contents
@@ -998,7 +998,7 @@ test/statement.txt
 test/test-javascript.js
 test/typescript.txt
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\lezer-javascript-1.5.4.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\lezer-javascript-1.5.4.tgz
 # @lezer/json@1.0.3
 package: @lezer/json@1.0.3
 Tarball Contents
@@ -1022,7 +1022,7 @@ test/objects.txt
 test/strings.txt
 test/test-json.js
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\lezer-json-1.0.3.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\lezer-json-1.0.3.tgz
 # @lezer/lr@1.4.10
 package: @lezer/lr@1.4.10
 Tarball Contents
@@ -1036,7 +1036,7 @@ LICENSE
 package.json
 README.md
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\lezer-lr-1.4.10.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\lezer-lr-1.4.10.tgz
 # @lezer/markdown@1.7.2
 package: @lezer/markdown@1.7.2
 Tarball Contents
@@ -1064,7 +1064,7 @@ test/test-nesting.ts
 test/tsconfig.json
 tsconfig.json
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\lezer-markdown-1.7.2.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\lezer-markdown-1.7.2.tgz
 # @lezer/php@1.0.5
 package: @lezer/php@1.0.5
 Tarball Contents
@@ -1094,7 +1094,7 @@ test/string.txt
 test/test-php.js
 test/types.txt
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\lezer-php-1.0.5.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\lezer-php-1.0.5.tgz
 # @lezer/python@1.1.19
 package: @lezer/python@1.1.19
 Tarball Contents
@@ -1115,7 +1115,7 @@ test/statement.txt
 test/test-incremental.js
 test/test-python.js
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\lezer-python-1.1.19.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\lezer-python-1.1.19.tgz
 # @lezer/rust@1.0.2
 package: @lezer/rust@1.0.2
 Tarball Contents
@@ -1143,7 +1143,7 @@ test/patterns.txt
 test/test-rust.js
 test/types.txt
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\lezer-rust-1.0.2.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\lezer-rust-1.0.2.tgz
 # @lezer/xml@1.0.6
 package: @lezer/xml@1.0.6
 Tarball Contents
@@ -1164,7 +1164,7 @@ src/xml.grammar
 test/tags.txt
 test/test-xml.js
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\lezer-xml-1.0.6.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\lezer-xml-1.0.6.tgz
 # @lezer/yaml@1.0.4
 package: @lezer/yaml@1.0.4
 Tarball Contents
@@ -1187,7 +1187,7 @@ test/basics.txt
 test/spec.txt
 test/test-yaml.js
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\lezer-yaml-1.0.4.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\lezer-yaml-1.0.4.tgz
 # @marijn/find-cluster-break@1.0.4
 package: @marijn/find-cluster-break@1.0.4
 Tarball Contents
@@ -1202,7 +1202,7 @@ src/index.d.ts
 src/index.js
 test/test-cluster.js
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\marijn-find-cluster-break-1.0.4.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\marijn-find-cluster-break-1.0.4.tgz
 # @mermaid-js/parser@1.2.1
 package: @mermaid-js/parser@1.2.1
 Tarball Contents
@@ -1403,7 +1403,7 @@ LICENSE
 package.json
 README.md
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\mermaid-js-parser-1.2.1.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\mermaid-js-parser-1.2.1.tgz
 # @standard-schema/spec@1.1.0
 package: @standard-schema/spec@1.1.0
 Tarball Contents
@@ -1415,7 +1415,7 @@ LICENSE
 package.json
 README.md
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\standard-schema-spec-1.1.0.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\standard-schema-spec-1.1.0.tgz
 # @types/d3@7.4.3
 package: @types/d3@7.4.3
 Tarball Contents
@@ -1424,7 +1424,7 @@ LICENSE
 package.json
 README.md
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\types-d3-7.4.3.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\types-d3-7.4.3.tgz
 # @types/d3-array@3.2.2
 package: @types/d3-array@3.2.2
 Tarball Contents
@@ -1433,7 +1433,7 @@ LICENSE
 package.json
 README.md
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\types-d3-array-3.2.2.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\types-d3-array-3.2.2.tgz
 # @types/d3-axis@3.0.6
 package: @types/d3-axis@3.0.6
 Tarball Contents
@@ -1442,7 +1442,7 @@ LICENSE
 package.json
 README.md
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\types-d3-axis-3.0.6.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\types-d3-axis-3.0.6.tgz
 # @types/d3-brush@3.0.6
 package: @types/d3-brush@3.0.6
 Tarball Contents
@@ -1451,7 +1451,7 @@ LICENSE
 package.json
 README.md
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\types-d3-brush-3.0.6.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\types-d3-brush-3.0.6.tgz
 # @types/d3-chord@3.0.6
 package: @types/d3-chord@3.0.6
 Tarball Contents
@@ -1460,7 +1460,7 @@ LICENSE
 package.json
 README.md
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\types-d3-chord-3.0.6.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\types-d3-chord-3.0.6.tgz
 # @types/d3-color@3.1.3
 package: @types/d3-color@3.1.3
 Tarball Contents
@@ -1469,7 +1469,7 @@ LICENSE
 package.json
 README.md
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\types-d3-color-3.1.3.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\types-d3-color-3.1.3.tgz
 # @types/d3-contour@3.0.6
 package: @types/d3-contour@3.0.6
 Tarball Contents
@@ -1478,7 +1478,7 @@ LICENSE
 package.json
 README.md
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\types-d3-contour-3.0.6.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\types-d3-contour-3.0.6.tgz
 # @types/d3-delaunay@6.0.4
 package: @types/d3-delaunay@6.0.4
 Tarball Contents
@@ -1487,7 +1487,7 @@ LICENSE
 package.json
 README.md
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\types-d3-delaunay-6.0.4.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\types-d3-delaunay-6.0.4.tgz
 # @types/d3-dispatch@3.0.7
 package: @types/d3-dispatch@3.0.7
 Tarball Contents
@@ -1496,7 +1496,7 @@ LICENSE
 package.json
 README.md
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\types-d3-dispatch-3.0.7.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\types-d3-dispatch-3.0.7.tgz
 # @types/d3-drag@3.0.7
 package: @types/d3-drag@3.0.7
 Tarball Contents
@@ -1505,7 +1505,7 @@ LICENSE
 package.json
 README.md
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\types-d3-drag-3.0.7.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\types-d3-drag-3.0.7.tgz
 # @types/d3-dsv@3.0.7
 package: @types/d3-dsv@3.0.7
 Tarball Contents
@@ -1514,7 +1514,7 @@ LICENSE
 package.json
 README.md
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\types-d3-dsv-3.0.7.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\types-d3-dsv-3.0.7.tgz
 # @types/d3-ease@3.0.2
 package: @types/d3-ease@3.0.2
 Tarball Contents
@@ -1523,7 +1523,7 @@ LICENSE
 package.json
 README.md
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\types-d3-ease-3.0.2.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\types-d3-ease-3.0.2.tgz
 # @types/d3-fetch@3.0.7
 package: @types/d3-fetch@3.0.7
 Tarball Contents
@@ -1532,7 +1532,7 @@ LICENSE
 package.json
 README.md
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\types-d3-fetch-3.0.7.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\types-d3-fetch-3.0.7.tgz
 # @types/d3-force@3.0.10
 package: @types/d3-force@3.0.10
 Tarball Contents
@@ -1541,7 +1541,7 @@ LICENSE
 package.json
 README.md
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\types-d3-force-3.0.10.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\types-d3-force-3.0.10.tgz
 # @types/d3-format@3.0.4
 package: @types/d3-format@3.0.4
 Tarball Contents
@@ -1550,7 +1550,7 @@ LICENSE
 package.json
 README.md
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\types-d3-format-3.0.4.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\types-d3-format-3.0.4.tgz
 # @types/d3-geo@3.1.1
 package: @types/d3-geo@3.1.1
 Tarball Contents
@@ -1559,7 +1559,7 @@ LICENSE
 package.json
 README.md
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\types-d3-geo-3.1.1.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\types-d3-geo-3.1.1.tgz
 # @types/d3-hierarchy@3.1.7
 package: @types/d3-hierarchy@3.1.7
 Tarball Contents
@@ -1568,7 +1568,7 @@ LICENSE
 package.json
 README.md
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\types-d3-hierarchy-3.1.7.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\types-d3-hierarchy-3.1.7.tgz
 # @types/d3-interpolate@3.0.4
 package: @types/d3-interpolate@3.0.4
 Tarball Contents
@@ -1577,7 +1577,7 @@ LICENSE
 package.json
 README.md
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\types-d3-interpolate-3.0.4.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\types-d3-interpolate-3.0.4.tgz
 # @types/d3-path@3.1.1
 package: @types/d3-path@3.1.1
 Tarball Contents
@@ -1586,7 +1586,7 @@ LICENSE
 package.json
 README.md
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\types-d3-path-3.1.1.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\types-d3-path-3.1.1.tgz
 # @types/d3-polygon@3.0.2
 package: @types/d3-polygon@3.0.2
 Tarball Contents
@@ -1595,7 +1595,7 @@ LICENSE
 package.json
 README.md
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\types-d3-polygon-3.0.2.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\types-d3-polygon-3.0.2.tgz
 # @types/d3-quadtree@3.0.6
 package: @types/d3-quadtree@3.0.6
 Tarball Contents
@@ -1604,7 +1604,7 @@ LICENSE
 package.json
 README.md
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\types-d3-quadtree-3.0.6.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\types-d3-quadtree-3.0.6.tgz
 # @types/d3-random@3.0.4
 package: @types/d3-random@3.0.4
 Tarball Contents
@@ -1613,7 +1613,7 @@ LICENSE
 package.json
 README.md
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\types-d3-random-3.0.4.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\types-d3-random-3.0.4.tgz
 # @types/d3-scale@4.0.9
 package: @types/d3-scale@4.0.9
 Tarball Contents
@@ -1622,7 +1622,7 @@ LICENSE
 package.json
 README.md
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\types-d3-scale-4.0.9.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\types-d3-scale-4.0.9.tgz
 # @types/d3-scale-chromatic@3.1.0
 package: @types/d3-scale-chromatic@3.1.0
 Tarball Contents
@@ -1631,7 +1631,7 @@ LICENSE
 package.json
 README.md
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\types-d3-scale-chromatic-3.1.0.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\types-d3-scale-chromatic-3.1.0.tgz
 # @types/d3-selection@3.0.11
 package: @types/d3-selection@3.0.11
 Tarball Contents
@@ -1640,7 +1640,7 @@ LICENSE
 package.json
 README.md
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\types-d3-selection-3.0.11.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\types-d3-selection-3.0.11.tgz
 # @types/d3-shape@3.2.0
 package: @types/d3-shape@3.2.0
 Tarball Contents
@@ -1649,7 +1649,7 @@ LICENSE
 package.json
 README.md
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\types-d3-shape-3.2.0.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\types-d3-shape-3.2.0.tgz
 # @types/d3-time@3.0.4
 package: @types/d3-time@3.0.4
 Tarball Contents
@@ -1658,7 +1658,7 @@ LICENSE
 package.json
 README.md
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\types-d3-time-3.0.4.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\types-d3-time-3.0.4.tgz
 # @types/d3-time-format@4.0.3
 package: @types/d3-time-format@4.0.3
 Tarball Contents
@@ -1667,7 +1667,7 @@ LICENSE
 package.json
 README.md
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\types-d3-time-format-4.0.3.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\types-d3-time-format-4.0.3.tgz
 # @types/d3-timer@3.0.2
 package: @types/d3-timer@3.0.2
 Tarball Contents
@@ -1676,7 +1676,7 @@ LICENSE
 package.json
 README.md
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\types-d3-timer-3.0.2.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\types-d3-timer-3.0.2.tgz
 # @types/d3-transition@3.0.9
 package: @types/d3-transition@3.0.9
 Tarball Contents
@@ -1685,7 +1685,7 @@ LICENSE
 package.json
 README.md
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\types-d3-transition-3.0.9.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\types-d3-transition-3.0.9.tgz
 # @types/d3-zoom@3.0.8
 package: @types/d3-zoom@3.0.8
 Tarball Contents
@@ -1694,7 +1694,7 @@ LICENSE
 package.json
 README.md
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\types-d3-zoom-3.0.8.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\types-d3-zoom-3.0.8.tgz
 # @types/geojson@7946.0.16
 package: @types/geojson@7946.0.16
 Tarball Contents
@@ -1703,7 +1703,7 @@ LICENSE
 package.json
 README.md
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\types-geojson-7946.0.16.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\types-geojson-7946.0.16.tgz
 # @types/trusted-types@2.0.7
 package: @types/trusted-types@2.0.7
 Tarball Contents
@@ -1713,7 +1713,7 @@ LICENSE
 package.json
 README.md
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\types-trusted-types-2.0.7.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\types-trusted-types-2.0.7.tgz
 # @upsetjs/venn.js@2.0.0
 package: @upsetjs/venn.js@2.0.0
 Tarball Contents
@@ -1732,7 +1732,7 @@ src/index.js
 src/layout.js
 src/layout.spec.js
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\upsetjs-venn.js-2.0.0.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\upsetjs-venn.js-2.0.0.tgz
 # clsx@2.1.1
 package: clsx@2.1.1
 Tarball Contents
@@ -1747,7 +1747,7 @@ license
 package.json
 readme.md
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\clsx-2.1.1.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\clsx-2.1.1.tgz
 # commander@7.0.0
 package: commander@7.0.0
 Tarball Contents
@@ -1757,7 +1757,7 @@ package.json
 Readme.md
 typings/index.d.ts
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\commander-7.0.0.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\commander-7.0.0.tgz
 # cose-base@2.2.0
 package: cose-base@2.2.0
 Tarball Contents
@@ -1777,7 +1777,7 @@ src/CoSELayout.js
 src/CoSENode.js
 webpack.config.js
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\cose-base-2.2.0.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\cose-base-2.2.0.tgz
 # cosmokit@1.8.1
 package: cosmokit@1.8.1
 Tarball Contents
@@ -1796,7 +1796,7 @@ src/string.ts
 src/time.ts
 src/types.ts
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\cosmokit-1.8.1.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\cosmokit-1.8.1.tgz
 # crelt@1.0.7
 package: crelt@1.0.7
 Tarball Contents
@@ -1809,7 +1809,7 @@ package.json
 README.md
 rollup.config.js
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\crelt-1.0.7.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\crelt-1.0.7.tgz
 # cytoscape@3.34.1
 package: cytoscape@3.34.1
 Tarball Contents
@@ -2024,7 +2024,7 @@ tests-examples/demo-todo-app.spec.js
 tsconfig.tsbuildinfo
 update-imports.mjs
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\cytoscape-3.34.1.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\cytoscape-3.34.1.tgz
 # cytoscape-cose-bilkent@4.1.0
 package: cytoscape-cose-bilkent@4.1.0
 Tarball Contents
@@ -2045,7 +2045,7 @@ src/index.js
 test/example.js
 webpack.config.js
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\cytoscape-cose-bilkent-4.1.0.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\cytoscape-cose-bilkent-4.1.0.tgz
 # cytoscape-fcose@2.2.0
 package: cytoscape-fcose@2.2.0
 Tarball Contents
@@ -2083,7 +2083,7 @@ src/index.js
 test/example.js
 webpack.config.js
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\cytoscape-fcose-2.2.0.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\cytoscape-fcose-2.2.0.tgz
 # d3@7.9.0
 package: d3@7.9.0
 Tarball Contents
@@ -2094,7 +2094,7 @@ package.json
 README.md
 src/index.js
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\d3-7.9.0.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\d3-7.9.0.tgz
 # d3-array@3.2.4
 package: d3-array@3.2.4
 Tarball Contents
@@ -2165,7 +2165,7 @@ src/union.js
 src/variance.js
 src/zip.js
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\d3-array-3.2.4.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\d3-array-3.2.4.tgz
 # d3-axis@3.0.0
 package: d3-axis@3.0.0
 Tarball Contents
@@ -2178,7 +2178,7 @@ src/axis.js
 src/identity.js
 src/index.js
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\d3-axis-3.0.0.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\d3-axis-3.0.0.tgz
 # d3-brush@3.0.0
 package: d3-brush@3.0.0
 Tarball Contents
@@ -2193,7 +2193,7 @@ src/event.js
 src/index.js
 src/noevent.js
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\d3-brush-3.0.0.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\d3-brush-3.0.0.tgz
 # d3-chord@3.0.1
 package: d3-chord@3.0.1
 Tarball Contents
@@ -2209,7 +2209,7 @@ src/index.js
 src/math.js
 src/ribbon.js
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\d3-chord-3.0.1.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\d3-chord-3.0.1.tgz
 # d3-color@3.1.0
 package: d3-color@3.1.0
 Tarball Contents
@@ -2225,7 +2225,7 @@ src/index.js
 src/lab.js
 src/math.js
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\d3-color-3.1.0.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\d3-color-3.1.0.tgz
 # d3-contour@4.0.2
 package: d3-contour@4.0.2
 Tarball Contents
@@ -2244,7 +2244,7 @@ src/density.js
 src/index.js
 src/noop.js
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\d3-contour-4.0.2.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\d3-contour-4.0.2.tgz
 # d3-delaunay@6.0.4
 package: d3-delaunay@6.0.4
 Tarball Contents
@@ -2259,7 +2259,7 @@ src/path.js
 src/polygon.js
 src/voronoi.js
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\d3-delaunay-6.0.4.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\d3-delaunay-6.0.4.tgz
 # d3-dispatch@3.0.1
 package: d3-dispatch@3.0.1
 Tarball Contents
@@ -2271,7 +2271,7 @@ README.md
 src/dispatch.js
 src/index.js
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\d3-dispatch-3.0.1.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\d3-dispatch-3.0.1.tgz
 # d3-drag@3.0.0
 package: d3-drag@3.0.0
 Tarball Contents
@@ -2287,7 +2287,7 @@ src/index.js
 src/nodrag.js
 src/noevent.js
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\d3-drag-3.0.0.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\d3-drag-3.0.0.tgz
 # d3-dsv@3.0.1
 package: d3-dsv@3.0.1
 Tarball Contents
@@ -2305,7 +2305,7 @@ src/dsv.js
 src/index.js
 src/tsv.js
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\d3-dsv-3.0.1.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\d3-dsv-3.0.1.tgz
 # d3-ease@3.0.1
 package: d3-ease@3.0.1
 Tarball Contents
@@ -2327,7 +2327,7 @@ src/poly.js
 src/quad.js
 src/sin.js
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\d3-ease-3.0.1.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\d3-ease-3.0.1.tgz
 # d3-fetch@3.0.1
 package: d3-fetch@3.0.1
 Tarball Contents
@@ -2345,7 +2345,7 @@ src/json.js
 src/text.js
 src/xml.js
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\d3-fetch-3.0.1.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\d3-fetch-3.0.1.tgz
 # d3-force@3.0.0
 package: d3-force@3.0.0
 Tarball Contents
@@ -2367,7 +2367,7 @@ src/simulation.js
 src/x.js
 src/y.js
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\d3-force-3.0.0.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\d3-force-3.0.0.tgz
 # d3-format@3.1.2
 package: d3-format@3.1.2
 Tarball Contents
@@ -2452,7 +2452,7 @@ src/precisionFixed.js
 src/precisionPrefix.js
 src/precisionRound.js
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\d3-format-3.1.2.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\d3-format-3.1.2.tgz
 # d3-geo@3.1.1
 package: d3-geo@3.1.1
 Tarball Contents
@@ -2520,7 +2520,7 @@ src/rotation.js
 src/stream.js
 src/transform.js
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\d3-geo-3.1.1.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\d3-geo-3.1.1.tgz
 # d3-hierarchy@3.1.2
 package: d3-hierarchy@3.1.2
 Tarball Contents
@@ -2564,7 +2564,7 @@ src/treemap/slice.js
 src/treemap/sliceDice.js
 src/treemap/squarify.js
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\d3-hierarchy-3.1.2.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\d3-hierarchy-3.1.2.tgz
 # d3-interpolate@3.0.1
 package: d3-interpolate@3.0.1
 Tarball Contents
@@ -2600,7 +2600,7 @@ src/transform/parse.js
 src/value.js
 src/zoom.js
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\d3-interpolate-3.0.1.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\d3-interpolate-3.0.1.tgz
 # d3-path@3.1.0
 package: d3-path@3.1.0
 Tarball Contents
@@ -2612,7 +2612,7 @@ README.md
 src/index.js
 src/path.js
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\d3-path-3.1.0.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\d3-path-3.1.0.tgz
 # d3-polygon@3.0.1
 package: d3-polygon@3.0.1
 Tarball Contents
@@ -2629,7 +2629,7 @@ src/hull.js
 src/index.js
 src/length.js
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\d3-polygon-3.0.1.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\d3-polygon-3.0.1.tgz
 # d3-quadtree@3.0.1
 package: d3-quadtree@3.0.1
 Tarball Contents
@@ -2654,7 +2654,7 @@ src/visitAfter.js
 src/x.js
 src/y.js
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\d3-quadtree-3.0.1.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\d3-quadtree-3.0.1.tgz
 # d3-random@3.0.1
 package: d3-random@3.0.1
 Tarball Contents
@@ -2684,7 +2684,7 @@ src/poisson.js
 src/uniform.js
 src/weibull.js
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\d3-random-3.0.1.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\d3-random-3.0.1.tgz
 # d3-sankey@0.12.3
 package: d3-sankey@0.12.3
 Tarball Contents
@@ -2699,7 +2699,7 @@ src/index.js
 src/sankey.js
 src/sankeyLinkHorizontal.js
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\d3-sankey-0.12.3.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\d3-sankey-0.12.3.tgz
 # d3-scale@4.0.2
 package: d3-scale@4.0.2
 Tarball Contents
@@ -2733,7 +2733,7 @@ src/tickFormat.js
 src/time.js
 src/utcTime.js
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\d3-scale-4.0.2.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\d3-scale-4.0.2.tgz
 # d3-scale-chromatic@3.1.0
 package: d3-scale-chromatic@3.1.0
 Tarball Contents
@@ -2791,7 +2791,7 @@ src/sequential-single/Oranges.js
 src/sequential-single/Purples.js
 src/sequential-single/Reds.js
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\d3-scale-chromatic-3.1.0.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\d3-scale-chromatic-3.1.0.tgz
 # d3-selection@3.0.0
 package: d3-selection@3.0.0
 Tarball Contents
@@ -2855,7 +2855,7 @@ src/selectorAll.js
 src/sourceEvent.js
 src/window.js
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\d3-selection-3.0.0.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\d3-selection-3.0.0.tgz
 # d3-shape@3.2.0
 package: d3-shape@3.2.0
 Tarball Contents
@@ -2925,7 +2925,7 @@ src/symbol/triangle.js
 src/symbol/triangle2.js
 src/symbol/wye.js
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\d3-shape-3.2.0.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\d3-shape-3.2.0.tgz
 # d3-time@3.1.0
 package: d3-time@3.1.0
 Tarball Contents
@@ -2947,7 +2947,7 @@ src/ticks.js
 src/week.js
 src/year.js
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\d3-time-3.1.0.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\d3-time-3.1.0.tgz
 # d3-time-format@4.1.0
 package: d3-time-format@4.1.0
 Tarball Contents
@@ -2996,7 +2996,7 @@ src/isoFormat.js
 src/isoParse.js
 src/locale.js
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\d3-time-format-4.1.0.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\d3-time-format-4.1.0.tgz
 # d3-timer@3.0.1
 package: d3-timer@3.0.1
 Tarball Contents
@@ -3010,7 +3010,7 @@ src/interval.js
 src/timeout.js
 src/timer.js
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\d3-timer-3.0.1.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\d3-timer-3.0.1.tgz
 # d3-transition@3.0.1
 package: d3-transition@3.0.1
 Tarball Contents
@@ -3049,7 +3049,7 @@ src/transition/textTween.js
 src/transition/transition.js
 src/transition/tween.js
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\d3-transition-3.0.1.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\d3-transition-3.0.1.tgz
 # d3-zoom@3.0.0
 package: d3-zoom@3.0.0
 Tarball Contents
@@ -3065,7 +3065,7 @@ src/noevent.js
 src/transform.js
 src/zoom.js
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\d3-zoom-3.0.0.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\d3-zoom-3.0.0.tgz
 # dagre-d3-es@7.0.14
 package: dagre-d3-es@7.0.14
 Tarball Contents
@@ -3207,7 +3207,7 @@ src/graphlib/json.js
 src/index.d.ts
 src/index.js
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\dagre-d3-es-7.0.14.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\dagre-d3-es-7.0.14.tgz
 # dayjs@1.11.23
 package: dayjs@1.11.23
 Tarball Contents
@@ -3663,7 +3663,7 @@ plugin/weekYear.d.ts
 plugin/weekYear.js
 README.md
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\dayjs-1.11.23.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\dayjs-1.11.23.tgz
 # delaunator@5.1.0
 package: delaunator@5.1.0
 Tarball Contents
@@ -3675,7 +3675,7 @@ LICENSE
 package.json
 README.md
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\delaunator-5.1.0.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\delaunator-5.1.0.tgz
 # dompurify@3.4.14
 package: dompurify@3.4.14
 Tarball Contents
@@ -3704,7 +3704,7 @@ src/tags.ts
 src/types.ts
 src/utils.ts
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\dompurify-3.4.14.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\dompurify-3.4.14.tgz
 # es-toolkit@1.51.0
 package: es-toolkit@1.51.0
 Tarball Contents
@@ -7783,7 +7783,7 @@ types.d.ts
 util.d.ts
 util.js
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\es-toolkit-1.51.0.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\es-toolkit-1.51.0.tgz
 # fastdom@1.0.12
 package: fastdom@1.0.12
 Tarball Contents
@@ -7801,7 +7801,7 @@ package.json
 README.md
 src/fastdom-strict.js
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\fastdom-1.0.12.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\fastdom-1.0.12.tgz
 # hachure-fill@0.5.2
 package: hachure-fill@0.5.2
 Tarball Contents
@@ -7812,7 +7812,7 @@ LICENSE
 package.json
 README.md
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\hachure-fill-0.5.2.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\hachure-fill-0.5.2.tgz
 # iconv-lite@0.6.0
 package: iconv-lite@0.6.0
 Tarball Contents
@@ -7843,7 +7843,7 @@ LICENSE
 package.json
 README.md
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\iconv-lite-0.6.0.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\iconv-lite-0.6.0.tgz
 # import-meta-resolve@4.2.0
 package: import-meta-resolve@4.2.0
 Tarball Contents
@@ -7869,7 +7869,7 @@ license
 package.json
 readme.md
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\import-meta-resolve-4.2.0.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\import-meta-resolve-4.2.0.tgz
 # internmap@2.0.3
 package: internmap@2.0.3
 Tarball Contents
@@ -7880,7 +7880,7 @@ package.json
 README.md
 src/index.js
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\internmap-2.0.3.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\internmap-2.0.3.tgz
 # katex@0.16.47
 package: katex@0.16.47
 Tarball Contents
@@ -8097,7 +8097,7 @@ src/utils.ts
 src/wide-character.ts
 types/katex.d.ts
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\katex-0.16.47.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\katex-0.16.47.tgz
 # khroma@2.1.0
 package: khroma@2.1.0
 Tarball Contents
@@ -8293,7 +8293,7 @@ test/methods/scale.js
 test/methods/transparentize.js
 tsconfig.json
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\khroma-2.1.0.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\khroma-2.1.0.tgz
 # layout-base@2.0.1
 package: layout-base@2.0.1
 Tarball Contents
@@ -8340,7 +8340,7 @@ src/util/Transform.js
 src/util/UniqueIDGeneretor.js
 webpack.config.js
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\layout-base-2.0.1.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\layout-base-2.0.1.tgz
 # lodash-es@4.18.1
 package: lodash-es@4.18.1
 Tarball Contents
@@ -8992,7 +8992,7 @@ zipObject.js
 zipObjectDeep.js
 zipWith.js
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\lodash-es-4.18.1.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\lodash-es-4.18.1.tgz
 # marked@16.3.0
 package: marked@16.3.0
 Tarball Contents
@@ -9009,7 +9009,7 @@ man/marked.1.md
 package.json
 README.md
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\marked-16.3.0.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\marked-16.3.0.tgz
 # mermaid@11.17.0
 package: mermaid@11.17.0
 Tarball Contents
@@ -10195,7 +10195,7 @@ package.json
 README.md
 README.zh-CN.md
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\mermaid-11.17.0.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\mermaid-11.17.0.tgz
 # node-addon-api@7.1.0
 package: node-addon-api@7.1.0
 Tarball Contents
@@ -10219,7 +10219,7 @@ tools/conversion.js
 tools/eslint-format.js
 tools/README.md
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\node-addon-api-7.1.0.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\node-addon-api-7.1.0.tgz
 # node-pty@1.1.0
 package: node-pty@1.1.0
 Tarball Contents
@@ -10510,7 +10510,7 @@ third_party/conpty/1.23.251008001/win10-x64/conpty.dll
 third_party/conpty/1.23.251008001/win10-x64/OpenConsole.exe
 typings/node-pty.d.ts
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\node-pty-1.1.0.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\node-pty-1.1.0.tgz
 # package-manager-detector@1.8.0
 package: package-manager-detector@1.8.0
 Tarball Contents
@@ -10527,7 +10527,7 @@ LICENSE
 package.json
 README.md
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\package-manager-detector-1.8.0.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\package-manager-detector-1.8.0.tgz
 # path-data-parser@0.1.0
 package: path-data-parser@0.1.0
 Tarball Contents
@@ -10549,7 +10549,7 @@ src/parser.ts
 tsconfig.json
 tslint.json
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\path-data-parser-0.1.0.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\path-data-parser-0.1.0.tgz
 # points-on-curve@0.2.0
 package: points-on-curve@0.2.0
 Tarball Contents
@@ -10565,7 +10565,7 @@ src/index.ts
 tsconfig.json
 tslint.json
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\points-on-curve-0.2.0.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\points-on-curve-0.2.0.tgz
 # points-on-path@0.2.1
 package: points-on-path@0.2.1
 Tarball Contents
@@ -10578,7 +10578,7 @@ src/index.ts
 tsconfig.json
 tslint.json
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\points-on-path-0.2.1.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\points-on-path-0.2.1.tgz
 # react-icons@5.7.0
 package: react-icons@5.7.0
 Tarball Contents
@@ -10726,7 +10726,7 @@ wi/index.js
 wi/index.mjs
 wi/package.json
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\react-icons-5.7.0.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\react-icons-5.7.0.tgz
 # robust-predicates@3.0.3
 package: robust-predicates@3.0.3
 Tarball Contents
@@ -10751,7 +10751,7 @@ umd/orient3d.min.js
 umd/predicates.js
 umd/predicates.min.js
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\robust-predicates-3.0.3.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\robust-predicates-3.0.3.tgz
 # roughjs@4.6.6
 package: roughjs@4.6.6
 Tarball Contents
@@ -10817,7 +10817,7 @@ package.json
 README.md
 tsconfig.json
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\roughjs-4.6.6.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\roughjs-4.6.6.tgz
 # rw@1.3.3
 package: rw@1.3.3
 Tarball Contents
@@ -10848,7 +10848,7 @@ test/wc-sync
 test/write-async
 test/write-sync
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\rw-1.3.3.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\rw-1.3.3.tgz
 # rxjs@7.8.2
 package: rxjs@7.8.2
 Tarball Contents
@@ -13130,7 +13130,7 @@ testing/package.json
 tsconfig.json
 webSocket/package.json
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\rxjs-7.8.2.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\rxjs-7.8.2.tgz
 # safer-buffer@2.1.2
 package: safer-buffer@2.1.2
 Tarball Contents
@@ -13142,7 +13142,7 @@ Readme.md
 safer.js
 tests.js
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\safer-buffer-2.1.2.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\safer-buffer-2.1.2.tgz
 # schemastery@3.18.0
 package: schemastery@3.18.0
 Tarball Contents
@@ -13155,7 +13155,7 @@ package.json
 README.md
 src/index.ts
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\schemastery-3.18.0.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\schemastery-3.18.0.tgz
 # strictdom@1.0.1
 package: strictdom@1.0.1
 Tarball Contents
@@ -13163,7 +13163,7 @@ package.json
 README.md
 strictdom.js
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\strictdom-1.0.1.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\strictdom-1.0.1.tgz
 # style-mod@4.1.3
 package: style-mod@4.1.3
 Tarball Contents
@@ -13177,7 +13177,7 @@ src/style-mod.d.ts
 src/style-mod.js
 test/test-style-mod.js
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\style-mod-4.1.3.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\style-mod-4.1.3.tgz
 # stylis@4.4.0
 package: stylis@4.4.0
 Tarball Contents
@@ -13198,7 +13198,7 @@ src/Serializer.js
 src/Tokenizer.js
 src/Utility.js
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\stylis-4.4.0.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\stylis-4.4.0.tgz
 # tinyexec@1.3.0
 package: tinyexec@1.3.0
 Tarball Contents
@@ -13208,7 +13208,7 @@ LICENSE
 package.json
 README.md
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\tinyexec-1.3.0.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\tinyexec-1.3.0.tgz
 # ts-dedent@2.3.0
 package: ts-dedent@2.3.0
 Tarball Contents
@@ -13226,7 +13226,7 @@ README.md
 src/__tests__/index.spec.ts
 src/index.ts
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\ts-dedent-2.3.0.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\ts-dedent-2.3.0.tgz
 # tslib@2.8.1
 package: tslib@2.8.1
 Tarball Contents
@@ -13245,7 +13245,7 @@ tslib.es6.mjs
 tslib.html
 tslib.js
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\tslib-2.8.1.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\tslib-2.8.1.tgz
 # uuid@14.0.2
 package: uuid@14.0.2
 Tarball Contents
@@ -13320,7 +13320,7 @@ LICENSE.md
 package.json
 README.md
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\uuid-14.0.2.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\uuid-14.0.2.tgz
 # w3c-keyname@2.2.8
 package: w3c-keyname@2.2.8
 Tarball Contents
@@ -13333,7 +13333,7 @@ LICENSE
 package.json
 README.md
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\w3c-keyname-2.2.8.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\w3c-keyname-2.2.8.tgz
 # ws@8.21.3
 package: ws@8.21.3
 Tarball Contents
@@ -13357,4 +13357,4 @@ package.json
 README.md
 wrapper.mjs
 Tarball Details
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\ws-8.21.3.tgz
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-srzVH1\dependency-tarballs\ws-8.21.3.tgz

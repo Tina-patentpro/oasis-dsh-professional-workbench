@@ -130,10 +130,10 @@
         - textbox "Workspace 内新目录": stage4e2-local-20260908
         - button "准备回写清单"
         - strong: 待确认目标
-        - code: D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\stage2-workspaces\workspace-a\stage4e2-local-20260908
-        - code: D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\stage2-workspaces\workspace-a\stage4e2-local-20260908\claims_20260908201927_f9fad394.md
+        - code: %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\stage2-workspaces\workspace-a\stage4e2-local-20260908
+        - code: %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\stage2-workspaces\workspace-a\stage4e2-local-20260908\claims_20260908201927_f9fad394.md
         - text: · SHA-256 5b14f144…
-        - code: D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\stage2-workspaces\workspace-a\stage4e2-local-20260908\claims_20260908201927_f9fad394.oasis.json
+        - code: %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\stage2-workspaces\workspace-a\stage4e2-local-20260908\claims_20260908201927_f9fad394.oasis.json
         - text: · SHA-256 182d051a…
         - checkbox "我已复核绝对目标路径和两份文件哈希，同意创建该全新目录。"
         - text: 我已复核绝对目标路径和两份文件哈希，同意创建该全新目录。

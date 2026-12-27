@@ -1,5 +1,5 @@
 ℹ tsdown v0.22.14 powered by rolldown v1.2.5
-ℹ config file: C:\Users\TinaD\AppData\Local\Temp\oasis-portability-copy-20260830-renamed\packages\oasis-professional-service\tsdown.config.mjs 
+ℹ config file: %USERPROFILE%\AppData\Local\Temp\oasis-portability-copy-20260830-renamed\packages\oasis-professional-service\tsdown.config.mjs 
 ℹ [oasis-professional-service/client] entry: src/client.js
 ℹ [oasis-professional-service/client] target: es2022
 ℹ Build start

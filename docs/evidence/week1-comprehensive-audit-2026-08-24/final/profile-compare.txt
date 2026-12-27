@@ -1,1 +1,1 @@
-before=D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\week1-comprehensive-audit-2026-08-24\baseline\profile-hashes-before.tsv after=D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\week1-comprehensive-audit-2026-08-24\final\profile-hashes-after.tsv files=113 equal=True
+before=%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\week1-comprehensive-audit-2026-08-24\baseline\profile-hashes-before.tsv after=%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\week1-comprehensive-audit-2026-08-24\final\profile-hashes-after.tsv files=113 equal=True

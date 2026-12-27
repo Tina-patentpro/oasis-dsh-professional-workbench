@@ -27,7 +27,7 @@
 
 1. 记录 Git、DSH、Node、pnpm、DSH 包路径和版本。
 2. 生成审计纳入源文件的相对路径、大小、修改时间和 SHA-256。
-3. 只读生成 `C:\Users\TinaD\.dsh\profiles\web` 全树 SHA-256；遇链接、junction 或异常根立即停止。
+3. 只读生成 `%USERPROFILE%\.dsh\profiles\web` 全树 SHA-256；遇链接、junction 或异常根立即停止。
 4. 记录监听端口、DSH/Node/Edge 进程与临时目录基线。
 
 ### Task 2：需求、代码和历史结论静态审计

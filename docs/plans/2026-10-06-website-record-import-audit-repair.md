@@ -21,6 +21,6 @@
 - [x] 后置哈希及整棵Git文件变化范围复核退出0：3032项原文件中3022项不变，仅10项批准文件变化，新增2份计划/证据；199项源码/固定构建/验证清单一致，HEAD及暂存不变。见本批post-verification.json；证据docs/evidence/2026-10-06-website-record-import-audit-repair.md，当前状态已更新。无新安装/生产结论。
 
 ## 验证与停止条件
-复用D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\website-record-repair-work.py，输出仅在本批新目录website-record-repair-20261006；固定Connection0.1.5-rc.1/Cordis4.0.2，独立HOME/DSH_HOME/TEMP、网络guard与离线pack。主目录旧依赖不用于兼容结论。
+复用%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\website-record-repair-work.py，输出仅在本批新目录website-record-repair-20261006；固定Connection0.1.5-rc.1/Cordis4.0.2，独立HOME/DSH_HOME/TEMP、网络guard与离线pack。主目录旧依赖不用于兼容结论。
 
 定向：现有website-record/website-import及workspace-operation-race测试；集成一次完整verify。需新接口、放宽来源、修改运行环境/真实Profile/远端时停止。当前安装包UI、真实输入/输出下载及服务端权限仍未验；本地修复不能替代这些证据。

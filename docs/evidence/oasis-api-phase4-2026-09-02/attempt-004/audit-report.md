@@ -7,9 +7,9 @@
 
 ## 目标与变更边界
 
-业务合同继续唯一依据 D:\OneDrive\4、董娣相关\3、绿洲慧写3.0\绿洲前端\API接口文档-用户端.md，SHA256 429357F3E60E39AEAAE1C879C475D629633E88F5A1F71975C618C6899768FEB1。未扩展九端点、调用业务 API 或处理真实凭据/材料。
+业务合同继续唯一依据 %OASIS_SYNC_ROOT%\3、绿洲慧写3.0\绿洲前端\API接口文档-用户端.md，SHA256 429357F3E60E39AEAAE1C879C475D629633E88F5A1F71975C618C6899768FEB1。未扩展九端点、调用业务 API 或处理真实凭据/材料。
 
-批准的既有改动仅验证器 scripts/verify-oasis-api-phase4.mjs、合同测试 tests/scripts/oasis-api-phase4-contract.test.mjs；新增源文件仅 tests/fixtures/oasis-api-phase4-slot-probe 下 package.json、cordis.patch.yml、src/index.js。路径均相对于本项目根 D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研。本报告与证据仅新增于 attempt-004，不覆盖旧 attempt。
+批准的既有改动仅验证器 scripts/verify-oasis-api-phase4.mjs、合同测试 tests/scripts/oasis-api-phase4-contract.test.mjs；新增源文件仅 tests/fixtures/oasis-api-phase4-slot-probe 下 package.json、cordis.patch.yml、src/index.js。路径均相对于本项目根 %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研。本报告与证据仅新增于 attempt-004，不覆盖旧 attempt。
 
 实现：显式 inspect 调度、按物理位置保留多版本依赖的副本校验、按次序离线安装命令、独立 Profile/Host 生命周期、全树及六个精确 Slot 查询、只读 loopback 探针、浏览器探测与资源退出记录。默认与 integration 仍拒绝。没有修改业务插件源码/生成文件、锁文件或权威文档。
 

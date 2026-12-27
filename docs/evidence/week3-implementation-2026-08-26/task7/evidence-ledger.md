@@ -35,7 +35,7 @@
 ## 证据关注项
 
 - before→after 的源码比较只有 17 项计划内 Client/UI/test/ledger/bundle 变化，全部命中精确 allowlist，unexpected 为 0。
-- 真实 `C:\Users\TinaD\.dsh` 同期出现 attachment object、`input-history.json`、`llm-deepseek\files-v3.json`、session、`session_projcache.json` 与 `workspace.json` 变化；形态与 DSH 会话活动一致，但本批无法从只读证据证明具体来源。
+- 真实 `%USERPROFILE%\.dsh` 同期出现 attachment object、`input-history.json`、`llm-deepseek\files-v3.json`、session、`session_projcache.json` 与 `workspace.json` 变化；形态与 DSH 会话活动一致，但本批无法从只读证据证明具体来源。
 - Task 7 的 DSH 命令全部经 `scripts\dsh-isolated.cmd`，其实现将 `DSH_HOME` 固定到项目 `.dsh-test`；代码实现、Node 测试、build 与 pack 不需要写真实 Profile。
 - 未回滚、删除、清理、覆盖或把上述真实 Profile 变化加入 Task 7 allowlist；`profile-diff*.json` 保留为关注证据。
 

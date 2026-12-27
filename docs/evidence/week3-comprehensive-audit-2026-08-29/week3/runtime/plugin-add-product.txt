@@ -1,6 +1,6 @@
 
 dependencies:
-+ oasis-professional-service link:C:/Users/TinaD/.codex/visualizations/2026/08/21/01a026ba-0115-7760-a697-cde3f3e68624/week3-comprehensive-audit-browser-2026-08-29/9、绿洲慧写4.0预研/packages/oasis-professional-service
++ oasis-professional-service link:%USERPROFILE%/.codex/visualizations/2026/08/21/01a026ba-0115-7760-a697-cde3f3e68624/week3-comprehensive-audit-browser-2026-08-29/9、绿洲慧写4.0预研/packages/oasis-professional-service
 
 Already up to date
 Done in 315ms using pnpm v11.19.0
@@ -14,4 +14,4 @@ Done in 315ms using pnpm v11.19.0
    │                                          │
    ╰──────────────────────────────────────────╯
 
-dsh: initialized profile web at C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-fkUr3H\home\profiles\web
+dsh: initialized profile web at %USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-fkUr3H\home\profiles\web

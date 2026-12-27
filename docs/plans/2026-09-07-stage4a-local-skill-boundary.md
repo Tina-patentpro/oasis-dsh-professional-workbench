@@ -52,7 +52,7 @@
 Shell：cmd.exe。执行命令（退出码 0）：
 
 ```cmd
-node "D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\2026-09-07-stage4a-offline-probe.mjs"
+node "%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\2026-09-07-stage4a-offline-probe.mjs"
 ```
 
 样本为公开字符串 `OASIS_STAGE4A_PUBLIC_CANARY_NOT_A_PRIVATE_SKILL`。脚本使用固定安装包实际导出的渲染、请求头和导出条目函数；提供内存 assembly/事件/目录 fixture，不创建父 Agent，不调用 `subagents.start`，不启动子任务、模型、API 或 HTTP 服务。设置 `fetch` 拒绝调用只是本脚本的额外防误用措施，不冒充系统级断网证明。
@@ -67,7 +67,7 @@ node "D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\2026-
 这些断言正常结束，证明的是**暴露反例**，不是保密通过。原生实际子会话创建、工具权限执行、UI 展示、ZIP 下载、真实模型终态均未验证；不以此宣布运行态安全或业务完成。已有决定性反例，按第 2 节停点不继续展开 UI/环境测试。
 
 完整输出与指纹：
-`D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\2026-09-07-stage4a-offline-probe.json`
+`%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\2026-09-07-stage4a-offline-probe.json`
 
 ## 4. 后续最小修订范围（未授权实施）
 

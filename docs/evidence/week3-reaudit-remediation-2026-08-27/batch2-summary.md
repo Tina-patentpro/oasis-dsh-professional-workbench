@@ -8,7 +8,7 @@
 
 ## 结果
 
-1. Week 1/2/3 verifier 默认均指向整个 `C:\Users\TinaD\.dsh`，复用 `baseline-capture-core.mjs`；链接以 `lstat`/`readlink` 记录自身和目标文本摘要，不跟随目标。
+1. Week 1/2/3 verifier 默认均指向整个 `%USERPROFILE%\.dsh`，复用 `baseline-capture-core.mjs`；链接以 `lstat`/`readlink` 记录自身和目标文本摘要，不跟随目标。
 2. `audit-week3-closure.mjs` 只输出 `STATIC_PACKAGE_ONLY`、`semanticProof: false` 和 `CLEAN/FINDINGS`，删除以源码字符串存在性证明业务语义的 marker 检查，并列出四类明确限制。
 3. Week 3 在总体计划中标记为“重新打开，修复中”；两份旧 PASS 报告仅作为历史记录并标注被后续复审取代；独立复审的 `FAIL` 保持不变。
 4. `docs/第三周-全面复审修复报告.md` 尚未创建，避免在 Task 6 全量验证前提前关闭。

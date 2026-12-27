@@ -7,12 +7,12 @@
 ## 1. 已执行范围
 
 - 冻结本轮开始时 2,684 个已有仓库文件；第三批冻结的 83 个包文件无漂移。
-- 冻结并复算权威 API 文档：D:\OneDrive\4、董娣相关\3、绿洲慧写3.0\绿洲前端\API接口文档-用户端.md，SHA256 为 `429357F3E60E39AEAAE1C879C475D629633E88F5A1F71975C618C6899768FEB1`。
-- 对 C:\Users\TinaD\.dsh 的 13,883 个文件/链接条目计算强基线；文件只读并哈希，链接只记录目标、不遍历目标；不解析或复制凭据内容。
+- 冻结并复算权威 API 文档：%OASIS_SYNC_ROOT%\3、绿洲慧写3.0\绿洲前端\API接口文档-用户端.md，SHA256 为 `429357F3E60E39AEAAE1C879C475D629633E88F5A1F71975C618C6899768FEB1`。
+- 对 %USERPROFILE%\.dsh 的 13,883 个文件/链接条目计算强基线；文件只读并哈希，链接只记录目标、不遍历目标；不解析或复制凭据内容。
 - 新增 loopback 模拟 API、隔离门禁与 19 个合同测试，实际调用原 adapter 的 HTTP 客户端，覆盖九端点、五字段 create、安全日志、回执/响应丢失、401、两种流水 envelope、空/坏/重复流水及不安全 URL。
 - 初始 RED 为新验证模块不存在；实现后的第一轮 16/19，因 fixture 将流水 type 写为数值而失败。仅修正新 fixture 为字符串，后续 19/19。没有修改业务合同来让测试转绿。
 - attempt-001 保存冻结、RED/GREEN 和收尾记录；正式 runner 使用全新 attempt-002，既有 attempt 不复用。
-- 在 C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-p4-rSYbJi 中创建 standalone 副本并尝试构建；失败后停止，保留现场。
+- 在 %USERPROFILE%\AppData\Local\Temp\oasis-dsh-p4-rSYbJi 中创建 standalone 副本并尝试构建；失败后停止，保留现场。
 
 ## 2. 停止原因
 
@@ -23,8 +23,8 @@
 源 tsdown 是指向 `.pnpm/tsdown@0.22.14/node_modules/tsdown` 的链接，其 ansis 4.3.1 已在源安装中存在。runner 使用 dereference 复制后，将顶层 tsdown 变成真实目录；其依赖仍在副本 `.pnpm` 中，但不再位于 tsdown 的可见祖先 node_modules 下。因此这是本次新验证器的复制问题，不是业务源码失败，也不是已证明缺少离线下载材料。
 
 证据：
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase4-2026-09-02\attempt-002\standalone-build.txt
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase4-2026-09-02\attempt-001\copy-topology-diagnosis.json
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase4-2026-09-02\attempt-002\standalone-build.txt
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase4-2026-09-02\attempt-001\copy-topology-diagnosis.json
 
 没有在线安装、升级或改动锁文件。没有为绕过错误而改用原包原地构建。
 
@@ -32,16 +32,16 @@
 
 初始/最终比较及 attempt-002 独立比较均发现：
 
-1. C:\Users\TinaD\.dsh\sessions\--D-OneDrive-3~3001~5927~5730~7269~6D41~88C5~5907-ZPC~8F6F~4EF6--\session-180ca71d-58ae-4f46-9695-ebf64e7b3377\session.jsonl.zstd
-2. C:\Users\TinaD\.dsh\storages\session_projcache.json
+1. %USERPROFILE%\.dsh\sessions\--D-OneDrive-3~3001~5927~5730~7269~6D41~88C5~5907-ZPC~8F6F~4EF6--\session-180ca71d-58ae-4f46-9695-ebf64e7b3377\session.jsonl.zstd
+2. %USERPROFILE%\.dsh\storages\session_projcache.json
 
 两项均为已有文件内容变化，没有新增/删除项。不能据此宣称真实 Profile 零变化。本次 runner 在副本构建阶段就失败，命令台账没有执行 DSH CLI 安装、dump-config 或 Host 启动；变化可能来自同时使用的 DSH，但本轮没有完成归因，不能将推测写成结论。
 
 没有停止用户已有进程，没有还原、覆盖或删除上述文件。需要用户使真实 DSH 写入静止后重新建立强基线，不得给这两个动态文件加忽略名单来冒充保护验证。
 
 证据：
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase4-2026-09-02\attempt-002\profile-preservation.json
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase4-2026-09-02\attempt-001\final-profile-comparison.json
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase4-2026-09-02\attempt-002\profile-preservation.json
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase4-2026-09-02\attempt-001\final-profile-comparison.json
 
 ## 3. 新鲜验证结果
 
@@ -60,7 +60,7 @@
 | HEAD/暂存区/API 文档 | 均未变化 | 未提交、未暂存 |
 | 真实 Profile 后检 | 两个已有文件变化 | 保护验收未成立，不能宣称零写入 |
 
-最终原文件后检：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase4-2026-09-02\attempt-001\final-protected-files.json。
+最终原文件后检：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase4-2026-09-02\attempt-001\final-protected-files.json。
 
 ## 4. 未完成层级与资产状态
 

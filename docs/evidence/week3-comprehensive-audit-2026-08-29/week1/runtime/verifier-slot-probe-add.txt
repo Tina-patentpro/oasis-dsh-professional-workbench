@@ -10,7 +10,7 @@
 
 
 dependencies:
-+ oasis-slot-evidence-probe link:C:/Users/TinaD/.codex/visualizations/2026/08/21/01a026ba-0115-7760-a697-cde3f3e68624/week3-comprehensive-audit-workspace-2026-08-29/tests/fixtures/oasis-slot-evidence-probe
++ oasis-slot-evidence-probe link:%USERPROFILE%/.codex/visualizations/2026/08/21/01a026ba-0115-7760-a697-cde3f3e68624/week3-comprehensive-audit-workspace-2026-08-29/tests/fixtures/oasis-slot-evidence-probe
 
 Already up to date
 Done in 345ms using pnpm v11.19.0

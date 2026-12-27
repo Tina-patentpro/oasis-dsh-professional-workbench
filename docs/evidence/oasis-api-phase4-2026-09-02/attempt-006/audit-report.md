@@ -7,9 +7,9 @@
 ## 授权与执行范围
 
 用户本轮明确要求继续 B，并确认真实 DSH 写入暂停。沿用已批准计划：
-D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\plans\2026-09-02-oasis-api-follow-up.md。
+%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\plans\2026-09-02-oasis-api-follow-up.md。
 
-本轮不修改代码、真实 Profile、业务地址或凭据，不提交、不升级依赖、不调用真实业务 API。只新增 attempt-005/006 证据和全新隔离临时目录。API 依据仍为 D:\OneDrive\4、董娣相关\3、绿洲慧写3.0\绿洲前端\API接口文档-用户端.md；SHA256 429357F3E60E39AEAAE1C879C475D629633E88F5A1F71975C618C6899768FEB1。
+本轮不修改代码、真实 Profile、业务地址或凭据，不提交、不升级依赖、不调用真实业务 API。只新增 attempt-005/006 证据和全新隔离临时目录。API 依据仍为 %OASIS_SYNC_ROOT%\3、绿洲慧写3.0\绿洲前端\API接口文档-用户端.md；SHA256 429357F3E60E39AEAAE1C879C475D629633E88F5A1F71975C618C6899768FEB1。
 
 ## 两次执行及权限处理
 
@@ -25,8 +25,8 @@ D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\plans\2026-09-02-oas
 
 ## 新取得的实际证据
 
-- 真实 C:\Users\TinaD\.dsh 三次强快照均为 15,218 项、内容相同，相邻完成时间相隔约九秒。执行后的正式比较及进程退出后的独立复核均不变。
-- 新根 C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-p4-tkV7sm。standalone 副本标准构建、source map 内容核验、dry pack 与实际 tarball 均通过，包内 43 文件。
+- 真实 %USERPROFILE%\.dsh 三次强快照均为 15,218 项、内容相同，相邻完成时间相隔约九秒。执行后的正式比较及进程退出后的独立复核均不变。
+- 新根 %USERPROFILE%\AppData\Local\Temp\oasis-dsh-p4-tkV7sm。standalone 副本标准构建、source map 内容核验、dry pack 与实际 tarball 均通过，包内 43 文件。
 - tarball SHA256：58C4FC11EB0C12468C13E41372E482DA7888E878C5C0D0FC9EC90804AF573423，与阶段 A 相同。
 - 官方运行时 29,503 文件复制与源/目标核验完成；从副本实际运行 CLI，版本 0.1.1-rc.2。
 - 官方 CLI 在隔离 Profile 离线安装 Oasis 与最小只读探针，两个安装均退出 0；四个 Bundle 顺序准确。检查 1,079 个链接，均限定在本模式内。安装日志仍有 peer dependency 警告，不能据此宣称依赖完全兼容；pnpm 的 downloaded 计数伴随的是显式 file: 本地 tarball，不把计数本身解释成网络下载证据。
@@ -47,7 +47,7 @@ Edge 背景组件尝试访问 Microsoft 地址，但代理连接失败。没有�
 
 ### 2. 启动失败的收尾记录过强
 
-D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\scripts\verify-oasis-api-phase4.mjs 第 643 行，在 launch 抛错、browser 对象未赋值时也把 state.closed 置为 true。因此原始 browser-lifecycle 的 started=false/closed=true 并非 Edge 进程已退出的独立证明；pageErrors 空也不代表页面健康。
+%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\scripts\verify-oasis-api-phase4.mjs 第 643 行，在 launch 抛错、browser 对象未赋值时也把 state.closed 置为 true。因此原始 browser-lifecycle 的 started=false/closed=true 并非 Edge 进程已退出的独立证明；pageErrors 空也不代表页面健康。
 
 本轮另做只读后检：Host PID 5108 和日志中的 Edge PID 20844 均返回 ESRCH，端口 5151 拒绝连接。见 process-closure-check.json。Host 生命周期也记录 SIGTERM 后 close 与端口关闭。浏览器完整子进程树未由当前启动器采集，不能把仅主 PID 消失外推为完整子进程树退出证明。
 

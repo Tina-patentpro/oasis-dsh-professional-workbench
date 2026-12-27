@@ -3,7 +3,7 @@
 > tsdown --config tsdown.config.mjs
 
 ℹ tsdown v0.22.14 powered by rolldown v1.2.5
-ℹ config file: D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\tsdown.config.mjs 
+ℹ config file: %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\tsdown.config.mjs 
 ℹ [oasis-professional-service/client] entry: src/client.js
 ℹ [oasis-professional-service/client] target: es2022
 ℹ Build start

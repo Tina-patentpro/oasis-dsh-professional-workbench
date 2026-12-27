@@ -6,7 +6,7 @@
 
 修复复审 P2：outputs 中名为 data/outputs 的明确文件对象或一层文件数组不得被误当作响应包装层而静默丢弃。解析器签名、records 协议2、列表/下载接口及安全限制不变。
 
-Spec：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\openspec\changes\import-website-project\specs\record-materials\spec.md。
+Spec：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\openspec\changes\import-website-project\specs\record-materials\spec.md。
 
 ## Architecture / Constraints
 

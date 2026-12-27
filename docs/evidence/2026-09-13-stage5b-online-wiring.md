@@ -13,7 +13,7 @@
 
 ## 验证证据
 
-执行器cmd.exe，目录 D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service。
+执行器cmd.exe，目录 %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service。
 
 红灯：新增环境切换及production记录测试，原代码分别缺saveEnvironmentKind及拒绝production记录，2失败、24通过，退出1。
 

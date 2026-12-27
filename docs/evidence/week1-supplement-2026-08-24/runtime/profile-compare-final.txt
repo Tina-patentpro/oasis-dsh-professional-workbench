@@ -1,10 +1,10 @@
-before=D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\week1-supplement-2026-08-24\profile-hashes-before.txt
-after=D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\week1-supplement-2026-08-24\profile-hashes-after.txt
+before=%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\week1-supplement-2026-08-24\profile-hashes-before.txt
+after=%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\week1-supplement-2026-08-24\profile-hashes-after.txt
 sha256=4543793610224CB50750227B9BAFBF5B151A2C2FDCD46811FD208E6F6ECE0D3D
 equal=True
 
-before=D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\week1-supplement-2026-08-24\runtime\profile-hashes-verifier-before.txt
-after=D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\week1-supplement-2026-08-24\runtime\profile-hashes-verifier-after.txt
+before=%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\week1-supplement-2026-08-24\runtime\profile-hashes-verifier-before.txt
+after=%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\week1-supplement-2026-08-24\runtime\profile-hashes-verifier-after.txt
 sha256=610E95147077A7A9B12948BCEA5A5667DE382E74C2C9527F58615E9E5B54A50D
 equal=True
 

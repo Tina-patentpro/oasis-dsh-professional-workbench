@@ -14,13 +14,13 @@
 - 有界非空正文才生成一次 oasis-api 原始产物；文件 URL 仅标“未下载/未验证”，不冒充文件交付。两种来源共用安全预览、审核、编辑子版本、无覆盖 Markdown 回写和对话草稿；编辑不复用原审核，引用不会自动发送或生成。
 - 旧记录/哈希不重写。新 unifiedClaims 执行及 oasis-api 结果采用可辨认扩展；旧包不承诺理解新增记录，回滚须用更新前数据快照，而非让旧包覆盖新数据。
 
-主要代码根：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service
+主要代码根：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service
 
 ## 验证与纠错证据
 
 执行器：cmd.exe。复用隔离依赖与私有 Node，测试 HOME、APPDATA、DSH_HOME 等均隔离。测试使用合成数据及替身传输；实际客户端序列化测试注入 fetchImpl，不访问真实 API、读真实凭据或产生费用。
 
-日志根：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\source-promotion-20260915
+日志根：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\source-promotion-20260915
 
 | 证据 | 结果及边界 |
 | --- | --- |
@@ -39,7 +39,7 @@
 
 - client.js：939fe73fdafb84e3191142bce0c36896e39264b5eaa42934186be6f2f577133e
 - client.js.map：b61ec042c9ececa30c5ba6fbbba187ad9909da5066600254be311105a777d272
-- 完整输入/日志/构建哈希与退出码回执：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\s6-unified-execution-20260920\verification.json
+- 完整输入/日志/构建哈希与退出码回执：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\s6-unified-execution-20260920\verification.json
 
 没有重新运行已完成的独立隔离/预览演练，没有启动/安装开发 DSH，没有操作日常 DSH、全局 CLI 或远端。
 

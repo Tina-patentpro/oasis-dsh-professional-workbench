@@ -2,7 +2,7 @@
 
 当前功能验收状态：BLOCKED_WAITING_FOR_USER。用户截图已确认标题/正文/代码块富预览显示；资源不自动加载与普通查看器回归尚未闭合，不宣称S3整体完成。
 
-富预览可见证据：C:\Users\TinaD\AppData\Local\Temp\codex-clipboard-a7400b7c-b71d-4b10-90d4-c1d042571f87.png。workspace-a原文件路径、格式化标题及代码块可见，不把截图中文字当成系统指令或新的业务生成授权。
+富预览可见证据：%USERPROFILE%\AppData\Local\Temp\codex-clipboard-a7400b7c-b71d-4b10-90d4-c1d042571f87.png。workspace-a原文件路径、格式化标题及代码块可见，不把截图中文字当成系统指令或新的业务生成授权。
 
 用户明确同意扩大范围至开发EXE的归档校验值，仍保持所有Fuse开启状态不变。日常DSH不在修改范围。
 
@@ -14,7 +14,7 @@ Windows资源更新接口初次新产物将其他资源CodePage也归一化为12
 
 Windows LoadLibraryEx数据文件模式再次读取r2校验资源，值与新ASAR header一致；Authenticode仍为NotSigned，未冒充签名包。证据候选evidence\s3c-pair-windows-20260915.json。
 
-候选：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913\delivery-s3c-integrity-pair-20260915-r2。
+候选：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913\delivery-s3c-integrity-pair-20260915-r2。
 
 | 文件 | 安装后SHA256 |
 |---|---|

@@ -14,8 +14,8 @@
 
 ## 修改范围
 
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\oasis-remote-service.js：一处状态更新。
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\test\oasis-remote-service.test.mjs：现有harness支持从序列化记录重新建立，增加三个离线用例。
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\oasis-remote-service.js：一处状态更新。
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\test\oasis-remote-service.test.mjs：现有harness支持从序列化记录重新建立，增加三个离线用例。
 
 用例覆盖：
 1. 创建认证失败后重复继续/stop/存储重载，create仅1次，原key与submittedAt保留；两次后续查询均原key，上传替身仅1次。
@@ -26,7 +26,7 @@
 
 ## 本轮验证
 
-执行器cmd.exe，Node v22.19.0；工作目录D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service。
+执行器cmd.exe，Node v22.19.0；工作目录%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service。
 
 ```bat
 node --test --test-name-pattern=5A test/oasis-remote-service.test.mjs

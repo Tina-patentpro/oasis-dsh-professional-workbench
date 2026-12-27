@@ -15,12 +15,12 @@
 
 修改的既有文件仅为：
 
-- `D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\scripts\verify-oasis-api-phase4.mjs`
-- `D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\tests\scripts\oasis-api-phase4-contract.test.mjs`
+- `%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\scripts\verify-oasis-api-phase4.mjs`
+- `%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\tests\scripts\oasis-api-phase4-contract.test.mjs`
 
 新增源码仅为：
 
-- `D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\scripts\oasis-api-phase4-browser-worker.mjs`
+- `%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\scripts\oasis-api-phase4-browser-worker.mjs`
 
 其余新增为本证据目录中的报告、失败/成功运行记录及一次性验证 helper。临时目录保留，不执行批量清理。
 
@@ -32,7 +32,7 @@
 node scripts/verify-oasis-api-phase4.mjs --stage browser-preflight --evidence docs/evidence/oasis-api-phase4-browser-remediation-2026-09-03/attempt-001/browser-preflight --offline
 ```
 
-命令在 `D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研` 执行，退出码 1，错误 `BROWSER_PROCESS_CENSUS_UNAVAILABLE`。当前 sandbox 身份为 CodexSandboxOffline；先前只读 CIM 查询明确返回 `0x80041003` 权限错误。
+命令在 `%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研` 执行，退出码 1，错误 `BROWSER_PROCESS_CENSUS_UNAVAILABLE`。当前 sandbox 身份为 CodexSandboxOffline；先前只读 CIM 查询明确返回 `0x80041003` 权限错误。
 
 本次 `workerSpawned=false`、`launchRequested=false`、`contextConnected=false`。`closed=true` 的依据是确定未创建 worker，不是“缺少 browser 对象就假定关闭”。本地静态页监听的 14740 端口已关闭。真实 Profile 未被预检访问；没有声称真实 Profile 当前没有其他写入。
 
@@ -42,7 +42,7 @@ node scripts/verify-oasis-api-phase4.mjs --stage browser-preflight --evidence do
 
 一次性入口：
 
-`D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase4-browser-remediation-2026-09-03\attempt-001\regression-runner.mjs`
+`%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase4-browser-remediation-2026-09-03\attempt-001\regression-runner.mjs`
 
 | 参数 / 记录前缀 | 结果 | 证明边界 |
 |---|---|---|

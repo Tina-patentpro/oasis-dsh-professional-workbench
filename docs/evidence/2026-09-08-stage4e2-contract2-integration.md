@@ -40,12 +40,12 @@
 
 实际新任务：`629a1247-da9c-4974-9e1d-2ebf640a693a`。新运行共三条：本地公开生成、其人工修订版本、API 合成生成。详细运行/输入/产物/源码指纹见：
 
-`D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\output\playwright\stage4e2-20260908\final-evidence.json`
+`%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\output\playwright\stage4e2-20260908\final-evidence.json`
 
 产物：
 
-- `D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\stage2-workspaces\workspace-a\stage4e2-local-20260908\claims_20260908201927_f9fad394.md`，SHA-256 `5b14f144c2659fb236e39dc67a334241f14194e125b86aa23603dd364b104669`。
-- `D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\stage2-workspaces\workspace-a\stage4e2-api-20260908\claims_20260908202416_3f3bf784.md`，SHA-256 `6846de628a0a7cd1ec944bacdd5928390532313f5b32046da566de6db39dadb2`。
+- `%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\stage2-workspaces\workspace-a\stage4e2-local-20260908\claims_20260908201927_f9fad394.md`，SHA-256 `5b14f144c2659fb236e39dc67a334241f14194e125b86aa23603dd364b104669`。
+- `%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\stage2-workspaces\workspace-a\stage4e2-api-20260908\claims_20260908202416_3f3bf784.md`，SHA-256 `6846de628a0a7cd1ec944bacdd5928390532313f5b32046da566de6db39dadb2`。
 
 截图已实看 `fill.png`、`open-file.png`、`conversation.png`。API 观察/保存和最终重启截图捕获超时，保留独立 ARIA 与操作断言证据，未据此声称相应截图成功；未扩展环境诊断或修改窗口设置。启动初次连接过早及选项卡可访问名称包含填写状态导致的等待失败只调整了验收脚本，不重复生成。
 

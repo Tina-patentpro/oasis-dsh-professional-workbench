@@ -1,7 +1,7 @@
-command=C:\Users\TinaD\AppData\Local\Python\pythoncore-3.14-64\python.exe C:\Users\TinaD\.codex\skills\.system\skill-creator\scripts\quick_validate.py D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh\skills\dsh-plugin-development
+command=%USERPROFILE%\AppData\Local\Python\pythoncore-3.14-64\python.exe %USERPROFILE%\.codex\skills\.system\skill-creator\scripts\quick_validate.py %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh\skills\dsh-plugin-development
 exit=0
 Skill is valid!
 
-command=C:\Users\TinaD\AppData\Local\Python\pythoncore-3.14-64\python.exe C:\Users\TinaD\.codex\skills\.system\skill-creator\scripts\quick_validate.py D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh\skills\oasis-rd-intake
+command=%USERPROFILE%\AppData\Local\Python\pythoncore-3.14-64\python.exe %USERPROFILE%\.codex\skills\.system\skill-creator\scripts\quick_validate.py %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh\skills\oasis-rd-intake
 exit=0
 Skill is valid!

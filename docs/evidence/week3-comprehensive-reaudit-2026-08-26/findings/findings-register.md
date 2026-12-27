@@ -21,7 +21,7 @@
 
 ## W3R-04 — P2 — Week 1 Profile 保护口径与 README 不一致
 
-- 代码证据：`verify-week1-supplement.mjs:18` 默认只比较 `.dsh\\profiles\\web`；`README.md:50` 宣称各验证器比较整个 `C:\Users\TinaD\.dsh`。
+- 代码证据：`verify-week1-supplement.mjs:18` 默认只比较 `.dsh\\profiles\\web`；`README.md:50` 宣称各验证器比较整个 `%USERPROFILE%\.dsh`。
 - 独立结果：whole-tree 运行因现有 pnpm link fail-closed，exit 1；显式 `profiles\\web` 运行 exit 0。
 - 影响：按 README 直接理解会高估 Week 1 默认验证范围，也无法在当前真实 Profile 上复现宣称的 whole-tree 成功。
 - 状态：未修复。

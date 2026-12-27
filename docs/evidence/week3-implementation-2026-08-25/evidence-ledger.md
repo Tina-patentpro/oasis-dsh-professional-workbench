@@ -23,7 +23,7 @@
 执行前已在对话内记录Git HEAD、upstream和工作树，随后才修改依赖合同。文件系统`before`捕获器在Task 1依赖固定之后运行，因此：
 
 - 既有tracked文件的实施前内容以Git HEAD为强基线，当前变化由`git diff`追踪；
-- 真实`C:\Users\TinaD\.dsh`在本批所有DSH动作之前捕获，可作为Profile before；
+- 真实`%USERPROFILE%\.dsh`在本批所有DSH动作之前捕获，可作为Profile before；
 - 两份Week 3计划在本批开始前已存在，其SHA-256由计划验收记录；
 - 不把此`before`误称为Task 1依赖编辑前的工作树快照。
 

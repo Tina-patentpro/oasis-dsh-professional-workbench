@@ -17,11 +17,11 @@
 - 用户当前请求：“执行第四批”；第四批没有独立落盘的决策完备方案，先补齐本计划，批准后开始运行。
 - HEAD：`3c2bd5a469b67ed4070b0b9beacc30212cd038e3`；暂存区为空；第三批及修复 dirty 变更保持原样，不要求先提交，不创建/切换分支。
 - 已对照第三批复审冻结输入重算 83 个包文件：0 漂移。
-- 业务主合同：D:\OneDrive\4、董娣相关\3、绿洲慧写3.0\绿洲前端\API接口文档-用户端.md；当前 SHA-256 `429357f3e60e39aeaae1c879c475d629633e88f5a1f71975c618c6899768feb1`，未变。
-- 已读取第三批复审：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase3-reaudit-2026-09-02\audit-report.md。其签名 URL、旧记录及 artifact/预览等价性限制继续保留，不在验证批内暗中修复。
+- 业务主合同：%OASIS_SYNC_ROOT%\3、绿洲慧写3.0\绿洲前端\API接口文档-用户端.md；当前 SHA-256 `429357f3e60e39aeaae1c879c475d629633e88f5a1f71975c618c6899768feb1`，未变。
+- 已读取第三批复审：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase3-reaudit-2026-09-02\audit-report.md。其签名 URL、旧记录及 artifact/预览等价性限制继续保留，不在验证批内暗中修复。
 - 未发现目标及上级 AGENTS.md 或本项目 OpenSpec；采用本目标合同与新证据台账。
-- 本机 PATH 不含 dsh，但 `node scripts\dsh-isolated.mjs --resolve-bin` 成功定位官方 CLI：C:\Users\TinaD\AppData\Roaming\npm\node_modules\@deepseek-ai\dsh\lib\bin.js。已读取对应 package.json，版本 0.1.1-rc.2。不把 PATH 缺失误判成需要安装。
-- npx 可用；本机已有 Playwright：C:\Users\TinaD\.cache\codex-runtimes\codex-primary-runtime\dependencies\node\node_modules\playwright\index.mjs。Edge 已存在：C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe。不下载浏览器，不依赖无权限读取的 Chrome。
+- 本机 PATH 不含 dsh，但 `node scripts\dsh-isolated.mjs --resolve-bin` 成功定位官方 CLI：%USERPROFILE%\AppData\Roaming\npm\node_modules\@deepseek-ai\dsh\lib\bin.js。已读取对应 package.json，版本 0.1.1-rc.2。不把 PATH 缺失误判成需要安装。
+- npx 可用；本机已有 Playwright：%USERPROFILE%\.cache\codex-runtimes\codex-primary-runtime\dependencies\node\node_modules\playwright\index.mjs。Edge 已存在：C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe。不下载浏览器，不依赖无权限读取的 Chrome。
 - 真实 Profile 仅只读枚举 package.json：包含 dsh-better-sidebar 0.15.2，以及主题、插件门、上下文等其他 Bundle。此次两种受控组合的结果不代表该真实 Profile 全部插件组合兼容。
 
 ### 验证与权限边界
@@ -36,12 +36,12 @@
 
 仅新增以下测试/验证资产，保持业务源码及旧验证器不变：
 
-1. D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\scripts\verify-oasis-api-phase4.mjs
-2. D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\tests\fixtures\oasis-api-phase4-server.mjs
-3. D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\tests\integration\oasis-api-phase4-browser.test.mjs
-4. D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\tests\scripts\oasis-api-phase4-contract.test.mjs
+1. %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\scripts\verify-oasis-api-phase4.mjs
+2. %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\tests\fixtures\oasis-api-phase4-server.mjs
+3. %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\tests\integration\oasis-api-phase4-browser.test.mjs
+4. %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\tests\scripts\oasis-api-phase4-contract.test.mjs
 
-新证据根：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase4-2026-09-02。每次尝试使用全新 `attempt-001`、`attempt-002` 等目录，存在即拒绝；保存 target-contract、commands、input-hashes、filesystem、host、browser、fixture、evidence-ledger、audit-report。
+新证据根：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase4-2026-09-02。每次尝试使用全新 `attempt-001`、`attempt-002` 等目录，存在即拒绝；保存 target-contract、commands、input-hashes、filesystem、host、browser、fixture、evidence-ledger、audit-report。
 
 运行根使用系统临时目录下 `oasis-dsh-p4-*` 全新 ASCII 路径（mkdtemp），每种 Host 模式独立 Home/浏览器数据/存储/Workspace/包副本/npm 缓存/pnpm store。DSH_HOME 指向其中 Home，所有路径先经 realpath/lstat 和 validateIsolatedHome 验证。不复用项目默认 .dsh-test、旧证据目录或真实 Profile。
 
@@ -50,7 +50,7 @@
 ## Task 0：冻结与红灯验证
 
 1. 重新确认 Git HEAD/暂存区、全部 tracked 与未跟踪已有文件的 SHA、API 文档 SHA 和第三批冻结输入。保存新 attempt 基线，禁止 reset/restore/stash/stage/commit。
-2. 对真实 C:\Users\TinaD\.dsh 做路径/文件内容哈希强基线；凭据文件只计算哈希，不解析、打印或复制其内容。
+2. 对真实 %USERPROFILE%\.dsh 做路径/文件内容哈希强基线；凭据文件只计算哈希，不解析、打印或复制其内容。
 3. 写 node:test 红灯：证据目录已存在、Home 跨入真实 Profile、reparse 目标跨界、两个 Host 共用存储、非 loopback API 配置、意外真实凭据继承、离线依赖缺失均必须拒绝；fixture 必须守住九端点及 create 五字段、无日志正文/认证头。
 4. 再实现最小 fixture/runner，逐项转绿。禁止通过跳过测试或放宽 schema 获得绿色结果。
 

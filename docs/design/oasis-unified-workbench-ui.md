@@ -119,7 +119,7 @@ V3.1 只展开“权利要求书生成”作为首个业务切片；其他任务
 ## 6. 原型交互
 
 文件：
-D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\design\oasis-unified-workbench-ui.html
+%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\design\oasis-unified-workbench-ui.html
 
 可操作项：
 
@@ -143,9 +143,9 @@ V3.1 提供两个确定性预览入口：
 
 对应截图保存到；V2/V3 预览继续保留：
 
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\design\previews\oasis-ui-v3.1-function-selector.png
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\design\previews\oasis-ui-v3.1-input-result-wide.png
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\design\previews\oasis-ui-v3.1-input-result-narrow.png
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\design\previews\oasis-ui-v3.1-function-selector.png
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\design\previews\oasis-ui-v3.1-input-result-wide.png
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\design\previews\oasis-ui-v3.1-input-result-narrow.png
 
 ## 7. 明确不在本轮原型中的内容
 

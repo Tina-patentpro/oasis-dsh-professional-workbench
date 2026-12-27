@@ -4,8 +4,8 @@
 -------------------------------------------------------------------------------
 
   Started : 2026830 10:39:53
-   Source : D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\
-     Dest : C:\Users\TinaD\AppData\Local\Temp\oasis-portability-copy-20260830-renamed\
+   Source : %OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\
+     Dest : %USERPROFILE%\AppData\Local\Temp\oasis-portability-copy-20260830-renamed\
 
     Files : *.*
 	    
@@ -20,18 +20,18 @@
 
 ------------------------------------------------------------------------------
 
-	  New Dir          2	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\
+	  New Dir          2	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\
 	    New File  		      54	.gitignore100%  
 	    New File  		    6693	README.md100%  
-	  New Dir          0	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\.dsh\
-	  New Dir          0	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\.dsh\skills\
-	  New Dir          1	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\.dsh\skills\dsh-plugin-development\
+	  New Dir          0	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\.dsh\
+	  New Dir          0	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\.dsh\skills\
+	  New Dir          1	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\.dsh\skills\dsh-plugin-development\
 	    New File  		    5386	SKILL.md100%  
-	  New Dir          1	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\.dsh\skills\dsh-plugin-development\references\
+	  New Dir          1	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\.dsh\skills\dsh-plugin-development\references\
 	    New File  		   10966	official-contracts.md100%  
-	  New Dir          1	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\.dsh\skills\oasis-rd-intake\
+	  New Dir          1	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\.dsh\skills\oasis-rd-intake\
 	    New File  		    1537	SKILL.md100%  
-	  New Dir         14	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\
+	  New Dir         14	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\
 	    New File  		   45509	PRD-DSH√‚∑—π§◊˜Ã®.md100%  
 	    New File  		   33636	…Ã“µ∑Ω∞∏-◊®“µƒ‹¡¶API”Î√‚∑—DSHπ§◊˜Ã®.md100%  
 	    New File  		    7049	µ⁄“ª÷‹-DSH≤Âº˛ºº ı—È÷§º«¬º.md100%  
@@ -46,10 +46,10 @@
 	    New File  		    3906	µ⁄∂˛÷‹-≥÷æ√ªØ—È÷§±®∏Ê.md100%  
 	    New File  		    4384	µ⁄∂˛÷‹-µ⁄“ª∂˛≈˙–ﬁ∏¥∏¥…Û±®∏Ê.md100%  
 	    New File  		    8930	µ⁄∂˛÷‹-µ⁄“ª∂˛≈˙»´√Ê…Ûº∆±®∏Ê.md100%  
-	  New Dir          1	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\design\
+	  New Dir          1	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\design\
 	    New File  		    1661	oasis-layout-adapter-contract.md100%  
-	  New Dir          0	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\
-	  New Dir         62	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week1-audit-2026-08-23\
+	  New Dir          0	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\
+	  New Dir         62	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week1-audit-2026-08-23\
 	    New File  		     639	build.txt100%  
 	    New File  		    1322	client-http-body.js100%  
 	    New File  		     202	client-http-headers.txt100%  
@@ -112,11 +112,11 @@
 	    New File  		       9	workspace-session-create-http.txt100%  
 	    New File  		     190	workspace-session-create-request.json100%  
 	    New File  		     189	workspace-session-create-response.json100%  
-	  New Dir          3	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week1-audit-remediation-2026-08-24\
+	  New Dir          3	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week1-audit-remediation-2026-08-24\
 	    New File  		    1369	cleanup-failed-isolated-homes.ps1100%  
 	    New File  		     935	cleanup-generated-fixture-deps.ps1100%  
 	    New File  		    3980	evidence-ledger.md100%  
-	  New Dir         10	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week1-audit-remediation-2026-08-24\baseline\
+	  New Dir         10	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week1-audit-remediation-2026-08-24\baseline\
 	    New File  		     340	baseline-summary-after.json100%  
 	    New File  		     340	baseline-summary.json100%  
 	    New File  		    3488	capture-baseline.mjs100%  
@@ -127,7 +127,7 @@
 	    New File  		    8067	source-delta.json100%  
 	    New File  		    7295	source-hashes-after.tsv100%  
 	    New File  		    5792	source-hashes-before.tsv100%  
-	  New Dir         13	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week1-audit-remediation-2026-08-24\browser\
+	  New Dir         13	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week1-audit-remediation-2026-08-24\browser\
 	    New File  		       3	console-problems.json100%  
 	    New File  		     817	initial-body.txt100%  
 	    New File  		    9520	layout-geometry.json100%  
@@ -141,7 +141,7 @@
 	    New File  		       3	page-errors.json100%  
 	    New File  		     181	plugin-responses.json100%  
 	    New File  		   12561	treeitems.json100%  
-	  New Dir         17	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week1-audit-remediation-2026-08-24\runtime\
+	  New Dir         17	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week1-audit-remediation-2026-08-24\runtime\
 	    New File  		     445	cleanup-final.txt100%  
 	    New File  		   12304	package-verify-final.txt100%  
 	    New File  		     202	profile-baseline-compare-final.txt100%  
@@ -159,14 +159,14 @@
 	    New File  		     315	verifier-plugin-add.txt100%  
 	    New File  		  107701	verifier-rpc.json100%  
 	    New File  		     268	verifier-slot-probe-add.txt100%  
-	  New Dir          1	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week1-comprehensive-audit-2026-08-24\
+	  New Dir          1	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week1-comprehensive-audit-2026-08-24\
 	    New File  		    3775	evidence-ledger.md100%  
-	  New Dir          4	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week1-comprehensive-audit-2026-08-24\baseline\
+	  New Dir          4	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week1-comprehensive-audit-2026-08-24\baseline\
 	    New File  		     625	environment.txt100%  
 	    New File  		     230	processes-and-temp-before.txt100%  
 	    New File  		   16466	profile-hashes-before.tsv100%  
 	    New File  		    8403	source-hashes-before.tsv100%  
-	  New Dir          8	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week1-comprehensive-audit-2026-08-24\browser\
+	  New Dir          8	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week1-comprehensive-audit-2026-08-24\browser\
 	    New File  		       3	console-problems.json100%  
 	    New File  		     809	initial-body.txt100%  
 	    New File  		   42707	live-slot-subtrees.json100%  
@@ -175,7 +175,7 @@
 	    New File  		       3	page-errors.json100%  
 	    New File  		     182	plugin-responses.json100%  
 	    New File  		   12561	treeitems.json100%  
-	  New Dir          7	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week1-comprehensive-audit-2026-08-24\final\
+	  New Dir          7	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week1-comprehensive-audit-2026-08-24\final\
 	    New File  		     494	audit-closure.txt100%  
 	    New File  		     204	cleanup.txt100%  
 	    New File  		      28	evidence-credential-scan.txt100%  
@@ -183,7 +183,7 @@
 	    New File  		    7064	product-source-hashes-after.tsv100%  
 	    New File  		     313	profile-compare.txt100%  
 	    New File  		   16466	profile-hashes-after.tsv100%  
-	  New Dir         18	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week1-comprehensive-audit-2026-08-24\runtime\
+	  New Dir         18	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week1-comprehensive-audit-2026-08-24\runtime\
 	    New File  		      68	frozen-install-offline.txt100%  
 	    New File  		     169	full-verifier-console.txt100%  
 	    New File  		    8731	package-verify.txt100%  
@@ -202,14 +202,14 @@
 	    New File  		     307	verifier-plugin-add.txt100%  
 	    New File  		  106422	verifier-rpc.json100%  
 	    New File  		     261	verifier-slot-probe-add.txt100%  
-	  New Dir          6	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week1-comprehensive-audit-2026-08-24\static\
+	  New Dir          6	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week1-comprehensive-audit-2026-08-24\static\
 	    New File  		      74	credential-scan.txt100%  
 	    New File  		       4	empty-request.json100%  
 	    New File  		     791	ipv6-loopback-challenge.txt100%  
 	    New File  		      66	wrapper-real-home-challenge.txt100%  
 	    New File  		    1391	wrapper-shell-challenge.mjs100%  
 	    New File  		     118	wrapper-shell-challenge.txt100%  
-	  New Dir         10	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week1-supplement-2026-08-24\
+	  New Dir         10	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week1-supplement-2026-08-24\
 	    New File  		     838	environment.txt100%  
 	    New File  		    5435	evidence-ledger.md100%  
 	    New File  		   12379	profile-hashes-after.txt100%  
@@ -220,7 +220,7 @@
 	    New File  		    2443	source-diff-summary.txt100%  
 	    New File  		    6308	source-hashes-after.txt100%  
 	    New File  		    3228	source-hashes-before.txt100%  
-	  New Dir          9	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week1-supplement-2026-08-24\browser\
+	  New Dir          9	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week1-supplement-2026-08-24\browser\
 	    New File  		       3	console-problems.json100%  
 	    New File  		     832	initial-body.txt100%  
 	    New File  		    3675	live-slot-subtree.json100%  
@@ -230,7 +230,7 @@
 	    New File  		       3	page-errors.json100%  
 	    New File  		     181	plugin-responses.json100%  
 	    New File  		   11216	treeitems.json100%  
-	  New Dir         34	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week1-supplement-2026-08-24\runtime\
+	  New Dir         34	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week1-supplement-2026-08-24\runtime\
 	    New File  		     833	browser-project-switch-red.txt100%  
 	    New File  		     142	cleanup-final.txt100%  
 	    New File  		     543	cleanup-pending.txt100%  
@@ -265,10 +265,10 @@
 	    New File  		     195	workspace-session-create-request.json100%  
 	    New File  		     243	workspace-session-create-response.json100%  
 	    New File  		       9	workspace-session-create.stderr.txt100%  
-	  New Dir          2	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week2-audit-2026-08-25\
+	  New Dir          2	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week2-audit-2026-08-25\
 	    New File  		    2669	audit-status-card.md100%  
 	    New File  		    1556	capture-audit-baseline.mjs100%  
-	  New Dir          8	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week2-audit-2026-08-25\baseline\
+	  New Dir          8	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week2-audit-2026-08-25\baseline\
 	    New File  		     178	product-compare.txt100%  
 	    New File  		   14934	product-hashes-after.tsv100%  
 	    New File  		   14934	product-hashes-before.tsv100%  
@@ -277,9 +277,9 @@
 	    New File  		  134029	profile-hashes-before.tsv100%  
 	    New File  		     397	summary-after.json100%  
 	    New File  		     397	summary-before.json100%  
-	  New Dir          1	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week2-audit-2026-08-25\review\
+	  New Dir          1	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week2-audit-2026-08-25\review\
 	    New File  		    3047	requirements-traceability.md100%  
-	  New Dir         13	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week2-audit-2026-08-25\verification\
+	  New Dir         13	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week2-audit-2026-08-25\verification\
 	    New File  		    1085	client-response-validation-probe.test.mjs100%  
 	    New File  		    1169	client-response-validation-probe.txt100%  
 	    New File  		      53	frozen-offline-install.txt100%  
@@ -293,9 +293,9 @@
 	    New File  		    1328	toolchain-snapshot.json100%  
 	    New File  		    1383	toolchain-snapshot.mjs100%  
 	    New File  		    2060	verification-summary.json100%  
-	  New Dir          1	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week2-implementation-2026-08-25\
+	  New Dir          1	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week2-implementation-2026-08-25\
 	    New File  		    3490	evidence-ledger.md100%  
-	  New Dir          9	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week2-implementation-2026-08-25\baseline\
+	  New Dir          9	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week2-implementation-2026-08-25\baseline\
 	    New File  		    1048	baseline-summary-after.json100%  
 	    New File  		    1048	baseline-summary-before.json100%  
 	    New File  		    2594	capture-baseline.mjs100%  
@@ -305,7 +305,7 @@
 	    New File  		    7295	source-hashes-before.tsv100%  
 	    New File  		    1235	toolchain-after.json100%  
 	    New File  		    1235	toolchain-before.json100%  
-	  New Dir         24	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week2-implementation-2026-08-25\runtime\
+	  New Dir         24	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week2-implementation-2026-08-25\runtime\
 	    New File  		     739	build-after-host.txt100%  
 	    New File  		     666	client-build-green.txt100%  
 	    New File  		   16341	client-package-tests-first.txt100%  
@@ -330,8 +330,8 @@
 	    New File  		    1531	rpc-green.txt100%  
 	    New File  		    1672	rpc-red.txt100%  
 	    New File  		      53	toolchain-repair-frozen-install.txt100%  
-	  New Dir          0	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week2-persistence-2026-08-25\
-	  New Dir         10	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week2-persistence-2026-08-25\browser\
+	  New Dir          0	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week2-persistence-2026-08-25\
+	  New Dir         10	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week2-persistence-2026-08-25\browser\
 	    New File  		       3	console-problems.json100%  
 	    New File  		     219	final-ui-state.json100%  
 	    New File  		   51464	host2-expanded.png100%  
@@ -342,7 +342,7 @@
 	    New File  		    1385	layouts.json100%  
 	    New File  		       3	page-errors.json100%  
 	    New File  		     378	plugin-responses.json100%  
-	  New Dir         22	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week2-persistence-2026-08-25\runtime\
+	  New Dir         22	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week2-persistence-2026-08-25\runtime\
 	    New File  		      69	browser-launch-failed-isolated-home.txt100%  
 	    New File  		     380	browser-tap.txt100%  
 	    New File  		     958	build.txt100%  
@@ -365,19 +365,19 @@
 	    New File  		  134029	real-profile-before.tsv100%  
 	    New File  		     380	real-profile-compare.json100%  
 	    New File  		      69	session-visibility-failed-isolated-home.txt100%  
-	  New Dir          4	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week2-repair-2026-08-25\
+	  New Dir          4	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week2-repair-2026-08-25\
 	    New File  		    1712	allowed-changes.txt100%  
 	    New File  		    3774	capture-repair-baseline.mjs100%  
 	    New File  		    1089	repair-status-card.md100%  
 	    New File  		    2843	verify-static.mjs100%  
-	  New Dir          6	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week2-repair-2026-08-25\baseline\
+	  New Dir          6	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week2-repair-2026-08-25\baseline\
 	    New File  		   16071	product-hashes-after.tsv100%  
 	    New File  		   15210	product-hashes-before.tsv100%  
 	    New File  		  134029	profile-hashes-after.tsv100%  
 	    New File  		  134029	profile-hashes-before.tsv100%  
 	    New File  		    1387	summary-after.json100%  
 	    New File  		    1388	summary-before.json100%  
-	  New Dir         21	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week2-repair-2026-08-25\runtime\
+	  New Dir         21	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week2-repair-2026-08-25\runtime\
 	    New File  		     939	baseline-core-green.txt100%  
 	    New File  		    1600	baseline-core-red.txt100%  
 	    New File  		    2267	budgets-green.txt100%  
@@ -399,10 +399,10 @@
 	    New File  		    4973	root-tests-final.txt100%  
 	    New File  		    4978	root-tests.txt100%  
 	    New File  		     300	static-scan.json100%  
-	  New Dir          2	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-audit-2026-08-29\
+	  New Dir          2	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-audit-2026-08-29\
 	    New File  		    2100	audit-ledger.json100%  
 	    New File  		    9659	audit-report.md100%  
-	  New Dir         18	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-audit-2026-08-29\baseline\
+	  New Dir         18	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-audit-2026-08-29\baseline\
 	    New File  		     409	after-attempt1-failure.txt100%  
 	    New File  		    1332	audit-copy-comparison.json100%  
 	    New File  		    1357	browser-audit-copy-comparison.json100%  
@@ -421,13 +421,13 @@
 	    New File  		    2301	verify-audit-copy.mjs100%  
 	    New File  		     523	workspace-contracts-after.json100%  
 	    New File  		     523	workspace-contracts-before.json100%  
-	  New Dir          2	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-audit-2026-08-29\package\
+	  New Dir          2	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-audit-2026-08-29\package\
 	    New File  		  219859	oasis-professional-service-0.0.1.tgz100%  
 	    New File  		   10837	package-audit.json100%  
-	  New Dir          2	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-audit-2026-08-29\package-original\
+	  New Dir          2	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-audit-2026-08-29\package-original\
 	    New File  		  219517	oasis-professional-service-0.0.1.tgz100%  
 	    New File  		   10700	package-audit.json100%  
-	  New Dir          7	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-audit-2026-08-29\probes\
+	  New Dir          7	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-audit-2026-08-29\probes\
 	    New File  		     903	better-sidebar-compatibility-output.json100%  
 	    New File  		    2132	better-sidebar-compatibility-probe.mjs100%  
 	    New File  		     717	result-integrity-output-v2.json100%  
@@ -435,7 +435,7 @@
 	    New File  		    3903	result-integrity-probe.mjs100%  
 	    New File  		     133	store-dispose-output.json100%  
 	    New File  		    1415	store-dispose-probe.mjs100%  
-	  New Dir         16	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-audit-2026-08-29\runtime\
+	  New Dir         16	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-audit-2026-08-29\runtime\
 	    New File  		    5272	git-diff-check.txt100%  
 	    New File  		      41	git-head-final.txt100%  
 	    New File  		    5056	git-status-final.txt100%  
@@ -452,14 +452,14 @@
 	    New File  		    1702	week1-verifier.txt100%  
 	    New File  		     162	week2-verifier.txt100%  
 	    New File  		     161	week3-verifier.txt100%  
-	  New Dir          0	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-audit-2026-08-29\week1\
-	  New Dir          5	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-audit-2026-08-29\week1\browser\
+	  New Dir          0	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-audit-2026-08-29\week1\
+	  New Dir          5	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-audit-2026-08-29\week1\browser\
 	    New File  		       3	console-problems.json100%  
 	    New File  		     838	initial-body.txt100%  
 	    New File  		       3	layout-geometry.json100%  
 	    New File  		       3	page-errors.json100%  
 	    New File  		     181	plugin-responses.json100%  
-	  New Dir         10	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-audit-2026-08-29\week1\runtime\
+	  New Dir         10	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-audit-2026-08-29\week1\runtime\
 	    New File  		   1.8 m	profile-hashes-verifier-after.txt 52%  100%  
 	    New File  		   1.8 m	profile-hashes-verifier-before.txt 52%  100%  
 	    New File  		    1037	verifier-build.txt100%  
@@ -470,8 +470,8 @@
 	    New File  		    1002	verifier-plugin-add.txt100%  
 	    New File  		  106858	verifier-rpc.json100%  
 	    New File  		     892	verifier-slot-probe-add.txt100%  
-	  New Dir          0	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-audit-2026-08-29\week1-attempt2\
-	  New Dir         13	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-audit-2026-08-29\week1-attempt2\browser\
+	  New Dir          0	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-audit-2026-08-29\week1-attempt2\
+	  New Dir         13	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-audit-2026-08-29\week1-attempt2\browser\
 	    New File  		       3	console-problems.json100%  
 	    New File  		     817	initial-body.txt100%  
 	    New File  		    9522	layout-geometry.json100%  
@@ -485,7 +485,7 @@
 	    New File  		       3	page-errors.json100%  
 	    New File  		     181	plugin-responses.json100%  
 	    New File  		   12561	treeitems.json100%  
-	  New Dir         11	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-audit-2026-08-29\week1-attempt2\runtime\
+	  New Dir         11	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-audit-2026-08-29\week1-attempt2\runtime\
 	    New File  		   1.8 m	profile-hashes-verifier-after.txt 52%  100%  
 	    New File  		   1.8 m	profile-hashes-verifier-before.txt 52%  100%  
 	    New File  		     354	verifier-browser-tap.txt100%  
@@ -497,8 +497,8 @@
 	    New File  		    1026	verifier-plugin-add.txt100%  
 	    New File  		  106962	verifier-rpc.json100%  
 	    New File  		     916	verifier-slot-probe-add.txt100%  
-	  New Dir          0	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-audit-2026-08-29\week2\
-	  New Dir         10	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-audit-2026-08-29\week2\browser\
+	  New Dir          0	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-audit-2026-08-29\week2\
+	  New Dir         10	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-audit-2026-08-29\week2\browser\
 	    New File  		       3	console-problems.json100%  
 	    New File  		     219	final-ui-state.json100%  
 	    New File  		   61471	host2-expanded.png100%  
@@ -509,7 +509,7 @@
 	    New File  		    1379	layouts.json100%  
 	    New File  		       3	page-errors.json100%  
 	    New File  		     381	plugin-responses.json100%  
-	  New Dir         19	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-audit-2026-08-29\week2\runtime\
+	  New Dir         19	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-audit-2026-08-29\week2\runtime\
 	    New File  		     379	browser-tap.txt100%  
 	    New File  		    1061	build.txt100%  
 	    New File  		   16090	dump-config.yml100%  
@@ -529,8 +529,8 @@
 	    New File  		   1.8 m	real-profile-after.tsv 52%  100%  
 	    New File  		   1.8 m	real-profile-before.tsv 52%  100%  
 	    New File  		     384	real-profile-compare.json100%  
-	  New Dir          0	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-audit-2026-08-29\week3\
-	  New Dir          8	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-audit-2026-08-29\week3\browser\
+	  New Dir          0	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-audit-2026-08-29\week3\
+	  New Dir          8	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-audit-2026-08-29\week3\browser\
 	    New File  		   31911	browser-requests.json100%  
 	    New File  		       3	console-problems.json100%  
 	    New File  		    3210	layouts.json100%  
@@ -539,7 +539,7 @@
 	    New File  		     688	native-node-identity.json100%  
 	    New File  		       3	page-errors.json100%  
 	    New File  		     253	plugin-responses.json100%  
-	  New Dir         10	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-audit-2026-08-29\week3\filesystem\
+	  New Dir         10	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-audit-2026-08-29\week3\filesystem\
 	    New File  		   1.8 m	real-profile-after.tsv 52%  100%  
 	    New File  		   1.8 m	real-profile-before.tsv 52%  100%  
 	    New File  		     358	real-profile-compare.json100%  
@@ -550,7 +550,7 @@
 	    New File  		     325	workspace-b-after.tsv100%  
 	    New File  		     325	workspace-b-before.tsv100%  
 	    New File  		    5341	workspace-diff.json100%  
-	  New Dir         19	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-audit-2026-08-29\week3\runtime\
+	  New Dir         19	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-audit-2026-08-29\week3\runtime\
 	    New File  		      31	bootstrap-host.txt100%  
 	    New File  		     230	bootstrap-identities.json100%  
 	    New File  		      22	bootstrap-port-closed.txt100%  
@@ -570,8 +570,8 @@
 	    New File  		     926	plugin-add-session-visibility-probe.txt100%  
 	    New File  		     916	plugin-add-slot-probe.txt100%  
 	    New File  		     367	seeded-v1-summary.json100%  
-	  New Dir          0	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-audit-remediation-2026-08-29\
-	  New Dir         12	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-audit-remediation-2026-08-29\batch-a\
+	  New Dir          0	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-audit-remediation-2026-08-29\
+	  New Dir         12	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-audit-remediation-2026-08-29\batch-a\
 	    New File  		    1335	baseline.json100%  
 	    New File  		     573	capture-notes.md100%  
 	    New File  		    1340	field-consumer-contract.md100%  
@@ -584,7 +584,7 @@
 	    New File  		   29373	red-root-focused.txt100%  
 	    New File  		    1509	red-test-summary.json100%  
 	    New File  		    1068	target-contract.md100%  
-	  New Dir         10	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-audit-remediation-2026-08-29\batch-b\
+	  New Dir         10	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-audit-remediation-2026-08-29\batch-b\
 	    New File  		    1830	capture-v1-golden.mjs100%  
 	    New File  		    3470	green-focused.txt100%  
 	    New File  		   38869	green-package-excluding-known-reds.txt100%  
@@ -595,7 +595,7 @@
 	    New File  		     620	v1-golden-after.json100%  
 	    New File  		     620	v1-golden-before.json100%  
 	    New File  		    1653	verification-summary.json100%  
-	  New Dir         11	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-audit-remediation-2026-08-29\batch-c\
+	  New Dir         11	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-audit-remediation-2026-08-29\batch-c\
 	    New File  		     988	better-sidebar-contract.json100%  
 	    New File  		    1003	build.txt100%  
 	    New File  		    7230	green-focused.txt100%  
@@ -607,7 +607,7 @@
 	    New File  		    1405	root-cause.md100%  
 	    New File  		    2698	scope-review.md100%  
 	    New File  		    2059	verification-summary.json100%  
-	  New Dir         10	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-audit-remediation-2026-08-29\batch-d\
+	  New Dir         10	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-audit-remediation-2026-08-29\batch-d\
 	    New File  		    1003	build.txt100%  
 	    New File  		    5542	green-focused.txt100%  
 	    New File  		    4325	package-dry-run.json100%  
@@ -618,16 +618,16 @@
 	    New File  		   29165	root-w3a04-known-red.txt100%  
 	    New File  		    2478	scope-review.md100%  
 	    New File  		    1792	verification-summary.json100%  
-	  New Dir          6	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-audit-remediation-2026-08-29\batch-e\
+	  New Dir          6	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-audit-remediation-2026-08-29\batch-e\
 	    New File  		     601	green-portable-workspace-contract.txt100%  
 	    New File  		   49255	package-verify-escalated.txt100%  
 	    New File  		   46802	package-verify.txt100%  
 	    New File  		   16949	red-portable-workspace-contract.txt100%  
 	    New File  		       0	renamed-copy-robocopy.txt100%  
 	    New File  		    6721	root-script-tests.txt100%  
-	  New Dir          1	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-reaudit-2026-08-26\
+	  New Dir          1	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-reaudit-2026-08-26\
 	    New File  		    1827	evidence-ledger.md100%  
-	  New Dir         15	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-reaudit-2026-08-26\baseline\
+	  New Dir         15	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-reaudit-2026-08-26\baseline\
 	    New File  		    4555	baseline-summary-after.json100%  
 	    New File  		    4556	baseline-summary-before.json100%  
 	    New File  		    5318	capture-reaudit-baseline.mjs100%  
@@ -643,35 +643,35 @@
 	    New File  		   12204	toolchain-before.json100%  
 	    New File  		     523	workspace-contracts-after.json100%  
 	    New File  		     523	workspace-contracts-before.json100%  
-	  New Dir          5	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-reaudit-2026-08-26\findings\
+	  New Dir          5	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-reaudit-2026-08-26\findings\
 	    New File  		    3172	findings-register.md100%  
 	    New File  		    3096	requirements-traceability.md100%  
 	    New File  		    2051	stored-evidence-integrity-probe.test.mjs100%  
 	    New File  		    2987	writeback-committed-cleanup-probe.test.mjs100%  
 	    New File  		    2880	writeback-junction-swap-probe.test.mjs100%  
-	  New Dir          3	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-reaudit-2026-08-26\package\
+	  New Dir          3	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-reaudit-2026-08-26\package\
 	    New File  		   10679	package-audit.json100%  
 	    New File  		     429	run-npm-pack.cmd100%  
 	    New File  		     304	run-package-verify.cmd100%  
-	  New Dir          1	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-reaudit-2026-08-26\package\npm-cache\
+	  New Dir          1	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-reaudit-2026-08-26\package\npm-cache\
 	    New File  		       0	_update-notifier-last-checked
-	  New Dir          0	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-reaudit-2026-08-26\package\npm-cache\_cacache\
-	  New Dir          0	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-reaudit-2026-08-26\package\npm-cache\_cacache\content-v2\
-	  New Dir          0	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-reaudit-2026-08-26\package\npm-cache\_cacache\content-v2\sha512\
-	  New Dir          0	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-reaudit-2026-08-26\package\npm-cache\_cacache\content-v2\sha512\31\
-	  New Dir          1	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-reaudit-2026-08-26\package\npm-cache\_cacache\content-v2\sha512\31\38\
+	  New Dir          0	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-reaudit-2026-08-26\package\npm-cache\_cacache\
+	  New Dir          0	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-reaudit-2026-08-26\package\npm-cache\_cacache\content-v2\
+	  New Dir          0	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-reaudit-2026-08-26\package\npm-cache\_cacache\content-v2\sha512\
+	  New Dir          0	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-reaudit-2026-08-26\package\npm-cache\_cacache\content-v2\sha512\31\
+	  New Dir          1	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-reaudit-2026-08-26\package\npm-cache\_cacache\content-v2\sha512\31\38\
 	    New File  		  219313	6a7e984fb9392136cb4d929adcb2f52e96175a4b83357d13faf02524925ec6306b7119180c2473ab8b9058fa1e24e65d36090856fcac718791e03f7ec269100%  
-	  New Dir          0	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-reaudit-2026-08-26\package\npm-cache\_cacache\index-v5\
-	  New Dir          0	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-reaudit-2026-08-26\package\npm-cache\_cacache\index-v5\18\
-	  New Dir          1	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-reaudit-2026-08-26\package\npm-cache\_cacache\index-v5\18\76\
+	  New Dir          0	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-reaudit-2026-08-26\package\npm-cache\_cacache\index-v5\
+	  New Dir          0	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-reaudit-2026-08-26\package\npm-cache\_cacache\index-v5\18\
+	  New Dir          1	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-reaudit-2026-08-26\package\npm-cache\_cacache\index-v5\18\76\
 	    New File  		     614	b463751187c21f74aaaf2faa57c7ebac9d83cfdc80dd9a208934fe04d010100%  
-	  New Dir          0	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-reaudit-2026-08-26\package\npm-cache\_cacache\tmp\
-	  New Dir          2	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-reaudit-2026-08-26\package\npm-cache\_logs\
+	  New Dir          0	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-reaudit-2026-08-26\package\npm-cache\_cacache\tmp\
+	  New Dir          2	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-reaudit-2026-08-26\package\npm-cache\_logs\
 	    New File  		    1381	2026-08-26T09_35_37_113Z-debug-0.log100%  
 	    New File  		    1390	2026-08-26T09_54_53_581Z-debug-0.log100%  
-	  New Dir          1	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-reaudit-2026-08-26\package\tarball\
+	  New Dir          1	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-reaudit-2026-08-26\package\tarball\
 	    New File  		  219313	oasis-professional-service-0.0.1.tgz100%  
-	  New Dir         23	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-reaudit-2026-08-26\runtime\
+	  New Dir         23	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-reaudit-2026-08-26\runtime\
 	    New File  		     211	baseline-after.txt100%  
 	    New File  		    5307	git-diff-check.txt100%  
 	    New File  		    3868	npm-pack.json100%  
@@ -695,11 +695,11 @@
 	    New File  		     163	week3-verifier.txt100%  
 	    New File  		    1188	writeback-committed-cleanup-red.txt100%  
 	    New File  		    1114	writeback-junction-swap-red.txt100%  
-	  New Dir          0	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-reaudit-2026-08-26\week1\
-	  New Dir          0	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-reaudit-2026-08-26\week1\browser\
-	  New Dir          0	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-reaudit-2026-08-26\week1\runtime\
-	  New Dir          0	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-reaudit-2026-08-26\week1-profile-web\
-	  New Dir         13	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-reaudit-2026-08-26\week1-profile-web\browser\
+	  New Dir          0	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-reaudit-2026-08-26\week1\
+	  New Dir          0	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-reaudit-2026-08-26\week1\browser\
+	  New Dir          0	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-reaudit-2026-08-26\week1\runtime\
+	  New Dir          0	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-reaudit-2026-08-26\week1-profile-web\
+	  New Dir         13	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-reaudit-2026-08-26\week1-profile-web\browser\
 	    New File  		       3	console-problems.json100%  
 	    New File  		     817	initial-body.txt100%  
 	    New File  		    9496	layout-geometry.json100%  
@@ -713,7 +713,7 @@
 	    New File  		       3	page-errors.json100%  
 	    New File  		     181	plugin-responses.json100%  
 	    New File  		   12561	treeitems.json100%  
-	  New Dir         11	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-reaudit-2026-08-26\week1-profile-web\runtime\
+	  New Dir         11	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-reaudit-2026-08-26\week1-profile-web\runtime\
 	    New File  		   1.5 m	profile-hashes-verifier-after.txt 65%  100%  
 	    New File  		   1.5 m	profile-hashes-verifier-before.txt 65%  100%  
 	    New File  		     354	verifier-browser-tap.txt100%  
@@ -725,8 +725,8 @@
 	    New File  		     925	verifier-plugin-add.txt100%  
 	    New File  		  106422	verifier-rpc.json100%  
 	    New File  		     875	verifier-slot-probe-add.txt100%  
-	  New Dir          0	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-reaudit-2026-08-26\week2\
-	  New Dir         10	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-reaudit-2026-08-26\week2\browser\
+	  New Dir          0	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-reaudit-2026-08-26\week2\
+	  New Dir         10	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-reaudit-2026-08-26\week2\browser\
 	    New File  		       3	console-problems.json100%  
 	    New File  		     219	final-ui-state.json100%  
 	    New File  		   62961	host2-expanded.png100%  
@@ -737,7 +737,7 @@
 	    New File  		    1390	layouts.json100%  
 	    New File  		       3	page-errors.json100%  
 	    New File  		     378	plugin-responses.json100%  
-	  New Dir         19	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-reaudit-2026-08-26\week2\runtime\
+	  New Dir         19	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-reaudit-2026-08-26\week2\runtime\
 	    New File  		     380	browser-tap.txt100%  
 	    New File  		     960	build.txt100%  
 	    New File  		   16090	dump-config.yml100%  
@@ -757,8 +757,8 @@
 	    New File  		   1.8 m	real-profile-after.tsv 53%  100%  
 	    New File  		   1.8 m	real-profile-before.tsv 53%  100%  
 	    New File  		     384	real-profile-compare.json100%  
-	  New Dir          0	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-reaudit-2026-08-26\week3\
-	  New Dir          8	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-reaudit-2026-08-26\week3\browser\
+	  New Dir          0	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-reaudit-2026-08-26\week3\
+	  New Dir          8	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-reaudit-2026-08-26\week3\browser\
 	    New File  		   31911	browser-requests.json100%  
 	    New File  		       3	console-problems.json100%  
 	    New File  		    3204	layouts.json100%  
@@ -767,7 +767,7 @@
 	    New File  		     688	native-node-identity.json100%  
 	    New File  		       3	page-errors.json100%  
 	    New File  		     253	plugin-responses.json100%  
-	  New Dir         10	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-reaudit-2026-08-26\week3\filesystem\
+	  New Dir         10	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-reaudit-2026-08-26\week3\filesystem\
 	    New File  		   1.8 m	real-profile-after.tsv 53%  100%  
 	    New File  		   1.8 m	real-profile-before.tsv 53%  100%  
 	    New File  		     358	real-profile-compare.json100%  
@@ -778,7 +778,7 @@
 	    New File  		     325	workspace-b-after.tsv100%  
 	    New File  		     325	workspace-b-before.tsv100%  
 	    New File  		    5341	workspace-diff.json100%  
-	  New Dir         19	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-reaudit-2026-08-26\week3\runtime\
+	  New Dir         19	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-comprehensive-reaudit-2026-08-26\week3\runtime\
 	    New File  		      31	bootstrap-host.txt100%  
 	    New File  		     230	bootstrap-identities.json100%  
 	    New File  		      22	bootstrap-port-closed.txt100%  
@@ -798,9 +798,9 @@
 	    New File  		     885	plugin-add-session-visibility-probe.txt100%  
 	    New File  		     875	plugin-add-slot-probe.txt100%  
 	    New File  		     367	seeded-v1-summary.json100%  
-	  New Dir          1	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-25\
+	  New Dir          1	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-25\
 	    New File  		    6455	evidence-ledger.md100%  
-	  New Dir         13	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-25\baseline\
+	  New Dir         13	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-25\baseline\
 	    New File  		    2278	analyze-profile-diff.mjs100%  
 	    New File  		    3162	baseline-summary-after.json100%  
 	    New File  		    3161	baseline-summary-before.json100%  
@@ -814,7 +814,7 @@
 	    New File  		    2096	toolchain-before.json100%  
 	    New File  		     523	workspace-contracts-after.json100%  
 	    New File  		     523	workspace-contracts-before.json100%  
-	  New Dir          7	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-25\runtime\
+	  New Dir          7	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-25\runtime\
 	    New File  		    3938	catalog-service-green.txt100%  
 	    New File  		     842	catalog-service-red.txt100%  
 	    New File  		   22378	package-test.txt100%  
@@ -822,10 +822,10 @@
 	    New File  		   25394	package-verify.txt100%  
 	    New File  		     338	schema-v2-green.txt100%  
 	    New File  		     948	schema-v2-red.txt100%  
-	  New Dir          0	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\
-	  New Dir          1	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task4\
+	  New Dir          0	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\
+	  New Dir          1	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task4\
 	    New File  		    3982	evidence-ledger.md100%  
-	  New Dir         17	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task4\baseline\
+	  New Dir         17	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task4\baseline\
 	    New File  		    3230	baseline-summary-after.json100%  
 	    New File  		    3231	baseline-summary-before.json100%  
 	    New File  		    3860	capture-task4-baseline.mjs100%  
@@ -843,7 +843,7 @@
 	    New File  		    3551	toolchain-before.json100%  
 	    New File  		     523	workspace-contracts-after.json100%  
 	    New File  		     523	workspace-contracts-before.json100%  
-	  New Dir          7	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task4\runtime\
+	  New Dir          7	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task4\runtime\
 	    New File  		   25275	full-test.txt100%  
 	    New File  		    6191	material-service-rpc-green.txt100%  
 	    New File  		   17235	material-service-rpc-red.txt100%  
@@ -851,9 +851,9 @@
 	    New File  		    1624	workspace-materials-green.txt100%  
 	    New File  		    3355	workspace-materials-growth-red.txt100%  
 	    New File  		    1745	workspace-materials-red.txt100%  
-	  New Dir          1	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task5\
+	  New Dir          1	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task5\
 	    New File  		    5002	evidence-ledger.md100%  
-	  New Dir         17	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task5\baseline\
+	  New Dir         17	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task5\baseline\
 	    New File  		    3230	baseline-summary-after.json100%  
 	    New File  		    3231	baseline-summary-before.json100%  
 	    New File  		    3860	capture-task5-baseline.mjs100%  
@@ -871,7 +871,7 @@
 	    New File  		    3835	toolchain-before.json100%  
 	    New File  		     523	workspace-contracts-after.json100%  
 	    New File  		     523	workspace-contracts-before.json100%  
-	  New Dir         16	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task5\runtime\
+	  New Dir         16	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task5\runtime\
 	    New File  		    1392	catalog-output-contract-green.txt100%  
 	    New File  		    3412	catalog-output-contract-red.txt100%  
 	    New File  		   28482	full-test.txt100%  
@@ -888,9 +888,9 @@
 	    New File  		    8966	run-service-repository-red.txt100%  
 	    New File  		      28	runner-purity-audit.txt100%  
 	    New File  		   11694	task5-focused-green.txt100%  
-	  New Dir          1	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task6\
+	  New Dir          1	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task6\
 	    New File  		    6246	evidence-ledger.md100%  
-	  New Dir         15	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task6\baseline\
+	  New Dir         15	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task6\baseline\
 	    New File  		    3230	baseline-summary-after.json100%  
 	    New File  		    3231	baseline-summary-before.json100%  
 	    New File  		    3860	capture-task6-baseline.mjs100%  
@@ -906,7 +906,7 @@
 	    New File  		    3972	toolchain-before.json100%  
 	    New File  		     523	workspace-contracts-after.json100%  
 	    New File  		     523	workspace-contracts-before.json100%  
-	  New Dir         24	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task6\runtime\
+	  New Dir         24	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task6\runtime\
 	    New File  		     101	baseline-after-final.txt100%  
 	    New File  		     101	baseline-after.txt100%  
 	    New File  		     101	baseline-before.txt100%  
@@ -931,9 +931,9 @@
 	    New File  		    7712	writeback-publish-red.txt100%  
 	    New File  		    2648	writeback-recovery-schema-green.txt100%  
 	    New File  		    3346	writeback-recovery-schema-red.txt100%  
-	  New Dir          1	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task7\
+	  New Dir          1	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task7\
 	    New File  		    7280	evidence-ledger.md100%  
-	  New Dir         17	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task7\baseline\
+	  New Dir         17	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task7\baseline\
 	    New File  		    3230	baseline-summary-after.json100%  
 	    New File  		    3231	baseline-summary-before.json100%  
 	    New File  		    3860	capture-task7-baseline.mjs100%  
@@ -951,7 +951,7 @@
 	    New File  		    4109	toolchain-before.json100%  
 	    New File  		     523	workspace-contracts-after.json100%  
 	    New File  		     523	workspace-contracts-before.json100%  
-	  New Dir         10	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task7\runtime\
+	  New Dir         10	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task7\runtime\
 	    New File  		     101	baseline-after-final.txt100%  
 	    New File  		     101	baseline-after.txt100%  
 	    New File  		     106	baseline-before.txt100%  
@@ -962,9 +962,9 @@
 	    New File  		      40	source-diff-final.txt100%  
 	    New File  		     906	static-audit.txt100%  
 	    New File  		    9089	task7-focused.txt100%  
-	  New Dir          1	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task8\
+	  New Dir          1	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task8\
 	    New File  		    5964	evidence-ledger.md100%  
-	  New Dir         15	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task8\baseline\
+	  New Dir         15	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task8\baseline\
 	    New File  		    3076	baseline-summary-after.json100%  
 	    New File  		    3076	baseline-summary-before.json100%  
 	    New File  		    3725	capture-task8-baseline.mjs100%  
@@ -980,11 +980,11 @@
 	    New File  		    4608	toolchain-before.json100%  
 	    New File  		     523	workspace-contracts-after.json100%  
 	    New File  		     523	workspace-contracts-before.json100%  
-	  New Dir          1	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task8\runtime\
+	  New Dir          1	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task8\runtime\
 	    New File  		     273	browser-contract-red.txt100%  
-	  New Dir          1	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task9\
+	  New Dir          1	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task9\
 	    New File  		    3318	evidence-ledger.md100%  
-	  New Dir         14	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task9\baseline\
+	  New Dir         14	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task9\baseline\
 	    New File  		    4472	baseline-summary-after.json100%  
 	    New File  		    4473	baseline-summary-before.json100%  
 	    New File  		    5222	capture-task9-baseline.mjs100%  
@@ -999,17 +999,17 @@
 	    New File  		   10081	toolchain-before.json100%  
 	    New File  		     523	workspace-contracts-after.json100%  
 	    New File  		     523	workspace-contracts-before.json100%  
-	  New Dir          3	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task9\package\
+	  New Dir          3	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task9\package\
 	    New File  		   10661	closure-audit.json100%  
 	    New File  		    3868	npm-pack.json100%  
 	    New File  		  218809	oasis-professional-service-0.0.1.tgz100%  
-	  New Dir          3	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task9\package-final\
+	  New Dir          3	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task9\package-final\
 	    New File  		   10679	closure-audit.json100%  
 	    New File  		    3868	npm-pack.json100%  
 	    New File  		  219313	oasis-professional-service-0.0.1.tgz100%  
-	  New Dir          0	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task9\regression\
-	  New Dir          0	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task9\regression\week1-final\
-	  New Dir         13	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task9\regression\week1-final\browser\
+	  New Dir          0	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task9\regression\
+	  New Dir          0	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task9\regression\week1-final\
+	  New Dir         13	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task9\regression\week1-final\browser\
 	    New File  		       3	console-problems.json100%  
 	    New File  		     817	initial-body.txt100%  
 	    New File  		    9496	layout-geometry.json100%  
@@ -1023,7 +1023,7 @@
 	    New File  		       3	page-errors.json100%  
 	    New File  		     181	plugin-responses.json100%  
 	    New File  		   12561	treeitems.json100%  
-	  New Dir         11	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task9\regression\week1-final\runtime\
+	  New Dir         11	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task9\regression\week1-final\runtime\
 	    New File  		   1.5 m	profile-hashes-verifier-after.txt 65%  100%  
 	    New File  		   1.5 m	profile-hashes-verifier-before.txt 65%  100%  
 	    New File  		     354	verifier-browser-tap.txt100%  
@@ -1035,8 +1035,8 @@
 	    New File  		     925	verifier-plugin-add.txt100%  
 	    New File  		  106422	verifier-rpc.json100%  
 	    New File  		     875	verifier-slot-probe-add.txt100%  
-	  New Dir          0	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task9\regression\week1-green-2\
-	  New Dir          7	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task9\regression\week1-green-2\browser\
+	  New Dir          0	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task9\regression\week1-green-2\
+	  New Dir          7	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task9\regression\week1-green-2\browser\
 	    New File  		       3	console-problems.json100%  
 	    New File  		     817	initial-body.txt100%  
 	    New File  		    2708	layout-geometry.json100%  
@@ -1044,7 +1044,7 @@
 	    New File  		       3	page-errors.json100%  
 	    New File  		     181	plugin-responses.json100%  
 	    New File  		   12561	treeitems.json100%  
-	  New Dir         10	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task9\regression\week1-green-2\runtime\
+	  New Dir         10	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task9\regression\week1-green-2\runtime\
 	    New File  		   1.5 m	profile-hashes-verifier-after.txt 65%  100%  
 	    New File  		   1.5 m	profile-hashes-verifier-before.txt 65%  100%  
 	    New File  		     960	verifier-build.txt100%  
@@ -1055,8 +1055,8 @@
 	    New File  		     925	verifier-plugin-add.txt100%  
 	    New File  		  106422	verifier-rpc.json100%  
 	    New File  		     875	verifier-slot-probe-add.txt100%  
-	  New Dir          0	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task9\regression\week1-green-3\
-	  New Dir         13	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task9\regression\week1-green-3\browser\
+	  New Dir          0	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task9\regression\week1-green-3\
+	  New Dir         13	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task9\regression\week1-green-3\browser\
 	    New File  		       3	console-problems.json100%  
 	    New File  		     817	initial-body.txt100%  
 	    New File  		    9496	layout-geometry.json100%  
@@ -1070,7 +1070,7 @@
 	    New File  		       3	page-errors.json100%  
 	    New File  		     181	plugin-responses.json100%  
 	    New File  		   12561	treeitems.json100%  
-	  New Dir         11	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task9\regression\week1-green-3\runtime\
+	  New Dir         11	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task9\regression\week1-green-3\runtime\
 	    New File  		   1.5 m	profile-hashes-verifier-after.txt 65%  100%  
 	    New File  		   1.5 m	profile-hashes-verifier-before.txt 65%  100%  
 	    New File  		     354	verifier-browser-tap.txt100%  
@@ -1082,9 +1082,9 @@
 	    New File  		     925	verifier-plugin-add.txt100%  
 	    New File  		  106422	verifier-rpc.json100%  
 	    New File  		     875	verifier-slot-probe-add.txt100%  
-	  New Dir          0	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task9\regression\week2\
-	  New Dir          0	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task9\regression\week2\browser\
-	  New Dir         10	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task9\regression\week2\runtime\
+	  New Dir          0	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task9\regression\week2\
+	  New Dir          0	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task9\regression\week2\browser\
+	  New Dir         10	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task9\regression\week2\runtime\
 	    New File  		     960	build.txt100%  
 	    New File  		   16090	dump-config.yml100%  
 	    New File  		      31	host1.txt100%  
@@ -1095,8 +1095,8 @@
 	    New File  		   1.8 m	real-profile-after.tsv 53%  100%  
 	    New File  		   1.8 m	real-profile-before.tsv 53%  100%  
 	    New File  		     384	real-profile-compare.json100%  
-	  New Dir          0	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task9\regression\week2-final\
-	  New Dir         10	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task9\regression\week2-final\browser\
+	  New Dir          0	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task9\regression\week2-final\
+	  New Dir         10	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task9\regression\week2-final\browser\
 	    New File  		       3	console-problems.json100%  
 	    New File  		     219	final-ui-state.json100%  
 	    New File  		   61855	host2-expanded.png100%  
@@ -1107,7 +1107,7 @@
 	    New File  		    1389	layouts.json100%  
 	    New File  		       3	page-errors.json100%  
 	    New File  		     378	plugin-responses.json100%  
-	  New Dir         19	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task9\regression\week2-final\runtime\
+	  New Dir         19	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task9\regression\week2-final\runtime\
 	    New File  		     380	browser-tap.txt100%  
 	    New File  		     960	build.txt100%  
 	    New File  		   16090	dump-config.yml100%  
@@ -1127,9 +1127,9 @@
 	    New File  		   1.8 m	real-profile-after.tsv 53%  100%  
 	    New File  		   1.8 m	real-profile-before.tsv 53%  100%  
 	    New File  		     384	real-profile-compare.json100%  
-	  New Dir          0	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task9\regression\week2-green\
-	  New Dir          0	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task9\regression\week2-green\browser\
-	  New Dir         10	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task9\regression\week2-green\runtime\
+	  New Dir          0	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task9\regression\week2-green\
+	  New Dir          0	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task9\regression\week2-green\browser\
+	  New Dir         10	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task9\regression\week2-green\runtime\
 	    New File  		     961	build.txt100%  
 	    New File  		   16090	dump-config.yml100%  
 	    New File  		      31	host1.txt100%  
@@ -1140,8 +1140,8 @@
 	    New File  		   1.8 m	real-profile-after.tsv 53%  100%  
 	    New File  		   1.8 m	real-profile-before.tsv 53%  100%  
 	    New File  		     384	real-profile-compare.json100%  
-	  New Dir          0	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task9\regression\week2-green-2\
-	  New Dir         10	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task9\regression\week2-green-2\browser\
+	  New Dir          0	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task9\regression\week2-green-2\
+	  New Dir         10	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task9\regression\week2-green-2\browser\
 	    New File  		       3	console-problems.json100%  
 	    New File  		     219	final-ui-state.json100%  
 	    New File  		   61023	host2-expanded.png100%  
@@ -1152,7 +1152,7 @@
 	    New File  		    1390	layouts.json100%  
 	    New File  		       3	page-errors.json100%  
 	    New File  		     378	plugin-responses.json100%  
-	  New Dir         19	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task9\regression\week2-green-2\runtime\
+	  New Dir         19	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task9\regression\week2-green-2\runtime\
 	    New File  		     380	browser-tap.txt100%  
 	    New File  		     960	build.txt100%  
 	    New File  		   16090	dump-config.yml100%  
@@ -1172,8 +1172,8 @@
 	    New File  		   1.8 m	real-profile-after.tsv 53%  100%  
 	    New File  		   1.8 m	real-profile-before.tsv 53%  100%  
 	    New File  		     384	real-profile-compare.json100%  
-	  New Dir          0	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task9\regression\week3\
-	  New Dir          8	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task9\regression\week3\browser\
+	  New Dir          0	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task9\regression\week3\
+	  New Dir          8	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task9\regression\week3\browser\
 	    New File  		   31911	browser-requests.json100%  
 	    New File  		       3	console-problems.json100%  
 	    New File  		    3224	layouts.json100%  
@@ -1182,7 +1182,7 @@
 	    New File  		     688	native-node-identity.json100%  
 	    New File  		       3	page-errors.json100%  
 	    New File  		     253	plugin-responses.json100%  
-	  New Dir         10	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task9\regression\week3\filesystem\
+	  New Dir         10	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task9\regression\week3\filesystem\
 	    New File  		   1.8 m	real-profile-after.tsv 53%  100%  
 	    New File  		   1.8 m	real-profile-before.tsv 53%  100%  
 	    New File  		     358	real-profile-compare.json100%  
@@ -1193,7 +1193,7 @@
 	    New File  		     325	workspace-b-after.tsv100%  
 	    New File  		     325	workspace-b-before.tsv100%  
 	    New File  		    5341	workspace-diff.json100%  
-	  New Dir         19	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task9\regression\week3\runtime\
+	  New Dir         19	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task9\regression\week3\runtime\
 	    New File  		      31	bootstrap-host.txt100%  
 	    New File  		     230	bootstrap-identities.json100%  
 	    New File  		      22	bootstrap-port-closed.txt100%  
@@ -1213,8 +1213,8 @@
 	    New File  		     885	plugin-add-session-visibility-probe.txt100%  
 	    New File  		     875	plugin-add-slot-probe.txt100%  
 	    New File  		     367	seeded-v1-summary.json100%  
-	  New Dir          0	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task9\regression\week3-final\
-	  New Dir          8	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task9\regression\week3-final\browser\
+	  New Dir          0	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task9\regression\week3-final\
+	  New Dir          8	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task9\regression\week3-final\browser\
 	    New File  		   32109	browser-requests.json100%  
 	    New File  		       3	console-problems.json100%  
 	    New File  		    3222	layouts.json100%  
@@ -1223,7 +1223,7 @@
 	    New File  		     688	native-node-identity.json100%  
 	    New File  		       3	page-errors.json100%  
 	    New File  		     255	plugin-responses.json100%  
-	  New Dir         10	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task9\regression\week3-final\filesystem\
+	  New Dir         10	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task9\regression\week3-final\filesystem\
 	    New File  		   1.8 m	real-profile-after.tsv 53%  100%  
 	    New File  		   1.8 m	real-profile-before.tsv 53%  100%  
 	    New File  		     358	real-profile-compare.json100%  
@@ -1234,7 +1234,7 @@
 	    New File  		     325	workspace-b-after.tsv100%  
 	    New File  		     325	workspace-b-before.tsv100%  
 	    New File  		    5341	workspace-diff.json100%  
-	  New Dir         19	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task9\regression\week3-final\runtime\
+	  New Dir         19	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task9\regression\week3-final\runtime\
 	    New File  		      32	bootstrap-host.txt100%  
 	    New File  		     230	bootstrap-identities.json100%  
 	    New File  		      23	bootstrap-port-closed.txt100%  
@@ -1254,7 +1254,7 @@
 	    New File  		     885	plugin-add-session-visibility-probe.txt100%  
 	    New File  		     875	plugin-add-slot-probe.txt100%  
 	    New File  		     367	seeded-v1-summary.json100%  
-	  New Dir         36	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task9\runtime\
+	  New Dir         36	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-implementation-2026-08-26\task9\runtime\
 	    New File  		     310	browser-resolution-green.txt100%  
 	    New File  		   23386	browser-resolution-red.txt100%  
 	    New File  		    3736	client-dispose-flush-green.txt100%  
@@ -1291,8 +1291,8 @@
 	    New File  		    1535	week2-regression.txt100%  
 	    New File  		     180	week3-regression-final.txt100%  
 	    New File  		     174	week3-regression.txt100%  
-	  New Dir          0	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-local-loop-2026-08-26\
-	  New Dir          8	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-local-loop-2026-08-26\browser\
+	  New Dir          0	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-local-loop-2026-08-26\
+	  New Dir          8	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-local-loop-2026-08-26\browser\
 	    New File  		   32109	browser-requests.json100%  
 	    New File  		       3	console-problems.json100%  
 	    New File  		    3202	layouts.json100%  
@@ -1301,7 +1301,7 @@
 	    New File  		     688	native-node-identity.json100%  
 	    New File  		       3	page-errors.json100%  
 	    New File  		     255	plugin-responses.json100%  
-	  New Dir         10	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-local-loop-2026-08-26\filesystem\
+	  New Dir         10	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-local-loop-2026-08-26\filesystem\
 	    New File  		   1.8 m	real-profile-after.tsv 53%  100%  
 	    New File  		   1.8 m	real-profile-before.tsv 53%  100%  
 	    New File  		     358	real-profile-compare.json100%  
@@ -1312,7 +1312,7 @@
 	    New File  		     325	workspace-b-after.tsv100%  
 	    New File  		     325	workspace-b-before.tsv100%  
 	    New File  		    5341	workspace-diff.json100%  
-	  New Dir         21	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-local-loop-2026-08-26\runtime\
+	  New Dir         21	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-local-loop-2026-08-26\runtime\
 	    New File  		      32	bootstrap-host.txt100%  
 	    New File  		     230	bootstrap-identities.json100%  
 	    New File  		      23	bootstrap-port-closed.txt100%  
@@ -1334,7 +1334,7 @@
 	    New File  		     258	plugin-add-slot-probe.txt100%  
 	    New File  		    5139	root-contract-tests.txt100%  
 	    New File  		     367	seeded-v1-summary.json100%  
-	  New Dir          7	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-reaudit-remediation-2026-08-27\
+	  New Dir          7	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-reaudit-remediation-2026-08-27\
 	    New File  		   37981	batch1-package-test-green.txt100%  
 	    New File  		   40552	batch1-package-test.txt100%  
 	    New File  		    1566	batch1-summary.md100%  
@@ -1342,7 +1342,7 @@
 	    New File  		    6764	batch2-root-tests.txt100%  
 	    New File  		    1600	batch2-summary.md100%  
 	    New File  		    7411	evidence-ledger.md100%  
-	  New Dir         17	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-reaudit-remediation-2026-08-27\baseline\
+	  New Dir         17	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-reaudit-remediation-2026-08-27\baseline\
 	    New File  		    4914	baseline-summary-after.json100%  
 	    New File  		    4668	baseline-summary-before.json100%  
 	    New File  		     351	capture-before.txt100%  
@@ -1360,23 +1360,23 @@
 	    New File  		   12067	toolchain-before.json100%  
 	    New File  		     523	workspace-contracts-after.json100%  
 	    New File  		     523	workspace-contracts-before.json100%  
-	  New Dir          2	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-reaudit-remediation-2026-08-27\task1-writeback\
+	  New Dir          2	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-reaudit-remediation-2026-08-27\task1-writeback\
 	    New File  		    2954	green.txt100%  
 	    New File  		    6925	red.txt100%  
-	  New Dir          3	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-reaudit-remediation-2026-08-27\task2-integrity\
+	  New Dir          3	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-reaudit-remediation-2026-08-27\task2-integrity\
 	    New File  		    1632	green-domain.txt100%  
 	    New File  		   11274	green-related.txt100%  
 	    New File  		    2572	red.txt100%  
-	  New Dir          2	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-reaudit-remediation-2026-08-27\task3-profile-contract\
+	  New Dir          2	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-reaudit-remediation-2026-08-27\task3-profile-contract\
 	    New File  		     875	green.txt100%  
 	    New File  		   17577	red.txt100%  
-	  New Dir          2	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-reaudit-remediation-2026-08-27\task4-package-audit\
+	  New Dir          2	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-reaudit-remediation-2026-08-27\task4-package-audit\
 	    New File  		     591	green.txt100%  
 	    New File  		    2072	red.txt100%  
-	  New Dir          2	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-reaudit-remediation-2026-08-27\task5-governance\
+	  New Dir          2	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-reaudit-remediation-2026-08-27\task5-governance\
 	    New File  		     164	green.txt100%  
 	    New File  		    1647	verify-governance.mjs100%  
-	  New Dir          7	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-reaudit-remediation-2026-08-27\task6\
+	  New Dir          7	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-reaudit-remediation-2026-08-27\task6\
 	    New File  		    4257	capture-profile-snapshot.mjs100%  
 	    New File  		    7496	compare-final-state.mjs100%  
 	    New File  		    3624	debug-week1-workflow.mjs100%  
@@ -1384,28 +1384,28 @@
 	    New File  		   26391	final-state-comparison.json100%  
 	    New File  		    3066	run-task6-command.mjs100%  
 	    New File  		    1554	verify-final-governance.mjs100%  
-	  New Dir          1	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-reaudit-remediation-2026-08-27\task6\npm-cache\
+	  New Dir          1	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-reaudit-remediation-2026-08-27\task6\npm-cache\
 	    New File  		       0	_update-notifier-last-checked
-	  New Dir          0	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-reaudit-remediation-2026-08-27\task6\npm-cache\_cacache\
-	  New Dir          0	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-reaudit-remediation-2026-08-27\task6\npm-cache\_cacache\content-v2\
-	  New Dir          0	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-reaudit-remediation-2026-08-27\task6\npm-cache\_cacache\content-v2\sha512\
-	  New Dir          0	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-reaudit-remediation-2026-08-27\task6\npm-cache\_cacache\content-v2\sha512\65\
-	  New Dir          1	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-reaudit-remediation-2026-08-27\task6\npm-cache\_cacache\content-v2\sha512\65\ed\
+	  New Dir          0	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-reaudit-remediation-2026-08-27\task6\npm-cache\_cacache\
+	  New Dir          0	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-reaudit-remediation-2026-08-27\task6\npm-cache\_cacache\content-v2\
+	  New Dir          0	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-reaudit-remediation-2026-08-27\task6\npm-cache\_cacache\content-v2\sha512\
+	  New Dir          0	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-reaudit-remediation-2026-08-27\task6\npm-cache\_cacache\content-v2\sha512\65\
+	  New Dir          1	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-reaudit-remediation-2026-08-27\task6\npm-cache\_cacache\content-v2\sha512\65\ed\
 	    New File  		  219517	36e57e7f8d1abdbb10b54d11600ac11e698c0de2208502ad146ae30af7419f2d1c57784078cad89a3d50753020dd95dec9bec27c38d93ec5fd956379d852100%  
-	  New Dir          0	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-reaudit-remediation-2026-08-27\task6\npm-cache\_cacache\index-v5\
-	  New Dir          0	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-reaudit-remediation-2026-08-27\task6\npm-cache\_cacache\index-v5\18\
-	  New Dir          1	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-reaudit-remediation-2026-08-27\task6\npm-cache\_cacache\index-v5\18\76\
+	  New Dir          0	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-reaudit-remediation-2026-08-27\task6\npm-cache\_cacache\index-v5\
+	  New Dir          0	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-reaudit-remediation-2026-08-27\task6\npm-cache\_cacache\index-v5\18\
+	  New Dir          1	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-reaudit-remediation-2026-08-27\task6\npm-cache\_cacache\index-v5\18\76\
 	    New File  		     921	b463751187c21f74aaaf2faa57c7ebac9d83cfdc80dd9a208934fe04d010100%  
-	  New Dir          0	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-reaudit-remediation-2026-08-27\task6\npm-cache\_cacache\tmp\
-	  New Dir          4	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-reaudit-remediation-2026-08-27\task6\npm-cache\_logs\
+	  New Dir          0	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-reaudit-remediation-2026-08-27\task6\npm-cache\_cacache\tmp\
+	  New Dir          4	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-reaudit-remediation-2026-08-27\task6\npm-cache\_logs\
 	    New File  		    1214	2026-08-27T07_27_28_938Z-debug-0.log100%  
 	    New File  		    1290	2026-08-27T07_28_02_679Z-debug-0.log100%  
 	    New File  		    1429	2026-08-27T08_54_38_424Z-debug-0.log100%  
 	    New File  		    1290	2026-08-29T01_46_26_424Z-debug-0.log100%  
-	  New Dir          2	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-reaudit-remediation-2026-08-27\task6\package\
+	  New Dir          2	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-reaudit-remediation-2026-08-27\task6\package\
 	    New File  		  219517	oasis-professional-service-0.0.1.tgz100%  
 	    New File  		   10520	package-audit.json100%  
-	  New Dir         52	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-reaudit-remediation-2026-08-27\task6\runtime\
+	  New Dir         52	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-reaudit-remediation-2026-08-27\task6\runtime\
 	    New File  		     342	baseline-after-final.txt100%  
 	    New File  		       0	dsh-processes-after-week3-failure.csv
 	    New File  		      12	dsh-version.txt100%  
@@ -1458,7 +1458,7 @@
 	    New File  		     169	week2-verifier.txt100%  
 	    New File  		     167	week3-verifier-final.txt100%  
 	    New File  		     366	week3-verifier.txt100%  
-	  New Dir         16	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-reaudit-remediation-2026-08-27\task6\runtime\profile-baseline-2026-08-27-archive\
+	  New Dir         16	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-reaudit-remediation-2026-08-27\task6\runtime\profile-baseline-2026-08-27-archive\
 	    New File  		    5241	profile-confirmed-attempt1-comparison.json100%  
 	    New File  		     270	profile-confirmed-attempt1-summary.json100%  
 	    New File  		   1.8 m	profile-confirmed-attempt1.tsv 52%  100%  
@@ -1475,13 +1475,13 @@
 	    New File  		     269	profile-stable-summary.json100%  
 	    New File  		   1.8 m	profile-stable.tsv 52%  100%  
 	    New File  		     145	profile-stable.txt100%  
-	  New Dir          4	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-reaudit-remediation-2026-08-27\task6\runtime\week1-workflow-debug\
+	  New Dir          4	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-reaudit-remediation-2026-08-27\task6\runtime\week1-workflow-debug\
 	    New File  		       3	console-problems.json100%  
 	    New File  		       3	page-errors.json100%  
 	    New File  		   24905	panel-state.json100%  
 	    New File  		   98146	panel.png100%  
-	  New Dir          0	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-reaudit-remediation-2026-08-27\task6\week1\
-	  New Dir         13	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-reaudit-remediation-2026-08-27\task6\week1\browser\
+	  New Dir          0	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-reaudit-remediation-2026-08-27\task6\week1\
+	  New Dir         13	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-reaudit-remediation-2026-08-27\task6\week1\browser\
 	    New File  		       3	console-problems.json100%  
 	    New File  		     817	initial-body.txt100%  
 	    New File  		    9556	layout-geometry.json100%  
@@ -1495,7 +1495,7 @@
 	    New File  		       3	page-errors.json100%  
 	    New File  		     181	plugin-responses.json100%  
 	    New File  		   12561	treeitems.json100%  
-	  New Dir         11	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-reaudit-remediation-2026-08-27\task6\week1\runtime\
+	  New Dir         11	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-reaudit-remediation-2026-08-27\task6\week1\runtime\
 	    New File  		   1.8 m	profile-hashes-verifier-after.txt 52%  100%  
 	    New File  		   1.8 m	profile-hashes-verifier-before.txt 52%  100%  
 	    New File  		     353	verifier-browser-tap.txt100%  
@@ -1507,9 +1507,9 @@
 	    New File  		     925	verifier-plugin-add.txt100%  
 	    New File  		  106422	verifier-rpc.json100%  
 	    New File  		     875	verifier-slot-probe-add.txt100%  
-	  New Dir          0	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-reaudit-remediation-2026-08-27\task6\week1-attempt1-readiness-timeout\
-	  New Dir          0	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-reaudit-remediation-2026-08-27\task6\week1-attempt1-readiness-timeout\browser\
-	  New Dir          9	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-reaudit-remediation-2026-08-27\task6\week1-attempt1-readiness-timeout\runtime\
+	  New Dir          0	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-reaudit-remediation-2026-08-27\task6\week1-attempt1-readiness-timeout\
+	  New Dir          0	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-reaudit-remediation-2026-08-27\task6\week1-attempt1-readiness-timeout\browser\
+	  New Dir          9	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-reaudit-remediation-2026-08-27\task6\week1-attempt1-readiness-timeout\runtime\
 	    New File  		   1.8 m	profile-hashes-verifier-after.txt 52%  100%  
 	    New File  		   1.8 m	profile-hashes-verifier-before.txt 52%  100%  
 	    New File  		     961	verifier-build.txt100%  
@@ -1519,8 +1519,8 @@
 	    New File  		       0	verifier-host.txt
 	    New File  		     925	verifier-plugin-add.txt100%  
 	    New File  		     875	verifier-slot-probe-add.txt100%  
-	  New Dir          0	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-reaudit-remediation-2026-08-27\task6\week1-attempt2-browser-race\
-	  New Dir          7	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-reaudit-remediation-2026-08-27\task6\week1-attempt2-browser-race\browser\
+	  New Dir          0	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-reaudit-remediation-2026-08-27\task6\week1-attempt2-browser-race\
+	  New Dir          7	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-reaudit-remediation-2026-08-27\task6\week1-attempt2-browser-race\browser\
 	    New File  		       3	console-problems.json100%  
 	    New File  		     817	initial-body.txt100%  
 	    New File  		    2708	layout-geometry.json100%  
@@ -1528,7 +1528,7 @@
 	    New File  		       3	page-errors.json100%  
 	    New File  		     181	plugin-responses.json100%  
 	    New File  		   12561	treeitems.json100%  
-	  New Dir         10	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-reaudit-remediation-2026-08-27\task6\week1-attempt2-browser-race\runtime\
+	  New Dir         10	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-reaudit-remediation-2026-08-27\task6\week1-attempt2-browser-race\runtime\
 	    New File  		   1.8 m	profile-hashes-verifier-after.txt 52%  100%  
 	    New File  		   1.8 m	profile-hashes-verifier-before.txt 52%  100%  
 	    New File  		     961	verifier-build.txt100%  
@@ -1539,8 +1539,8 @@
 	    New File  		     925	verifier-plugin-add.txt100%  
 	    New File  		  106422	verifier-rpc.json100%  
 	    New File  		     875	verifier-slot-probe-add.txt100%  
-	  New Dir          0	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-reaudit-remediation-2026-08-27\task6\week2\
-	  New Dir         10	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-reaudit-remediation-2026-08-27\task6\week2\browser\
+	  New Dir          0	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-reaudit-remediation-2026-08-27\task6\week2\
+	  New Dir         10	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-reaudit-remediation-2026-08-27\task6\week2\browser\
 	    New File  		       3	console-problems.json100%  
 	    New File  		     219	final-ui-state.json100%  
 	    New File  		   66145	host2-expanded.png100%  
@@ -1551,7 +1551,7 @@
 	    New File  		    1390	layouts.json100%  
 	    New File  		       3	page-errors.json100%  
 	    New File  		     378	plugin-responses.json100%  
-	  New Dir         19	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-reaudit-remediation-2026-08-27\task6\week2\runtime\
+	  New Dir         19	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-reaudit-remediation-2026-08-27\task6\week2\runtime\
 	    New File  		     382	browser-tap.txt100%  
 	    New File  		     961	build.txt100%  
 	    New File  		   16090	dump-config.yml100%  
@@ -1571,8 +1571,8 @@
 	    New File  		   1.8 m	real-profile-after.tsv 52%  100%  
 	    New File  		   1.8 m	real-profile-before.tsv 52%  100%  
 	    New File  		     384	real-profile-compare.json100%  
-	  New Dir          0	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-reaudit-remediation-2026-08-27\task6\week3\
-	  New Dir          8	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-reaudit-remediation-2026-08-27\task6\week3\browser\
+	  New Dir          0	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-reaudit-remediation-2026-08-27\task6\week3\
+	  New Dir          8	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-reaudit-remediation-2026-08-27\task6\week3\browser\
 	    New File  		   32252	browser-requests.json100%  
 	    New File  		       3	console-problems.json100%  
 	    New File  		    3210	layouts.json100%  
@@ -1581,7 +1581,7 @@
 	    New File  		     688	native-node-identity.json100%  
 	    New File  		       3	page-errors.json100%  
 	    New File  		     255	plugin-responses.json100%  
-	  New Dir         10	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-reaudit-remediation-2026-08-27\task6\week3\filesystem\
+	  New Dir         10	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-reaudit-remediation-2026-08-27\task6\week3\filesystem\
 	    New File  		   1.8 m	real-profile-after.tsv 52%  100%  
 	    New File  		   1.8 m	real-profile-before.tsv 52%  100%  
 	    New File  		     358	real-profile-compare.json100%  
@@ -1592,7 +1592,7 @@
 	    New File  		     325	workspace-b-after.tsv100%  
 	    New File  		     325	workspace-b-before.tsv100%  
 	    New File  		    5341	workspace-diff.json100%  
-	  New Dir         19	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-reaudit-remediation-2026-08-27\task6\week3\runtime\
+	  New Dir         19	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-reaudit-remediation-2026-08-27\task6\week3\runtime\
 	    New File  		      31	bootstrap-host.txt100%  
 	    New File  		     230	bootstrap-identities.json100%  
 	    New File  		      22	bootstrap-port-closed.txt100%  
@@ -1612,8 +1612,8 @@
 	    New File  		     885	plugin-add-session-visibility-probe.txt100%  
 	    New File  		     875	plugin-add-slot-probe.txt100%  
 	    New File  		     367	seeded-v1-summary.json100%  
-	  New Dir          0	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-reaudit-remediation-2026-08-27\task6\week3-attempt1-profile-drift\
-	  New Dir          8	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-reaudit-remediation-2026-08-27\task6\week3-attempt1-profile-drift\browser\
+	  New Dir          0	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-reaudit-remediation-2026-08-27\task6\week3-attempt1-profile-drift\
+	  New Dir          8	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-reaudit-remediation-2026-08-27\task6\week3-attempt1-profile-drift\browser\
 	    New File  		   32109	browser-requests.json100%  
 	    New File  		       3	console-problems.json100%  
 	    New File  		    3204	layouts.json100%  
@@ -1622,7 +1622,7 @@
 	    New File  		     688	native-node-identity.json100%  
 	    New File  		       3	page-errors.json100%  
 	    New File  		     255	plugin-responses.json100%  
-	  New Dir          9	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-reaudit-remediation-2026-08-27\task6\week3-attempt1-profile-drift\filesystem\
+	  New Dir          9	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-reaudit-remediation-2026-08-27\task6\week3-attempt1-profile-drift\filesystem\
 	    New File  		   1.8 m	real-profile-after.tsv 52%  100%  
 	    New File  		   1.8 m	real-profile-before.tsv 52%  100%  
 	    New File  		    1730	real-profile-compare.json100%  
@@ -1632,7 +1632,7 @@
 	    New File  		     325	workspace-b-after.tsv100%  
 	    New File  		     325	workspace-b-before.tsv100%  
 	    New File  		    5341	workspace-diff.json100%  
-	  New Dir         20	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-reaudit-remediation-2026-08-27\task6\week3-attempt1-profile-drift\runtime\
+	  New Dir         20	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\evidence\week3-reaudit-remediation-2026-08-27\task6\week3-attempt1-profile-drift\runtime\
 	    New File  		      32	bootstrap-host.txt100%  
 	    New File  		     230	bootstrap-identities.json100%  
 	    New File  		      23	bootstrap-port-closed.txt100%  
@@ -1653,7 +1653,7 @@
 	    New File  		     885	plugin-add-session-visibility-probe.txt100%  
 	    New File  		     875	plugin-add-slot-probe.txt100%  
 	    New File  		     367	seeded-v1-summary.json100%  
-	  New Dir         11	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\plans\
+	  New Dir         11	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\plans\
 	    New File  		   15242	2026-08-23-week1-deep-audit.md100%  
 	    New File  		   21866	2026-08-24-dsh-beta-overall-plan.md100%  
 	    New File  		    4487	2026-08-24-week1-audit-remediation.md100%  
@@ -1665,22 +1665,22 @@
 	    New File  		   22523	2026-08-25-week3-implementation.md100%  
 	    New File  		   17140	2026-08-26-week3-reaudit-remediation.md100%  
 	    New File  		    8234	2026-08-29-week3-comprehensive-audit-remediation.md100%  
-	  New Dir          1	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\references\
+	  New Dir          1	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\docs\references\
 	    New File  		    1018	better-sidebar-layout-notes.md100%  
-	  New Dir          0	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\packages\
-	  New Dir          4	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\packages\oasis-professional-service\
+	  New Dir          0	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\packages\
+	  New Dir          4	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\packages\oasis-professional-service\
 	    New File  		     229	cordis.patch.yml100%  
 	    New File  		    2043	package.json100%  
 	    New File  		  156829	pnpm-lock.yaml100%  
 	    New File  		     830	tsdown.config.mjs100%  
-	  New Dir          0	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\packages\oasis-professional-service\docs\
-	  New Dir          0	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\packages\oasis-professional-service\docs\evidence\
-	  New Dir          0	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\packages\oasis-professional-service\docs\evidence\week2-implementation-2026-08-25\
-	  New Dir          0	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\packages\oasis-professional-service\docs\evidence\week2-implementation-2026-08-25\runtime\
-	  New Dir          2	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\packages\oasis-professional-service\lib\
+	  New Dir          0	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\packages\oasis-professional-service\docs\
+	  New Dir          0	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\packages\oasis-professional-service\docs\evidence\
+	  New Dir          0	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\packages\oasis-professional-service\docs\evidence\week2-implementation-2026-08-25\
+	  New Dir          0	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\packages\oasis-professional-service\docs\evidence\week2-implementation-2026-08-25\runtime\
+	  New Dir          2	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\packages\oasis-professional-service\lib\
 	    New File  		  296085	client.js100%  
 	    New File  		  626085	client.js.map100%  
-	  New Dir         12	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\packages\oasis-professional-service\src\
+	  New Dir         12	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\packages\oasis-professional-service\src\
 	    New File  		    3078	client.js100%  
 	    New File  		    2428	index.js100%  
 	    New File  		   14549	local-mock-runner.js100%  
@@ -1693,7 +1693,7 @@
 	    New File  		    6219	workflow-catalog.js100%  
 	    New File  		   10592	workspace-materials.js100%  
 	    New File  		   19515	writeback-service.js100%  
-	  New Dir         21	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\packages\oasis-professional-service\src\client\
+	  New Dir         21	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\packages\oasis-professional-service\src\client\
 	    New File  		    4750	codex-icons.js100%  
 	    New File  		   15114	layout-adapter.js100%  
 	    New File  		    5018	MaterialReferences.js100%  
@@ -1715,7 +1715,7 @@
 	    New File  		    5446	WorkflowForm.js100%  
 	    New File  		    5819	WorkspaceContextBridge.js100%  
 	    New File  		    4224	WritebackPanel.js100%  
-	  New Dir         34	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\packages\oasis-professional-service\test\
+	  New Dir         34	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\packages\oasis-professional-service\test\
 	    New File  		    1751	bundle-contract.test.mjs100%  
 	    New File  		    1654	client-build-contract.test.mjs100%  
 	    New File  		   10844	client-panel-contract.test.mjs100%  
@@ -1750,7 +1750,7 @@
 	    New File  		    3026	workspace-context-bridge.test.mjs100%  
 	    New File  		    8686	workspace-materials.test.mjs100%  
 	    New File  		   14846	writeback-service.test.mjs100%  
-	  New Dir          9	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\scripts\
+	  New Dir          9	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\scripts\
 	    New File  		    5659	audit-week3-closure.mjs100%  
 	    New File  		    5797	baseline-capture-core.mjs100%  
 	    New File  		    1103	compare-baselines.mjs100%  
@@ -1760,38 +1760,38 @@
 	    New File  		   14229	verify-week1-supplement.mjs100%  
 	    New File  		   19322	verify-week2-persistence.mjs100%  
 	    New File  		   38316	verify-week3-local-loop.mjs100%  
-	  New Dir          0	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\tests\
-	  New Dir          0	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\tests\fixtures\
-	  New Dir          3	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\tests\fixtures\oasis-client-layout-probe\
+	  New Dir          0	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\tests\
+	  New Dir          0	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\tests\fixtures\
+	  New Dir          3	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\tests\fixtures\oasis-client-layout-probe\
 	    New File  		     166	cordis.patch.yml100%  
 	    New File  		     891	package.json100%  
 	    New File  		  133691	pnpm-lock.yaml100%  
-	  New Dir          1	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\tests\fixtures\oasis-client-layout-probe\lib\
+	  New Dir          1	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\tests\fixtures\oasis-client-layout-probe\lib\
 	    New File  		    1413	client.js100%  
-	  New Dir          1	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\tests\fixtures\oasis-client-layout-probe\src\
+	  New Dir          1	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\tests\fixtures\oasis-client-layout-probe\src\
 	    New File  		      76	index.js100%  
-	  New Dir          3	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\tests\fixtures\oasis-session-visibility-probe\
+	  New Dir          3	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\tests\fixtures\oasis-session-visibility-probe\
 	    New File  		     174	cordis.patch.yml100%  
 	    New File  		     262	package.json100%  
 	    New File  		     494	README.md100%  
-	  New Dir          1	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\tests\fixtures\oasis-session-visibility-probe\src\
+	  New Dir          1	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\tests\fixtures\oasis-session-visibility-probe\src\
 	    New File  		    1482	index.js100%  
-	  New Dir          2	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\tests\fixtures\oasis-slot-evidence-probe\
+	  New Dir          2	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\tests\fixtures\oasis-slot-evidence-probe\
 	    New File  		     164	cordis.patch.yml100%  
 	    New File  		     257	package.json100%  
-	  New Dir          0	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\tests\fixtures\oasis-slot-evidence-probe\lib\
-	  New Dir          1	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\tests\fixtures\oasis-slot-evidence-probe\src\
+	  New Dir          0	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\tests\fixtures\oasis-slot-evidence-probe\lib\
+	  New Dir          1	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\tests\fixtures\oasis-slot-evidence-probe\src\
 	    New File  		    1923	index.js100%  
-	  New Dir          1	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\tests\fixtures\oasis-week3-loop-probe\
+	  New Dir          1	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\tests\fixtures\oasis-week3-loop-probe\
 	    New File  		     622	README.md100%  
-	  New Dir          2	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\tests\fixtures\oasis-week3-loop-probe\materials\
+	  New Dir          2	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\tests\fixtures\oasis-week3-loop-probe\materials\
 	    New File  		     172	patent-disclosure.txt100%  
 	    New File  		     222	technical.md100%  
-	  New Dir          3	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\tests\integration\
+	  New Dir          3	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\tests\integration\
 	    New File  		   21472	week1-supplement-browser.test.mjs100%  
 	    New File  		   12604	week2-persistence-browser.test.mjs100%  
 	    New File  		   18883	week3-local-loop-browser.test.mjs100%  
-	  New Dir          8	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\tests\scripts\
+	  New Dir          8	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\tests\scripts\
 	    New File  		    4548	baseline-capture.test.mjs100%  
 	    New File  		    1230	browser-executable-resolution.test.mjs100%  
 	    New File  		    8222	dsh-isolated.test.mjs100%  
@@ -1800,7 +1800,7 @@
 	    New File  		    2913	verification-fixture-compatibility.test.mjs100%  
 	    New File  		    1012	verification-host-lifecycle.test.mjs100%  
 	    New File  		    3336	week3-package-audit-scope.test.mjs100%  
-	  New Dir          3	D:\OneDrive\4°¢∂≠Ê∑œ‡πÿ\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\tests\skills\
+	  New Dir          3	%OASIS_SYNC_ROOT%\9°¢¬Ã÷ﬁª€–¥4.0‘§—–\tests\skills\
 	    New File  		     647	dsh-plugin-development-baseline.md100%  
 	    New File  		    1985	dsh-plugin-development-discovery.test.mjs100%  
 	    New File  		    1889	dsh-plugin-development.test.mjs100%  

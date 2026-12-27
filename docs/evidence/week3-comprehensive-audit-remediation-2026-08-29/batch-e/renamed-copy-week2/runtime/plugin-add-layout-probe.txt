@@ -1,7 +1,7 @@
 ✓ Lockfile passes supply-chain policies (verified 618ms ago)
 
 dependencies:
-+ oasis-client-layout-probe link:C:/Users/TinaD/AppData/Local/Temp/oasis-portability-copy-20260830-renamed/tests/fixtures/oasis-client-layout-probe
++ oasis-client-layout-probe link:%USERPROFILE%/AppData/Local/Temp/oasis-portability-copy-20260830-renamed/tests/fixtures/oasis-client-layout-probe
 
 Already up to date
 Done in 325ms using pnpm v11.19.0

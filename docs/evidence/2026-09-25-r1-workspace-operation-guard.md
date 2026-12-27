@@ -7,10 +7,10 @@
 用户确认执行 R1 修复计划。保留此前 F1–F3 未提交变更，沿用原开发副本；不新建第三套运行环境，不修改日常 DSH，不提交/推送，不真实登录、下载、上传、生成或消费。
 
 原复审失败报告及重现证据保留于：
-D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\review-20260925
+%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\review-20260925
 
 本批基线、失败/成功日志、退出码、受影响文件 diff 与哈希回执：
-D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\r1-repair-20260925
+%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\r1-repair-20260925
 
 ## 修复合同
 
@@ -57,12 +57,12 @@ D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\r1-repair-20260
 5. 同脚本 `runtime` 及 `python -X utf8 .dsh-test/r1-repair-post.py`：退出0，新启动时间晚于本次准入，安装108文件与验证包一致，主源码/构建190项仍一致，开发设置/业务存储/Workspace 共11项文件字节保持。
 
 安装备份：
-D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913\backups\r1-before-20260925
+%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913\backups\r1-before-20260925
 
 安装、启动和保全证据：
-D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913\evidence\r1-repair-20260925
+%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913\evidence\r1-repair-20260925
 
-**日常环境历史差异单独保留：**本次安装前 C:\Users\TinaD\.dsh\settings.yaml 已不再是可哈希文件，两处日常快捷方式也已不同于09-23历史基线。本次仅能证明当前两快捷方式在安装窗口内未变，不能把 `daily_controls_unchanged:true` 扩大解释为整个日常 Profile 与09-23一致。未恢复旧路径、未修改快捷方式、不推断历史变化原因；前批 `daily_controls_unchanged:false` 未改写。详细比较见 postcheck.json。
+**日常环境历史差异单独保留：**本次安装前 %USERPROFILE%\.dsh\settings.yaml 已不再是可哈希文件，两处日常快捷方式也已不同于09-23历史基线。本次仅能证明当前两快捷方式在安装窗口内未变，不能把 `daily_controls_unchanged:true` 扩大解释为整个日常 Profile 与09-23一致。未恢复旧路径、未修改快捷方式、不推断历史变化原因；前批 `daily_controls_unchanged:false` 未改写。详细比较见 postcheck.json。
 
 接下来仅请用户确认开发窗口正常、原项目结果/审核/路径保留；不要求登录、真实生成或重跑旧隔离/预览流程。安装/启动证据不代替界面和生产API证据。未提交或推送。
 
@@ -72,4 +72,4 @@ D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20
 
 后续执行前只读复核退出0：主源码/既有构建副本190项匹配已验证清单，原开发安装108项匹配 R1 包；该复核不是重新运行测试，也不证明真实登录或生产接口已通过。原 R1 测试、安装和历史差异证据不改写。
 
-下一目标为原开发副本内的网站登录、项目/文件选择导入及实际服务合同核对。真实生成仍须单独确认材料、服务、调用次数及费用上限；本次确认不消费新的生成额度。后续计划见 D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\plans\2026-09-25-s6-business-acceptance.md。
+下一目标为原开发副本内的网站登录、项目/文件选择导入及实际服务合同核对。真实生成仍须单独确认材料、服务、调用次数及费用上限；本次确认不消费新的生成额度。后续计划见 %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\plans\2026-09-25-s6-business-acceptance.md。

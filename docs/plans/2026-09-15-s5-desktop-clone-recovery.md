@@ -2,9 +2,9 @@
 
 范围：延续已批准隔离升级 V2 的 S5；先验证固定候选从最新业务快照恢复，不把本切片当作跨版本回滚。原开发目录和日常 DSH 不改，单代理执行。
 
-源：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913\backups\s5-before-desktop-rehearsal-20260915。
+源：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913\backups\s5-before-desktop-rehearsal-20260915。
 
-新目标：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\s5-desktop-recovery-20260915。
+新目标：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\s5-desktop-recovery-20260915。
 
 1. 确认原开发及目标相关进程不存在；只接受普通文件/目录，拒绝链接、已存在目标、源哈希变化及空间不足。记录用户确认日常设置/快捷方式符合预期；保留旧基线及三项差异，不将旧失败改为通过。
 2. 创建新目录，物理复制候选 app/private Node，按 pin 核对；从一致快照复制 home、workspace-a、workspace-b、业务 tgz。排除凭据文件，不能使用真实模型/API；不复制 userData/浏览器缓存，另建全新独立窗口状态并选择 desktop Profile。旧 sessions 与 session_projcache 保留在原快照，不激活到新 Home；克隆 Workspace 的 sessionIds/archivedSessionIds 置空，用户在克隆新建会话打开已有业务任务。此为业务恢复切片，不宣称聊天记录迁移。

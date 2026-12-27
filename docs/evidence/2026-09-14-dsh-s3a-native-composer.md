@@ -12,7 +12,7 @@
 
 ## 改动路径
 
-根：`D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913\source\packages\oasis-professional-service`
+根：`%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913\source\packages\oasis-professional-service`
 
 - src/client/ConversationInputRegistration.js：在read回调接入原生输入正规化。
 - src/client/native-composer-input.js：新增最小边界转换。

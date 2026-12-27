@@ -16,14 +16,14 @@
 - 当前验收状态：FAIL；原审计 1 个 P1、4 个 P2 尚未修复，不建议真实联调。
 - 当前 HEAD：`3c2bd5a469b67ed4070b0b9beacc30212cd038e3`；暂存区为空；原第三批 24 个跟踪文件改动和历史证据全部保留。
 - 本轮只读复核：原审计基线的 2459 个已有文件哈希零变化，权威文档哈希未变；检查命令退出码 0。
-- 权威文档：D:\OneDrive\4、董娣相关\3、绿洲慧写3.0\绿洲前端\API接口文档-用户端.md
+- 权威文档：%OASIS_SYNC_ROOT%\3、绿洲慧写3.0\绿洲前端\API接口文档-用户端.md
 - 文档 SHA-256：`429357f3e60e39aeaae1c879c475d629633e88f5a1f71975c618c6899768feb1`。
-- 审计报告：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase3-audit-2026-09-02\audit-report.md
+- 审计报告：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase3-audit-2026-09-02\audit-report.md
 - 未发现项目 AGENTS.md 或 OpenSpec 目录，采用本目标合同与证据台账；不为修复额外安装治理工具。
 - `where dsh` 未找到可调用命令；不安装/修改 PATH/启动 Profile。本地修复不依赖该命令，真实 Host 验证仍单独保留。
 - 不修改权威 API 文档、既有审计脚本/结果、锁文件、依赖版本、全局 Skill/记忆、Profile、生产配置；不提交或推送。
-- 修复证据新建于：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase3-remediation-2026-09-02
-- 复审证据另建于：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase3-reaudit-2026-09-02
+- 修复证据新建于：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase3-remediation-2026-09-02
+- 复审证据另建于：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-api-phase3-reaudit-2026-09-02
 
 ## 遗漏复盘与范围收敛
 
@@ -42,16 +42,16 @@
 
 修改：
 
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\oasis-origin-policy.js
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\oasis-api-contract.js
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\workbench-contract.js
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\writeback-service.js
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\oasis-origin-policy.js
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\oasis-api-contract.js
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\workbench-contract.js
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\writeback-service.js
 
 测试：
 
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\test\oasis-api-contract.test.mjs
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\test\workbench-v3-contract.test.mjs
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\test\writeback-service.test.mjs
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\test\oasis-api-contract.test.mjs
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\test\workbench-v3-contract.test.mjs
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\test\writeback-service.test.mjs
 
 确定行为：
 
@@ -68,13 +68,13 @@
 
 修改：
 
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\oasis-remote-service.js
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\workbench-contract.js
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\oasis-remote-service.js
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\workbench-contract.js
 
 测试：
 
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\test\oasis-remote-service.test.mjs
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\test\workbench-v3-contract.test.mjs
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\test\oasis-remote-service.test.mjs
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\test\workbench-v3-contract.test.mjs
 
 确定行为：
 
@@ -92,13 +92,13 @@
 
 修改：
 
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\oasis-api-contract.js
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\oasis-remote-service.js
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\workbench-contract.js
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\client\workbench-remote.js
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\client\ProfessionalServicePanel.js
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\oasis-api-contract.js
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\oasis-remote-service.js
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\workbench-contract.js
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\client\workbench-remote.js
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\client\ProfessionalServicePanel.js
 
-测试：上述模块对应的 oasis-api-contract、oasis-remote-service、workbench-remote、panel-local-loop-ui 测试文件，以及新增观察 schema 断言。均位于 D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\test。
+测试：上述模块对应的 oasis-api-contract、oasis-remote-service、workbench-remote、panel-local-loop-ui 测试文件，以及新增观察 schema 断言。均位于 %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\test。
 
 确定行为：
 
@@ -116,13 +116,13 @@
 
 修改：
 
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\client\workbench-store.js
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\client\ProfessionalServicePanel.js
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\client\workbench-store.js
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\src\client\ProfessionalServicePanel.js
 
 测试：
 
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\test\workbench-store.test.mjs
-- D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\test\panel-local-loop-ui.test.mjs
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\test\workbench-store.test.mjs
+- %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\test\panel-local-loop-ui.test.mjs
 
 确定行为：
 
@@ -138,8 +138,8 @@
 
 1. 各项红绿测试通过后冻结修复 diff/哈希；生成两份新台账：实现验证与独立复审，旧审计保持原样。
 2. 使用标准 tsdown 构建重新生成以下派生文件，不手工删除依赖模板字符串中的空白：
-   - D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\lib\client.js
-   - D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\lib\client.js.map
+   - %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\lib\client.js
+   - %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\lib\client.js.map
 3. 在新隔离目录再次构建，client.js 必须逐字节一致；map 比较 mappings、sourcesContent 与解析后的 source 路径。source map 相对路径因 out-dir 不同可不同，不将其误报为代码漂移。
 4. 跑全量 node:test、聚焦套件、原 in-process Host 集成，以及新独立复审探针；不得预先声称测试数仍为 254，最终以实际输出为准。
 5. 独立探针从安全要求编写，不导入测试注册文件、不改旧反例；测试真实 adapter→Host→Domain→RPC→本地文件输出或拒绝，用固定合成数据、临时新目录和 mock fetch。
@@ -151,9 +151,9 @@
 执行时命令固定使用 cmd；普通 Node 测试可用如下绝对路径形式，其他针对文件同式逐项运行：
 
 ```cmd
-node --test "D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\test\oasis-api-contract.test.mjs"
-node --test "D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\test\oasis-remote-service.test.mjs"
-node --test "D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service\test\workbench-store.test.mjs"
+node --test "%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\test\oasis-api-contract.test.mjs"
+node --test "%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\test\oasis-remote-service.test.mjs"
+node --test "%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service\test\workbench-store.test.mjs"
 ```
 
 全量验证助手在新的修复证据目录创建，通过 Node spawn 的 executable/argv 明确调用测试文件全集、原 tsdown 配置和指定新 out-dir、npm pack；记录 cwd 和退出码，不运行会混入未知生命周期写入的命令。

@@ -1,5 +1,5 @@
 [cwd] 
-D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研
+%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研
 [where dsh] 
 INFO: Could not find files for the given pattern(s).
 [dsh version] 

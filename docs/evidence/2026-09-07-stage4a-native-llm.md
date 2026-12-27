@@ -42,13 +42,13 @@
 Shell：cmd.exe，Node `v22.19.0`。
 
 ```cmd
-node --test "D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\tests\integration\stage4a-native-llm.test.mjs"
+node --test "%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\tests\integration\stage4a-native-llm.test.mjs"
 ```
 
 最终退出码 0，1 个原生集成用例通过；内部包含正常调用、重复调用拒绝、事件/持久化/导出阴性与阳性对照、代次绑定和错误暴露检查。
 
 最终运行新建目录：
-`D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\stage4a-native-llm\run-nx8McZ`
+`%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\stage4a-native-llm\run-nx8McZ`
 
 过程说明：首次运行因测试误用不存在的 `ctx.start()` 失败；改用该版 fiber `.await()`/`.dispose()` 后，又因样本 user/message 缺 `surfaceOp` 失败；补齐原生合同后测试通过。两次是新测试接线错误，不是业务缺陷红灯、环境安装修复或生产修复证据。本轮没有生产代码，不虚构 TDD 的生产红绿过程。
 

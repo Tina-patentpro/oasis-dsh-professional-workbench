@@ -3,15 +3,15 @@ Progress: resolved 0, reused 1, downloaded 0, added 0
 [WARN] Issues with peer dependencies found. Run "pnpm peers check" to list them.
 
 dependencies:
-+ dsh-better-sidebar file:C:/Users/TinaD/AppData/Local/Temp/oasis-dsh-week3-Mp3AFa/tarballs/dsh-better-sidebar-0.15.2.tgz
++ dsh-better-sidebar file:C:/USER_HOME/AppData/Local/Temp/oasis-dsh-week3-Mp3AFa/tarballs/dsh-better-sidebar-0.15.2.tgz
 
 Packages: +166
 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 [ERR_PNPM_NO_OFFLINE_TARBALL] A package is missing from the store but cannot download it in offline mode. The missing package may be downloaded from https://registry.npmmirror.com/@codemirror/commands/-/commands-6.11.0.tgz.
 [WARN] The "pnpm" field in package.json is no longer read by pnpm. The following keys were ignored: "pnpm.overrides". See https://pnpm.io/settings for the new home of each setting.
-dsh: pnpm failed in profile directory C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-week3-Mp3AFa\home\profiles\web
+dsh: pnpm failed in profile directory %USERPROFILE%\AppData\Local\Temp\oasis-dsh-week3-Mp3AFa\home\profiles\web
 
-    at ChildProcess.<anonymous> (file:///D:/OneDrive/4%E3%80%81%E8%91%A3%E5%A8%A3%E7%9B%B8%E5%85%B3/9%E3%80%81%E7%BB%BF%E6%B4%B2%E6%85%A7%E5%86%994.0%E9%A2%84%E7%A0%94/scripts/verify-week3-local-loop.mjs:78:36)
+    at ChildProcess.<anonymous> (file:///D:/SYNC_ROOT/9%E3%80%81%E7%BB%BF%E6%B4%B2%E6%85%A7%E5%86%994.0%E9%A2%84%E7%A0%94/scripts/verify-week3-local-loop.mjs:78:36)
     at Object.onceWrapper (node:events:634:26)
     at ChildProcess.emit (node:events:519:28)
     at maybeClose (node:internal/child_process:1101:16)

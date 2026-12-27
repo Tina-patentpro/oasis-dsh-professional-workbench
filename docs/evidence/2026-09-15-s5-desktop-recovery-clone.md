@@ -4,9 +4,9 @@
 
 用户确认日常 DSH 设置及快捷方式符合预期后，继续已批准 V2。三项历史控制差异仍保留，不把 36618 项复核的退出 1 改写为通过；未改日常文件。方法为 executing-plans → 项目 DSH Skill → verification-before-completion，出现启动等待时按 systematic-debugging 只读排查；单代理自审，不是独立审计。
 
-具体切片计划：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\plans\2026-09-15-s5-desktop-clone-recovery.md。
+具体切片计划：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\plans\2026-09-15-s5-desktop-clone-recovery.md。
 
-克隆目录：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\s5-desktop-recovery-20260915。
+克隆目录：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\s5-desktop-recovery-20260915。
 
 ## 准备和静态证明
 
@@ -33,7 +33,7 @@ inspect-s5-recovery-runtime.py 退出 1，因为当前无 Host 监听端口，�
 
 ## 主界面回传与运行复核（覆盖上方向导等待状态）
 
-用户截图 C:\Users\TinaD\AppData\Local\Temp\codex-clipboard-d4c8e1e9-ffdc-462e-880c-55122d5a3a64.png 显示 Desktop 2.0.9 主界面、workspace-b 新会话与“研发 / 专利”入口，已经离开启动向导；不推定用户具体选择了完成或跳过。
+用户截图 %USERPROFILE%\AppData\Local\Temp\codex-clipboard-d4c8e1e9-ffdc-462e-880c-55122d5a3a64.png 显示 Desktop 2.0.9 主界面、workspace-b 新会话与“研发 / 专利”入口，已经离开启动向导；不推定用户具体选择了完成或跳过。
 
 cmd.exe 执行 inspect-s5-recovery-runtime.py，2026-09-15T04:08:05Z 退出 0。克隆主进程 13480、Host 29444/127.0.0.1:43120，原 startup run 已完成且 renderer healthy；日常主进程 48704、Host 49052/43121。原候选与克隆业务存储及两份保存文件字节均保持，证据为克隆 evidence\runtime-recovery-verification.json。
 
@@ -43,7 +43,7 @@ cmd.exe 执行 inspect-s5-recovery-runtime.py，2026-09-15T04:08:05Z 退出 0。
 
 用户明确确认“B 独立，A 结果、审核、路径保留”。cmd.exe 执行 accept-s5-recovery-ui.py，2026-09-15T04:10:31Z 退出 0：原候选、快照及克隆的原运行记录完全相同，review=approved、一次回写、两份文件哈希相同；B 无生成运行。克隆同一 startup run 仍 renderer healthy，日常实例与端口仍独立。
 
-原始记录：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\s5-desktop-recovery-20260915\evidence\ui-recovery-acceptance.json。
+原始记录：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\s5-desktop-recovery-20260915\evidence\ui-recovery-acceptance.json。
 
 本切片“固定候选业务恢复（全新 Desktop 状态）”最终状态：PASS，覆盖上方等待 UI 状态。未取得或声称聊天缓存跨路径迁移、跨版本 Desktop 回滚或整个 S5 完成。下一步先由用户正常退出当前恢复验收克隆，不结束日常实例，再继续旧/新安装组合匹配的只读核对及获准演练准备。
 

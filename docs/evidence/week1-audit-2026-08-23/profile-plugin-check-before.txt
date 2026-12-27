@@ -1,4 +1,4 @@
-command: findstr /n /c:"oasis-professional-service" "C:\Users\TinaD\.dsh\profiles\web\package.json"
+command: findstr /n /c:"oasis-professional-service" "%USERPROFILE%\.dsh\profiles\web\package.json"
 exit_code: 1
 stdout: <empty>
 interpretation: the real web Profile package manifest did not list oasis-professional-service at the beginning of this audit.

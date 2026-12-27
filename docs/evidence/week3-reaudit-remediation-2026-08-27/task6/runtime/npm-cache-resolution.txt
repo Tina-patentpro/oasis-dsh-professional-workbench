@@ -1,1 +1,1 @@
-C:\Users\TinaD\AppData\Local\npm-cache
+%USERPROFILE%\AppData\Local\npm-cache

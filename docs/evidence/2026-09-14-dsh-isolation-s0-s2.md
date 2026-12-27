@@ -6,8 +6,8 @@
 
 ## 已执行
 
-- 确认日常主进程 PID 33784，安装目录 `C:\Users\TinaD\AppData\Local\Programs\DSH Desktop`，Desktop 2.0.5 / DSH 0.1.2-rc.1。活动 Profile 是 `C:\Users\TinaD\.dsh\profiles\web`，Better Sidebar 0.18.0；Profile 路径哈希与现有偏好记录匹配。
-- 新建 `D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913`。独立 app、私有 Node 24.19.0、home、userdata、系统目录环境、缓存、临时目录、两个合成 Workspace。
+- 确认日常主进程 PID 33784，安装目录 `%USERPROFILE%\AppData\Local\Programs\DSH Desktop`，Desktop 2.0.5 / DSH 0.1.2-rc.1。活动 Profile 是 `%USERPROFILE%\.dsh\profiles\web`，Better Sidebar 0.18.0；Profile 路径哈希与现有偏好记录匹配。
+- 新建 `%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913`。独立 app、私有 Node 24.19.0、home、userdata、系统目录环境、缓存、临时目录、两个合成 Workspace。
 - 从旧开发副本复制固定应用与依赖普通文件，逐文件 SHA 核验。不复制旧 Profile 状态、凭据、会话、探针或生成的包路径映射；未执行依赖安装脚本。Better Sidebar 0.19.1 的 terminal/node-pty 能力不在本次验收。
 - 保存 HEAD a370c2c 对应的 2,892 个当前跟踪源文件快照；未重置、提交、推送或覆盖业务源码。主目录新增方案/OpenSpec/本证据，候选位于已忽略目录。
 - 环境过滤、链接/路径逃逸拒绝、原子启动锁测试先红 0/3（退出1），修复后绿 3/3（退出0）。启动器保留原生单实例锁并按精确 exe 查询重复实例；不是跨账户安全沙箱。
@@ -41,7 +41,7 @@
 
 先提供新候选当前窗口截图；不要导入日常 Profile、填密钥或发送消息。随后依界面确定如何只进入新测试 Workspace，完成合成 Markdown 保存/重开、候选正常退出/重启与反向启动顺序。合成文件：
 
-`D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913\workspace-a\isolation-20260914-a.md`
+`%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913\workspace-a\isolation-20260914-a.md`
 
 初始 SHA-256：d3926303d8719648e8f10714f19abaadc096f1e5280375fc37d154272cf58ce0。
 

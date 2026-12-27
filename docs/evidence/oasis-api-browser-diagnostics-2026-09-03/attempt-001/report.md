@@ -15,8 +15,8 @@
 - 通用诊断入口采集 lstat 元数据；本次目录 ACL 由独立只读归档器补充。这不等于为以后每次 CLI 自动提供 ACL 功能。
 
 完整变更/源文件指纹：
-D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-browser-diagnostics-2026-09-03\attempt-001\existing-source-changes.patch
-D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-browser-diagnostics-2026-09-03\attempt-001\source-change-manifest.json
+%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-api-browser-diagnostics-2026-09-03\attempt-001\existing-source-changes.patch
+%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-api-browser-diagnostics-2026-09-03\attempt-001\source-change-manifest.json
 
 ## 2. 新鲜验证结果
 
@@ -48,11 +48,11 @@ D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-b
 |---|---|---|---|
 | LocalAppData | 0x00000000 | different | 隔离 os-home 下 AppData\Local：ENOENT |
 | RoamingAppData | 0x00000000 | different | 隔离 os-home 下 AppData\Roaming：目录存在；只读 ACL 已归档 |
-| Profile | 0x00000000 | different | C:\Users\TinaD；根外，仅记录路径字符串，不遍历 |
+| Profile | 0x00000000 | different | %USERPROFILE%；根外，仅记录路径字符串，不遍历 |
 | ProgramData | 0x00000000 | different | C:\ProgramData；根外，仅记录路径字符串，不遍历 |
 
 完整隔离根：
-C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-p4-native-UJI3rO\tmp\oasis-dsh-p4-native-iPTvct
+%USERPROFILE%\AppData\Local\Temp\oasis-dsh-p4-native-UJI3rO\tmp\oasis-dsh-p4-native-iPTvct
 
 进程令牌打开成功；TokenType=1、TokenElevationType=3、TokenIntegrityLevel=8192、TokenSessionId=3、TokenIsAppContainer=0。OpenThreadToken 返回 error=1008，没有线程令牌信息数组；与“打开被拒”分开保存。
 
@@ -67,7 +67,7 @@ C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-p4-native-UJI3rO\tmp\oasis-dsh-p4-na
 - 原始清单 3056 个 Git 可见文件中，只有 3 个批准目标改变；其余 3053 个哈希一致。
 - 新增源码仅两个批准诊断文件；其他新增仅在本批证据目录。
 - API 权威文档、Node/Edge/Playwright 安装文件哈希一致；HEAD 仍为 3c2bd5a469b67ed4070b0b9beacc30212cd038e3，暂存区仍为空。未提交。
-- API 权威：D:\OneDrive\4、董娣相关\3、绿洲慧写3.0\绿洲前端\API接口文档-用户端.md；SHA-256 429357F3E60E39AEAAE1C879C475D629633E88F5A1F71975C618C6899768FEB1。本批不调整九接口、鉴权或收费行为。
+- API 权威：%OASIS_SYNC_ROOT%\3、绿洲慧写3.0\绿洲前端\API接口文档-用户端.md；SHA-256 429357F3E60E39AEAAE1C879C475D629633E88F5A1F71975C618C6899768FEB1。本批不调整九接口、鉴权或收费行为。
 - git diff --check 退出 2：仅指出既有、未修改的 client.js 第 2082/2090/2125/2133 行尾随空白。本批五个目标文件独立空白检查均无异常，未顺手修复业务产物。
 - 没有执行浏览器、真实 DSH CLI/Host、业务 API；没有启动阶段 B。没有 OS 级 Profile/网络监控，不能声称系统不存在任何间接读取/写入。根外路径没有进行后续目录遍历或内容读取。
 - API 采集成功只证明本探针结果完整；浏览器启动根因仍未确认。原生调用返回值、文件元数据和历史浏览器证据必须分开解释。
@@ -75,26 +75,26 @@ C:\Users\TinaD\AppData\Local\Temp\oasis-dsh-p4-native-UJI3rO\tmp\oasis-dsh-p4-na
 ## 5. 命令与可复核证据
 
 Shell：cmd.exe。完整实际 executable/argv/cwd、生成时间、退出码和对应输入/结果文件在：
-D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-browser-diagnostics-2026-09-03\attempt-001\commands.json
+%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-api-browser-diagnostics-2026-09-03\attempt-001\commands.json
 
 核心固定入口：
 
 ~~~bat
-"C:\Program Files\nodejs\node.exe" "D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-browser-diagnostics-2026-09-03\attempt-001\regression-runner.mjs" root-safe
-"C:\Program Files\nodejs\node.exe" "D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-browser-diagnostics-2026-09-03\attempt-001\regression-runner.mjs" package
-"C:\Program Files\nodejs\node.exe" "D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\scripts\diagnose-oasis-api-phase4-windows.mjs" --evidence "D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-browser-diagnostics-2026-09-03\attempt-001\native-probe" --offline
+"C:\Program Files\nodejs\node.exe" "%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-api-browser-diagnostics-2026-09-03\attempt-001\regression-runner.mjs" root-safe
+"C:\Program Files\nodejs\node.exe" "%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-api-browser-diagnostics-2026-09-03\attempt-001\regression-runner.mjs" package
+"C:\Program Files\nodejs\node.exe" "%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\scripts\diagnose-oasis-api-phase4-windows.mjs" --evidence "%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-api-browser-diagnostics-2026-09-03\attempt-001\native-probe" --offline
 ~~~
 
 原生命令已执行一次，以上为归档，不是重跑指令。其外层监管器限定一次尝试、核验源码/工具哈希及所有者身份。后续归档器仅查询新根内 ACL 与进程退出采样，不再次调用原生探针。
 
 总证据账本：
-D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-browser-diagnostics-2026-09-03\attempt-001\evidence-ledger.json
+%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-api-browser-diagnostics-2026-09-03\attempt-001\evidence-ledger.json
 
 原生结果：
-D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-browser-diagnostics-2026-09-03\attempt-001\native-probe\native-result.json
+%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-api-browser-diagnostics-2026-09-03\attempt-001\native-probe\native-result.json
 
 最终保全：
-D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\docs\evidence\oasis-api-browser-diagnostics-2026-09-03\attempt-001\post-native-preservation.json
+%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\docs\evidence\oasis-api-browser-diagnostics-2026-09-03\attempt-001\post-native-preservation.json
 
 ## 6. 停止点
 

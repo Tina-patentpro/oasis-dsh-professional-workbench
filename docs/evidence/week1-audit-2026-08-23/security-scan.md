@@ -14,7 +14,7 @@
 
 ## 用户绝对路径
 
-对可执行代码、测试、Skill和README搜索`C:\Users\TinaD`及`D:\OneDrive`，两项均退出1且无匹配。PRD/审计文档中的证据路径不属于运行时代码。
+对可执行代码、测试、Skill和README搜索`%USERPROFILE%`及`D:\OneDrive`，两项均退出1且无匹配。PRD/审计文档中的证据路径不属于运行时代码。
 
 ## 依赖漏洞查询
 

@@ -1,5 +1,5 @@
-warning: unable to access 'C:\Users\TinaD/.config/git/ignore': Permission denied
-warning: unable to access 'C:\Users\TinaD/.config/git/ignore': Permission denied
+warning: unable to access '%USERPROFILE%/.config/git/ignore': Permission denied
+warning: unable to access '%USERPROFILE%/.config/git/ignore': Permission denied
 ## main...origin/main
  M .dsh/skills/dsh-plugin-development/references/official-contracts.md
  M README.md

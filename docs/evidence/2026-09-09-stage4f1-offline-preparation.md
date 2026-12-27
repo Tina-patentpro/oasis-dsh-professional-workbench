@@ -16,7 +16,7 @@
 
 ## 验证账本
 
-执行器 cmd.exe；Node v22.19.0。包命令工作目录为 D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\packages\oasis-professional-service。
+执行器 cmd.exe；Node v22.19.0。包命令工作目录为 %OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\packages\oasis-professional-service。
 
 | 检查 | 结果与边界 |
 | --- | --- |
@@ -28,7 +28,7 @@
 | 旧资源保全 | 0.2.0 manifest 固定指纹及四资源 SHA 全部一致，旧资源目录 Git diff 为空；升级测试读取历史记录不改变序列化内容 |
 | git diff --check | 退出 0，仅已有 LF/CRLF 提示，无空白错误 |
 
-最终 verify 原始日志：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\stage4f1-verify.txt。沿用 tsdown 对 deps.onlyBundle / zod 的既有提示，没有调整依赖或打包策略。新增五个版本资源使 pack 从 79 到 84 项，不是业务进度指标。
+最终 verify 原始日志：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\stage4f1-verify.txt。沿用 tsdown 对 deps.onlyBundle / zod 的既有提示，没有调整依赖或打包策略。新增五个版本资源使 pack 从 79 到 84 项，不是业务进度指标。
 
 ## 最终指纹
 

@@ -90,4 +90,4 @@ Client 注入 `@deepseek-ai/dsh-client-connection`，每个 Workspace 维护 `id
 
 关闭 task 是普通持久变更；删除 Workspace 注册不自动删除绿洲行，因为总体计划要求保留 orphaned 状态并等待人工处理。第二周不提供 orphan 清理 RPC。
 
-验证必须使用全新临时 `DSH_HOME`：Host-1 在 Workspace A/B 写入不同状态并停止；Host-2 用同一临时 Home 重启，必须恢复两个项目且不串数据；两个并发 Client 使用同一 revision 写入时只能一个提交，另一个得到权威 current；浏览器刷新和 A/A/B/A 切换必须恢复页签、工作流与面板模式；hidden 后原生 Details 仍可打开。全过程比较真实 `C:\Users\TinaD\.dsh` 全树哈希，并安全清理临时根。
+验证必须使用全新临时 `DSH_HOME`：Host-1 在 Workspace A/B 写入不同状态并停止；Host-2 用同一临时 Home 重启，必须恢复两个项目且不串数据；两个并发 Client 使用同一 revision 写入时只能一个提交，另一个得到权威 current；浏览器刷新和 A/A/B/A 切换必须恢复页签、工作流与面板模式；hidden 后原生 Details 仍可打开。全过程比较真实 `%USERPROFILE%\.dsh` 全树哈希，并安全清理临时根。

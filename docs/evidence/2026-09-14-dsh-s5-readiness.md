@@ -4,7 +4,7 @@
 
 延续已批准的 DSH 隔离升级 V2；本批只读核对原目录，并新增局部检查助手/证据及进度记录。未修改运行 Profile、应用包、业务源码、日常 DSH 或旧副本；单代理自审，不是独立审计。
 
-候选根：D:\OneDrive\4、董娣相关\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913。
+候选根：%OASIS_SYNC_ROOT%\9、绿洲慧写4.0预研\.dsh-test\isolated-dev-20260913。
 
 1. cmd.exe 执行 `python .dsh-test\isolated-dev-20260913\verify-s3b-artifact.py s3b-after-ui-restart-verification.json`，退出 0。2026-09-14T11:54:46.973104Z 完成 34476 项保护/候选/归档检查，failures=[]；完整日常/旧副本程序树、选定保护控制文件、候选程序与锁定依赖、主业务源码与候选归档均符合记录。程序树之外的全部易变用户数据不在此证明范围。
 2. 候选归档 SHA-256 仍为 4957e97d2663d69f742639414d0322631a8ebc243d4f3a947bd339444d09ce2b；没有因 UI 验收重新构建或安装。

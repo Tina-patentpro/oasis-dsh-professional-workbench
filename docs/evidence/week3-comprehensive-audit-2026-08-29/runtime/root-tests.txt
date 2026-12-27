@@ -22,14 +22,14 @@ not ok 4 - both historical wrappers use the shared no-follow core and cover buil
   ---
   duration_ms: 0.8818
   type: 'test'
-  location: 'C:\\Users\\TinaD\\.codex\\visualizations\\2026\\08\\21\\01a026ba-0115-7760-a697-cde3f3e68624\\week3-comprehensive-audit-workspace-2026-08-29\\tests\\scripts\\baseline-capture.test.mjs:101:1'
+  location: '%USERPROFILE%\\.codex\\visualizations\\2026\\08\\21\\01a026ba-0115-7760-a697-cde3f3e68624\\week3-comprehensive-audit-workspace-2026-08-29\\tests\\scripts\\baseline-capture.test.mjs:101:1'
   failureType: 'testCodeFailure'
-  error: "ENOENT: no such file or directory, open 'C:\\Users\\TinaD\\.codex\\visualizations\\2026\\08\\21\\01a026ba-0115-7760-a697-cde3f3e68624\\week3-comprehensive-audit-workspace-2026-08-29\\docs\\evidence\\week2-implementation-2026-08-25\\baseline\\capture-baseline.mjs'"
+  error: "ENOENT: no such file or directory, open '%USERPROFILE%\\.codex\\visualizations\\2026\\08\\21\\01a026ba-0115-7760-a697-cde3f3e68624\\week3-comprehensive-audit-workspace-2026-08-29\\docs\\evidence\\week2-implementation-2026-08-25\\baseline\\capture-baseline.mjs'"
   code: 'ENOENT'
   stack: |-
     async open (node:internal/fs/promises:641:25)
     async readFile (node:internal/fs/promises:1245:14)
-    async TestContext.<anonymous> (file:///C:/Users/TinaD/.codex/visualizations/2026/08/21/01a026ba-0115-7760-a697-cde3f3e68624/week3-comprehensive-audit-workspace-2026-08-29/tests/scripts/baseline-capture.test.mjs:103:26)
+    async TestContext.<anonymous> (file:///C:/USER_HOME/.codex/visualizations/2026/08/21/01a026ba-0115-7760-a697-cde3f3e68624/week3-comprehensive-audit-workspace-2026-08-29/tests/scripts/baseline-capture.test.mjs:103:26)
     async Test.run (node:internal/test_runner/test:1054:7)
     async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
   ...
@@ -170,14 +170,14 @@ not ok 27 - the remediation closing baseline gates on the confirmed Task 6 Profi
   ---
   duration_ms: 0.6762
   type: 'test'
-  location: 'C:\\Users\\TinaD\\.codex\\visualizations\\2026\\08\\21\\01a026ba-0115-7760-a697-cde3f3e68624\\week3-comprehensive-audit-workspace-2026-08-29\\tests\\scripts\\real-profile-baseline-contract.test.mjs:55:1'
+  location: '%USERPROFILE%\\.codex\\visualizations\\2026\\08\\21\\01a026ba-0115-7760-a697-cde3f3e68624\\week3-comprehensive-audit-workspace-2026-08-29\\tests\\scripts\\real-profile-baseline-contract.test.mjs:55:1'
   failureType: 'testCodeFailure'
-  error: "ENOENT: no such file or directory, open 'C:\\Users\\TinaD\\.codex\\visualizations\\2026\\08\\21\\01a026ba-0115-7760-a697-cde3f3e68624\\week3-comprehensive-audit-workspace-2026-08-29\\docs\\evidence\\week3-reaudit-remediation-2026-08-27\\baseline\\capture-remediation-baseline.mjs'"
+  error: "ENOENT: no such file or directory, open '%USERPROFILE%\\.codex\\visualizations\\2026\\08\\21\\01a026ba-0115-7760-a697-cde3f3e68624\\week3-comprehensive-audit-workspace-2026-08-29\\docs\\evidence\\week3-reaudit-remediation-2026-08-27\\baseline\\capture-remediation-baseline.mjs'"
   code: 'ENOENT'
   stack: |-
     async open (node:internal/fs/promises:641:25)
     async readFile (node:internal/fs/promises:1245:14)
-    async TestContext.<anonymous> (file:///C:/Users/TinaD/.codex/visualizations/2026/08/21/01a026ba-0115-7760-a697-cde3f3e68624/week3-comprehensive-audit-workspace-2026-08-29/tests/scripts/real-profile-baseline-contract.test.mjs:56:18)
+    async TestContext.<anonymous> (file:///C:/USER_HOME/.codex/visualizations/2026/08/21/01a026ba-0115-7760-a697-cde3f3e68624/week3-comprehensive-audit-workspace-2026-08-29/tests/scripts/real-profile-baseline-contract.test.mjs:56:18)
     async Test.run (node:internal/test_runner/test:1054:7)
     async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
   ...
