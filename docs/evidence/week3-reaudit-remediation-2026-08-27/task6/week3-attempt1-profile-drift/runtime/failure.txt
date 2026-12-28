@@ -1,2 +1,2 @@
 Error: protected real DSH Profile changed during verification
-    at main (file:///D:/OneDrive/4%E3%80%81%E8%91%A3%E5%A8%A3%E7%9B%B8%E5%85%B3/9%E3%80%81%E7%BB%BF%E6%B4%B2%E6%85%A7%E5%86%994.0%E9%A2%84%E7%A0%94/scripts/verify-week3-local-loop.mjs:779:21)
+    at main (file:///D:/SYNC_ROOT/9%E3%80%81%E7%BB%BF%E6%B4%B2%E6%85%A7%E5%86%994.0%E9%A2%84%E7%A0%94/scripts/verify-week3-local-loop.mjs:779:21)

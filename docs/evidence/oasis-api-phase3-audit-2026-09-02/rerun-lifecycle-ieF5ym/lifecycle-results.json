@@ -46,7 +46,7 @@
       "name": "plugin-apply-rpc-writeback",
       "kind": "guard-verified",
       "boundary": "local service stubs, no real DSH process",
-      "workspace": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-phase3-audit-2026-09-02\\rerun-lifecycle-ieF5ym\\host-rpc-5etODT",
+      "workspace": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-phase3-audit-2026-09-02\\rerun-lifecycle-ieF5ym\\host-rpc-5etODT",
       "publishedFiles": [
         "oasis-result.md",
         "oasis-result.oasis.json"

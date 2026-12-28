@@ -2,7 +2,7 @@
   {
     "name": "week1",
     "script": "scripts/verify-week1-supplement.mjs",
-    "outputRoot": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\docs\\evidence\\week3-comprehensive-reaudit-2026-08-26\\week1",
+    "outputRoot": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\docs\\evidence\\week3-comprehensive-reaudit-2026-08-26\\week1",
     "startedAt": "2026-08-26T09:50:28.284Z",
     "finishedAt": "2026-08-26T09:50:28.400Z",
     "status": 1,
@@ -12,7 +12,7 @@
   {
     "name": "week2",
     "script": "scripts/verify-week2-persistence.mjs",
-    "outputRoot": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\docs\\evidence\\week3-comprehensive-reaudit-2026-08-26\\week2",
+    "outputRoot": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\docs\\evidence\\week3-comprehensive-reaudit-2026-08-26\\week2",
     "startedAt": "2026-08-26T09:50:28.401Z",
     "finishedAt": "2026-08-26T09:51:24.588Z",
     "status": 0,
@@ -22,7 +22,7 @@
   {
     "name": "week3",
     "script": "scripts/verify-week3-local-loop.mjs",
-    "outputRoot": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\docs\\evidence\\week3-comprehensive-reaudit-2026-08-26\\week3",
+    "outputRoot": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\docs\\evidence\\week3-comprehensive-reaudit-2026-08-26\\week3",
     "startedAt": "2026-08-26T09:51:24.589Z",
     "finishedAt": "2026-08-26T09:52:30.099Z",
     "status": 0,

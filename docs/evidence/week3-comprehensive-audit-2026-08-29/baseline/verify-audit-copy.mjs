@@ -4,7 +4,7 @@ import { resolve } from 'node:path'
 import { collectTree, compareRows } from '../../../../scripts/baseline-capture-core.mjs'
 
 const sourceRoot = resolve(process.cwd())
-const copyRoot = resolve(process.argv[2] ?? 'C:/Users/TinaD/.codex/visualizations/2026/08/21/01a026ba-0115-7760-a697-cde3f3e68624/week3-comprehensive-audit-workspace-2026-08-29')
+const copyRoot = resolve(process.argv[2] ?? '%USERPROFILE%/.codex/visualizations/2026/08/21/01a026ba-0115-7760-a697-cde3f3e68624/week3-comprehensive-audit-workspace-2026-08-29')
 const outputName = process.argv[3] ?? 'audit-copy-comparison.json'
 const outputPath = resolve(sourceRoot, 'docs/evidence/week3-comprehensive-audit-2026-08-29/baseline', outputName)
 const roots = [

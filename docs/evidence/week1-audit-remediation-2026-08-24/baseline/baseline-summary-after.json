@@ -1,8 +1,8 @@
 {
   "generatedAt": "2026-08-25T01:55:29.879Z",
-  "projectRoot": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研",
-  "profileRoot": "C:\\Users\\TinaD\\.dsh",
-  "resolvedProfileRoot": "C:\\Users\\TinaD\\.dsh",
+  "projectRoot": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研",
+  "profileRoot": "%USERPROFILE%\\.dsh",
+  "resolvedProfileRoot": "%USERPROFILE%\\.dsh",
   "sourceEntries": 56,
   "sourceLinks": 0,
   "profileEntries": 664,

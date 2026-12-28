@@ -1,7 +1,7 @@
 {
   "generatedAt": "2026-09-02T03:52:36.628Z",
   "boundary": "mock APIs and local disposable audit workspaces only",
-  "runRoot": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-phase3-audit-2026-09-02\\probe-5XQiap",
+  "runRoot": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-phase3-audit-2026-09-02\\probe-5XQiap",
   "reports": [
     {
       "name": "cross-environment-collision",
@@ -100,8 +100,8 @@
       "metadataHasToken": true,
       "markdownHasCredentials": true,
       "files": [
-        "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-phase3-audit-2026-09-02\\probe-5XQiap\\url\\result\\oasis-result.md",
-        "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-phase3-audit-2026-09-02\\probe-5XQiap\\url\\result\\oasis-result.oasis.json"
+        "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-phase3-audit-2026-09-02\\probe-5XQiap\\url\\result\\oasis-result.md",
+        "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-phase3-audit-2026-09-02\\probe-5XQiap\\url\\result\\oasis-result.oasis.json"
       ]
     },
     {

@@ -7,7 +7,7 @@
       "value": {
         "workspace": {
           "workspaceId": "742288fe-31d7-4ba3-8046-e90d9c387ec7",
-          "path": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研",
+          "path": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研",
           "title": "9、绿洲慧写4.0预研",
           "sessionIds": [],
           "createdAt": "2026-08-26T07:56:47.467Z",
@@ -47,7 +47,7 @@
       "value": {
         "workspace": {
           "workspaceId": "e08dc5d2-63ce-4176-9d94-918a225e554a",
-          "path": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service",
+          "path": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service",
           "title": "oasis-professional-service",
           "sessionIds": [],
           "createdAt": "2026-08-26T07:56:47.879Z",
@@ -151,7 +151,7 @@
             "updatedAt": 1787731007906,
             "running": true,
             "blank": false,
-            "cwd": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service",
+            "cwd": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service",
             "agentPreset": "standard",
             "projections": {
               "asOfSeq": 6,
@@ -231,7 +231,7 @@
             "updatedAt": 1787731007863,
             "running": true,
             "blank": false,
-            "cwd": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研",
+            "cwd": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研",
             "agentPreset": "standard",
             "projections": {
               "asOfSeq": 6,
@@ -311,7 +311,7 @@
             "updatedAt": 1787731007510,
             "running": true,
             "blank": false,
-            "cwd": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研",
+            "cwd": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研",
             "agentPreset": "standard",
             "projections": {
               "asOfSeq": 6,

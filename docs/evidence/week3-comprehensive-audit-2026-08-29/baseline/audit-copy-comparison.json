@@ -1,7 +1,7 @@
 {
   "generatedAt": "2026-08-29T04:16:19.239Z",
-  "sourceRoot": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研",
-  "copyRoot": "C:\\Users\\TinaD\\.codex\\visualizations\\2026\\08\\21\\01a026ba-0115-7760-a697-cde3f3e68624\\week3-comprehensive-audit-workspace-2026-08-29",
+  "sourceRoot": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研",
+  "copyRoot": "%USERPROFILE%\\.codex\\visualizations\\2026\\08\\21\\01a026ba-0115-7760-a697-cde3f3e68624\\week3-comprehensive-audit-workspace-2026-08-29",
   "roots": [
     ".dsh/skills/dsh-plugin-development",
     "packages/oasis-professional-service/src",

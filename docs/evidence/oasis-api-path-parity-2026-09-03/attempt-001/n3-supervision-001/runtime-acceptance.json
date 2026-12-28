@@ -45,15 +45,15 @@
   "hypothesis": "H1 supported in this independent process only; not proof of Edge root cause",
   "readyFilesUnchanged": [
     {
-      "path": "D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研/docs/evidence/oasis-api-path-parity-2026-09-03/attempt-001/n3-supervision-001/owner-once.mjs",
+      "path": "%OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研/docs/evidence/oasis-api-path-parity-2026-09-03/attempt-001/n3-supervision-001/owner-once.mjs",
       "unchanged": true
     },
     {
-      "path": "D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研/docs/evidence/oasis-api-path-parity-2026-09-03/attempt-001/n3-supervision-001/owner-once.test.mjs",
+      "path": "%OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研/docs/evidence/oasis-api-path-parity-2026-09-03/attempt-001/n3-supervision-001/owner-once.test.mjs",
       "unchanged": true
     },
     {
-      "path": "D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研/docs/evidence/oasis-api-path-parity-2026-09-03/attempt-001/n3-supervision-001/test-runner.mjs",
+      "path": "%OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研/docs/evidence/oasis-api-path-parity-2026-09-03/attempt-001/n3-supervision-001/test-runner.mjs",
       "unchanged": true
     }
   ],

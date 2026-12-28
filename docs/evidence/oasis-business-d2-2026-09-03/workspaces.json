@@ -1,13 +1,13 @@
 [
   {
     "title": "D2 文字验收 A",
-    "workspacePath": "C:/Users/TinaD/AppData/Local/Temp/oasis-dsh-business-d2-20260903-01/workspace-a",
+    "workspacePath": "%USERPROFILE%/AppData/Local/Temp/oasis-dsh-business-d2-20260903-01/workspace-a",
     "workspaceId": "3ae62d87-1b28-4529-83e3-884103631516",
     "sessionId": "session-856c0197-5fbd-49d5-b7f7-5716f877ee01"
   },
   {
     "title": "D2 隔离检查 B",
-    "workspacePath": "C:/Users/TinaD/AppData/Local/Temp/oasis-dsh-business-d2-20260903-01/workspace-b",
+    "workspacePath": "%USERPROFILE%/AppData/Local/Temp/oasis-dsh-business-d2-20260903-01/workspace-b",
     "workspaceId": "2eb80b2f-f898-4171-8d86-fe36d34bd419",
     "sessionId": "session-2e7e606d-0bf6-4949-bb36-b1c5265c9b83"
   }

@@ -5,7 +5,7 @@
   "entriesAfter": 13746,
   "linksBefore": 530,
   "linksAfter": 530,
-  "resolvedRootBefore": "C:\\Users\\TinaD\\.dsh",
-  "resolvedRootAfter": "C:\\Users\\TinaD\\.dsh",
+  "resolvedRootBefore": "%USERPROFILE%\\.dsh",
+  "resolvedRootAfter": "%USERPROFILE%\\.dsh",
   "equal": true
 }

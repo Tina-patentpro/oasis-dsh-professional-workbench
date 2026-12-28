@@ -2,7 +2,7 @@
   "generatedAt": "2026-08-29T07:38:02.224Z",
   "inspectionOnly": true,
   "installedPackage": {
-    "path": "C:\\Users\\TinaD\\.dsh\\profiles\\web\\node_modules\\dsh-better-sidebar",
+    "path": "%USERPROFILE%\\.dsh\\profiles\\web\\node_modules\\dsh-better-sidebar",
     "version": "0.15.2"
   },
   "serviceDeclaration": "lib/types/client/service.d.ts",

@@ -1,3 +1,4 @@
+import { homedir as localUserHome } from 'node:os'
 // Create a NEW local Desktop candidate from the exact installed 2.0.5 bytes.
 // Never edit the installation, a Profile, or an existing output directory.
 import { cp, lstat, mkdir, readFile, realpath, writeFile } from 'node:fs/promises'
@@ -10,7 +11,7 @@ import { assembleStage3Sidebar } from './assemble-stage3-sidebar.mjs'
 import { assembleStage3WebMarkdown } from './assemble-stage3-web-markdown.mjs'
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..')
-const source = resolve(process.argv[2] ?? 'C:/Users/TinaD/AppData/Local/Programs/DSH Desktop')
+const source = resolve(process.argv[2] ?? (process.env.LOCALAPPDATA || localUserHome() + '/AppData/Local') + '/Programs/DSH Desktop')
 const scratch = join(root, '.dsh-test')
 const destination = join(scratch, 'stage3-desktop-app')
 const appPath = 'resources/app.asar.unpacked'

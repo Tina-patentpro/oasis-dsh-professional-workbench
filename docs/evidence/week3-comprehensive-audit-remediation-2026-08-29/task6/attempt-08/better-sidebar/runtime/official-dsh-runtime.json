@@ -1,8 +1,8 @@
 {
-  "sourcePackageRoot": "C:\\Users\\TinaD\\AppData\\Roaming\\npm\\node_modules\\@deepseek-ai\\dsh",
-  "sourceCli": "C:\\Users\\TinaD\\AppData\\Roaming\\npm\\node_modules\\@deepseek-ai\\dsh\\lib\\bin.js",
-  "copiedPackageRoot": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh",
-  "copiedCli": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\lib\\bin.js",
+  "sourcePackageRoot": "%USERPROFILE%\\AppData\\Roaming\\npm\\node_modules\\@deepseek-ai\\dsh",
+  "sourceCli": "%USERPROFILE%\\AppData\\Roaming\\npm\\node_modules\\@deepseek-ai\\dsh\\lib\\bin.js",
+  "copiedPackageRoot": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh",
+  "copiedCli": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\lib\\bin.js",
   "version": "0.1.1-rc.2",
   "sourcePackageJsonSha256": "DC930C0B18158F49AE3753CEAF6B1B7AE71DC6C8F45C85A2D679B142024ADDF7",
   "copiedPackageJsonSha256": "DC930C0B18158F49AE3753CEAF6B1B7AE71DC6C8F45C85A2D679B142024ADDF7"

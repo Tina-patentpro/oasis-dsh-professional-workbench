@@ -1077,18 +1077,18 @@
     "runId": "run-1018cc54-2e8f-42a3-b699-bc95e96335a3",
     "artifactId": "sha256:a027b79ef22bbbcf566f2371d4ea801d9869c0a7b61a78bdd78ad352f6cab739",
     "relativeDirectory": "host1-token-carryover",
-    "absoluteTarget": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-qCx3PA\\oasis-week3-workspace-a\\host1-token-carryover",
+    "absoluteTarget": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-qCx3PA\\oasis-week3-workspace-a\\host1-token-carryover",
     "files": [
       {
         "relativePath": "host1-token-carryover\\technical-rd-v1-local-mock.md",
-        "absolutePath": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-qCx3PA\\oasis-week3-workspace-a\\host1-token-carryover\\technical-rd-v1-local-mock.md",
+        "absolutePath": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-qCx3PA\\oasis-week3-workspace-a\\host1-token-carryover\\technical-rd-v1-local-mock.md",
         "sizeBytes": 2593,
         "sha256": "a027b79ef22bbbcf566f2371d4ea801d9869c0a7b61a78bdd78ad352f6cab739",
         "mediaType": "text/markdown"
       },
       {
         "relativePath": "host1-token-carryover\\technical-rd-v1-local-mock.oasis.json",
-        "absolutePath": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-qCx3PA\\oasis-week3-workspace-a\\host1-token-carryover\\technical-rd-v1-local-mock.oasis.json",
+        "absolutePath": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-qCx3PA\\oasis-week3-workspace-a\\host1-token-carryover\\technical-rd-v1-local-mock.oasis.json",
         "sizeBytes": 814,
         "sha256": "20666177e5ea5fdcb78d72252bf3570122e9dfc9f150dc2a30cbcc3728d4b2a4",
         "mediaType": "application/json"

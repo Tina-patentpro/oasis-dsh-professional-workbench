@@ -12,32 +12,32 @@
   "unapprovedChanges": [],
   "external": [
     {
-      "path": "D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研/scripts/verify-oasis-api-phase4.mjs",
+      "path": "%OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研/scripts/verify-oasis-api-phase4.mjs",
       "sha256": "B24C744AD2AC52288CED0EDE310846DEDF25463DE2AFB2E6F9BC4A3F2D5FB298",
       "unchanged": true
     },
     {
-      "path": "D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研/scripts/oasis-api-phase4-browser-worker.mjs",
+      "path": "%OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研/scripts/oasis-api-phase4-browser-worker.mjs",
       "sha256": "8469C31270E18BA2A371F127DE9819276ED9B8776C4CF0C750B7D3BFF015B104",
       "unchanged": true
     },
     {
-      "path": "D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研/tests/scripts/oasis-api-phase4-contract.test.mjs",
+      "path": "%OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研/tests/scripts/oasis-api-phase4-contract.test.mjs",
       "sha256": "8BDD1E4C099845A026F97F78809D8ECF02CB54639C062595051CE08874F90932",
       "unchanged": true
     },
     {
-      "path": "D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研/scripts/diagnose-oasis-api-phase4-windows.mjs",
+      "path": "%OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研/scripts/diagnose-oasis-api-phase4-windows.mjs",
       "sha256": "BE641E3368D58FDC62B3D00776772A73823E0D2CEB052DDB1BAE5E2E7805AECE",
       "unchanged": true
     },
     {
-      "path": "D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研/scripts/oasis-api-phase4-windows-probe.ps1",
+      "path": "%OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研/scripts/oasis-api-phase4-windows-probe.ps1",
       "sha256": "0AC6A04B45F6A8E6755B31CD851D9D0E6F5C1F4B0FD4136B29144CF5AD16DB67",
       "unchanged": true
     },
     {
-      "path": "D:/OneDrive/4、董娣相关/3、绿洲慧写3.0/绿洲前端/API接口文档-用户端.md",
+      "path": "%OASIS_SYNC_ROOT%/3、绿洲慧写3.0/绿洲前端/API接口文档-用户端.md",
       "sha256": "429357F3E60E39AEAAE1C879C475D629633E88F5A1F71975C618C6899768FEB1",
       "unchanged": true
     },
@@ -52,7 +52,7 @@
       "unchanged": true
     },
     {
-      "path": "C:/Users/TinaD/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright-core/lib/coreBundle.js",
+      "path": "%USERPROFILE%/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright-core/lib/coreBundle.js",
       "sha256": "9393FA79E1C67C74EDC26B610D65A4F7ED73D345A762465CC88340A33A2454AC",
       "unchanged": true
     }
@@ -217,5 +217,5 @@
     "stdout": "packages/oasis-professional-service/lib/client.js:2082: trailing whitespace.\n+        \npackages/oasis-professional-service/lib/client.js:2090: trailing whitespace.\n+        \npackages/oasis-professional-service/lib/client.js:2125: trailing whitespace.\n+        \npackages/oasis-professional-service/lib/client.js:2133: trailing whitespace.\n+        \n",
     "stderr": "warning: in the working copy of 'packages/oasis-professional-service/lib/client.js', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'packages/oasis-professional-service/src/client/OasisWorkbenchSurface.js', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'packages/oasis-professional-service/src/client/PanelPages.js', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'packages/oasis-professional-service/src/client/ProfessionalServicePanel.js', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'packages/oasis-professional-service/src/client/RunPreview.js', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'packages/oasis-professional-service/src/client/workbench-remote.js', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'packages/oasis-professional-service/src/client/workbench-store.js', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'packages/oasis-professional-service/src/index.js', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'packages/oasis-professional-service/src/oasis-api-contract.js', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'packages/oasis-professional-service/src/oasis-origin-policy.js', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'packages/oasis-professional-service/src/oasis-remote-service.js', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'packages/oasis-professional-service/src/workbench-contract.js', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'packages/oasis-professional-service/src/workbench-rpc.js', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'packages/oasis-professional-service/src/workbench-service.js', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'packages/oasis-professional-service/src/writeback-service.js', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'packages/oasis-professional-service/test/host-tool.test.mjs', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'packages/oasis-professional-service/test/oasis-api-contract.test.mjs', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'packages/oasis-professional-service/test/oasis-remote-service.test.mjs', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'packages/oasis-professional-service/test/panel-local-loop-ui.test.mjs', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'packages/oasis-professional-service/test/workbench-remote.test.mjs', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'packages/oasis-professional-service/test/workbench-rpc.test.mjs', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'packages/oasis-professional-service/test/workbench-service.test.mjs', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'packages/oasis-professional-service/test/workbench-store.test.mjs', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'packages/oasis-professional-service/test/workbench-v3-contract.test.mjs', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'packages/oasis-professional-service/test/writeback-service.test.mjs', LF will be replaced by CRLF the next time Git touches it\n"
   },
-  "inventoryWarnings": "warning: unable to access 'C:\\Users\\TinaD/.config/git/ignore': Permission denied\n"
+  "inventoryWarnings": "warning: unable to access '%USERPROFILE%/.config/git/ignore': Permission denied\n"
 }

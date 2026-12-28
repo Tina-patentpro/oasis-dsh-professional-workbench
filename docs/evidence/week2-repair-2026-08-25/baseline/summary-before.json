@@ -22,9 +22,9 @@
     "docs/evidence/week2-repair-2026-08-25/allowed-changes.txt"
   ],
   "productRootsSha256": "E4F2EE1C55F8BDF510E662FDF65287F22C3E283F8037C590ED83B95DBDFF32D0",
-  "projectRoot": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研",
-  "profileRoot": "C:\\Users\\TinaD\\.dsh",
-  "resolvedProfileRoot": "C:\\Users\\TinaD\\.dsh",
+  "projectRoot": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研",
+  "profileRoot": "%USERPROFILE%\\.dsh",
+  "resolvedProfileRoot": "%USERPROFILE%\\.dsh",
   "productEntries": 109,
   "profileEntries": 664,
   "profileLinks": 530,

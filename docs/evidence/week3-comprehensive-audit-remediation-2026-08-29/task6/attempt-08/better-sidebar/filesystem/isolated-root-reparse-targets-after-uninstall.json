@@ -1,1740 +1,1740 @@
 {
-  "scannedRoot": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p",
-  "declaredRoot": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p",
+  "scannedRoot": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p",
+  "declaredRoot": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p",
   "count": 433,
   "allTargetsWithinDeclaredRoot": true,
   "rows": [
     {
       "path": "home/profiles/node_modules/@anthropic-ai/sdk",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@anthropic-ai\\sdk"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@anthropic-ai\\sdk"
     },
     {
       "path": "home/profiles/node_modules/@aws/lambda-invoke-store",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@aws\\lambda-invoke-store"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@aws\\lambda-invoke-store"
     },
     {
       "path": "home/profiles/node_modules/@aws-crypto/sha256-browser",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@aws-crypto\\sha256-browser"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@aws-crypto\\sha256-browser"
     },
     {
       "path": "home/profiles/node_modules/@aws-crypto/sha256-js",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@aws-crypto\\sha256-js"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@aws-crypto\\sha256-js"
     },
     {
       "path": "home/profiles/node_modules/@aws-crypto/supports-web-crypto",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@aws-crypto\\supports-web-crypto"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@aws-crypto\\supports-web-crypto"
     },
     {
       "path": "home/profiles/node_modules/@aws-crypto/util",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@aws-crypto\\util"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@aws-crypto\\util"
     },
     {
       "path": "home/profiles/node_modules/@aws-sdk/client-bedrock-runtime",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@aws-sdk\\client-bedrock-runtime"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@aws-sdk\\client-bedrock-runtime"
     },
     {
       "path": "home/profiles/node_modules/@aws-sdk/core",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@aws-sdk\\core"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@aws-sdk\\core"
     },
     {
       "path": "home/profiles/node_modules/@aws-sdk/credential-provider-env",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@aws-sdk\\credential-provider-env"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@aws-sdk\\credential-provider-env"
     },
     {
       "path": "home/profiles/node_modules/@aws-sdk/credential-provider-http",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@aws-sdk\\credential-provider-http"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@aws-sdk\\credential-provider-http"
     },
     {
       "path": "home/profiles/node_modules/@aws-sdk/credential-provider-ini",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@aws-sdk\\credential-provider-ini"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@aws-sdk\\credential-provider-ini"
     },
     {
       "path": "home/profiles/node_modules/@aws-sdk/credential-provider-login",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@aws-sdk\\credential-provider-login"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@aws-sdk\\credential-provider-login"
     },
     {
       "path": "home/profiles/node_modules/@aws-sdk/credential-provider-node",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@aws-sdk\\credential-provider-node"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@aws-sdk\\credential-provider-node"
     },
     {
       "path": "home/profiles/node_modules/@aws-sdk/credential-provider-process",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@aws-sdk\\credential-provider-process"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@aws-sdk\\credential-provider-process"
     },
     {
       "path": "home/profiles/node_modules/@aws-sdk/credential-provider-sso",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@aws-sdk\\credential-provider-sso"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@aws-sdk\\credential-provider-sso"
     },
     {
       "path": "home/profiles/node_modules/@aws-sdk/credential-provider-web-identity",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@aws-sdk\\credential-provider-web-identity"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@aws-sdk\\credential-provider-web-identity"
     },
     {
       "path": "home/profiles/node_modules/@aws-sdk/eventstream-handler-node",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@aws-sdk\\eventstream-handler-node"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@aws-sdk\\eventstream-handler-node"
     },
     {
       "path": "home/profiles/node_modules/@aws-sdk/middleware-eventstream",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@aws-sdk\\middleware-eventstream"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@aws-sdk\\middleware-eventstream"
     },
     {
       "path": "home/profiles/node_modules/@aws-sdk/middleware-websocket",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@aws-sdk\\middleware-websocket"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@aws-sdk\\middleware-websocket"
     },
     {
       "path": "home/profiles/node_modules/@aws-sdk/nested-clients",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@aws-sdk\\nested-clients"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@aws-sdk\\nested-clients"
     },
     {
       "path": "home/profiles/node_modules/@aws-sdk/signature-v4-multi-region",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@aws-sdk\\signature-v4-multi-region"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@aws-sdk\\signature-v4-multi-region"
     },
     {
       "path": "home/profiles/node_modules/@aws-sdk/token-providers",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@aws-sdk\\token-providers"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@aws-sdk\\token-providers"
     },
     {
       "path": "home/profiles/node_modules/@aws-sdk/types",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@aws-sdk\\types"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@aws-sdk\\types"
     },
     {
       "path": "home/profiles/node_modules/@aws-sdk/util-locate-window",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@aws-sdk\\util-locate-window"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@aws-sdk\\util-locate-window"
     },
     {
       "path": "home/profiles/node_modules/@aws-sdk/xml-builder",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@aws-sdk\\xml-builder"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@aws-sdk\\xml-builder"
     },
     {
       "path": "home/profiles/node_modules/@babel/code-frame",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@babel\\code-frame"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@babel\\code-frame"
     },
     {
       "path": "home/profiles/node_modules/@babel/helper-validator-identifier",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@babel\\helper-validator-identifier"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@babel\\helper-validator-identifier"
     },
     {
       "path": "home/profiles/node_modules/@babel/runtime",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@babel\\runtime"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@babel\\runtime"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/cordis",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\cordis"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\cordis"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/cordis-plugin-group",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\cordis-plugin-group"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\cordis-plugin-group"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/cordis-plugin-hmr",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\cordis-plugin-hmr"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\cordis-plugin-hmr"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/cordis-plugin-include",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\cordis-plugin-include"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\cordis-plugin-include"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/cordis-plugin-loader",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\cordis-plugin-loader"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\cordis-plugin-loader"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/cordis-plugin-timer",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\cordis-plugin-timer"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\cordis-plugin-timer"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/cosmokit",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\cosmokit"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\cosmokit"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-agent",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-agent"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-agent"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-agent-default-model",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-agent-default-model"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-agent-default-model"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-agent-instructions",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-agent-instructions"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-agent-instructions"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-agent-loop",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-agent-loop"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-agent-loop"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-agent-presets",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-agent-presets"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-agent-presets"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-agent-tool-presentation",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-agent-tool-presentation"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-agent-tool-presentation"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-anonymous-user-id",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-anonymous-user-id"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-anonymous-user-id"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-api-gateway",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-api-gateway"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-api-gateway"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-api-remotes",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-api-remotes"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-api-remotes"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-app-boot",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-app-boot"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-app-boot"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-atomic-write",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-atomic-write"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-atomic-write"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-attachment",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-attachment"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-attachment"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-attachment-local",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-attachment-local"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-attachment-local"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-authorization",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-authorization"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-authorization"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-base",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-base"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-base"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-bash-local",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-bash-local"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-bash-local"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-bash-sandbox",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-bash-sandbox"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-bash-sandbox"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-brand",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-brand"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-brand"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-client-connection",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-client-connection"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-client-connection"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-client-hmr",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-client-hmr"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-client-hmr"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-client-locale",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-client-locale"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-client-locale"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-client-modules",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-client-modules"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-client-modules"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-client-runtime",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-client-runtime"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-client-runtime"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-client-ui-agent-preset",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-client-ui-agent-preset"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-client-ui-agent-preset"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-client-ui-attachment",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-client-ui-attachment"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-client-ui-attachment"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-client-ui-brand-official",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-client-ui-brand-official"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-client-ui-brand-official"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-client-ui-commands",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-client-ui-commands"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-client-ui-commands"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-client-ui-conversation",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-client-ui-conversation"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-client-ui-conversation"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-client-ui-cordis",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-client-ui-cordis"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-client-ui-cordis"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-client-ui-deliverables",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-client-ui-deliverables"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-client-ui-deliverables"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-client-ui-directory-picker-browse",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-client-ui-directory-picker-browse"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-client-ui-directory-picker-browse"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-client-ui-directory-picker-native",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-client-ui-directory-picker-native"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-client-ui-directory-picker-native"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-client-ui-goal",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-client-ui-goal"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-client-ui-goal"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-client-ui-input-trigger",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-client-ui-input-trigger"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-client-ui-input-trigger"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-client-ui-jobs",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-client-ui-jobs"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-client-ui-jobs"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-client-ui-layout",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-client-ui-layout"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-client-ui-layout"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-client-ui-message-feedback",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-client-ui-message-feedback"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-client-ui-message-feedback"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-client-ui-model-selection",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-client-ui-model-selection"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-client-ui-model-selection"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-client-ui-permission-presets",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-client-ui-permission-presets"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-client-ui-permission-presets"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-client-ui-plan",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-client-ui-plan"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-client-ui-plan"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-client-ui-reference",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-client-ui-reference"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-client-ui-reference"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-client-ui-renderer",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-client-ui-renderer"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-client-ui-renderer"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-client-ui-settings",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-client-ui-settings"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-client-ui-settings"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-client-ui-settings-general",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-client-ui-settings-general"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-client-ui-settings-general"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-client-ui-settings-models",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-client-ui-settings-models"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-client-ui-settings-models"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-client-ui-settings-plugin-inventory",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-client-ui-settings-plugin-inventory"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-client-ui-settings-plugin-inventory"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-client-ui-settings-plugins",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-client-ui-settings-plugins"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-client-ui-settings-plugins"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-client-ui-sidebar",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-client-ui-sidebar"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-client-ui-sidebar"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-client-ui-skill",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-client-ui-skill"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-client-ui-skill"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-client-ui-subagent",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-client-ui-subagent"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-client-ui-subagent"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-client-ui-theme",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-client-ui-theme"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-client-ui-theme"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-client-ui-tool",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-client-ui-tool"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-client-ui-tool"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-client-ui-trajectory",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-client-ui-trajectory"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-client-ui-trajectory"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-client-ui-user-questions",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-client-ui-user-questions"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-client-ui-user-questions"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-client-ui-workflow-run",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-client-ui-workflow-run"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-client-ui-workflow-run"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-client-ui-workspace",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-client-ui-workspace"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-client-ui-workspace"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-cmdline",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-cmdline"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-cmdline"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-code-runtime",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-code-runtime"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-code-runtime"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-code-runtime-worker-thread",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-code-runtime-worker-thread"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-code-runtime-worker-thread"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-command-compact",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-command-compact"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-command-compact"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-command-feedback",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-command-feedback"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-command-feedback"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-command-goal",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-command-goal"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-command-goal"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-commands",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-commands"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-commands"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-compaction",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-compaction"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-compaction"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-compaction-basic",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-compaction-basic"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-compaction-basic"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-compaction-tool-result-pruner",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-compaction-tool-result-pruner"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-compaction-tool-result-pruner"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-cordis-client-runner",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-cordis-client-runner"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-cordis-client-runner"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-cordis-host-runner",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-cordis-host-runner"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-cordis-host-runner"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-credentials",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-credentials"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-credentials"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-credentials-local",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-credentials-local"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-credentials-local"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-file-reference",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-file-reference"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-file-reference"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-file-reference-local",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-file-reference-local"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-file-reference-local"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-fs",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-fs"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-fs"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-fs-local",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-fs-local"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-fs-local"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-fs-observation-policy",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-fs-observation-policy"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-fs-observation-policy"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-fs-sandbox",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-fs-sandbox"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-fs-sandbox"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-goal",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-goal"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-goal"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-goal-round-driver",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-goal-round-driver"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-goal-round-driver"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-headless",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-headless"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-headless"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-home-paths",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-home-paths"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-home-paths"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-host-apiproxy",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-host-apiproxy"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-host-apiproxy"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-host-directory-picker",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-host-directory-picker"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-host-directory-picker"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-host-directory-picker-auto",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-host-directory-picker-auto"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-host-directory-picker-auto"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-host-directory-picker-browse",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-host-directory-picker-browse"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-host-directory-picker-browse"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-host-directory-picker-native",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-host-directory-picker-native"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-host-directory-picker-native"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-host-frontend-static",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-host-frontend-static"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-host-frontend-static"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-host-plugin-inventory",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-host-plugin-inventory"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-host-plugin-inventory"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-host-webserver",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-host-webserver"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-host-webserver"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-invariants",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-invariants"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-invariants"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-jobs",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-jobs"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-jobs"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-jobs-local",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-jobs-local"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-jobs-local"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-launch-environment",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-launch-environment"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-launch-environment"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-llm",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-llm"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-llm"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-llm-deepseek",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-llm-deepseek"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-llm-deepseek"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-llm-pi-ai",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-llm-pi-ai"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-llm-pi-ai"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-llm-retry",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-llm-retry"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-llm-retry"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-mcp-client",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-mcp-client"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-mcp-client"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-message-feedback",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-message-feedback"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-message-feedback"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-native-command",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-native-command"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-native-command"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-output-retention",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-output-retention"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-output-retention"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-permission-presets",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-permission-presets"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-permission-presets"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-persona",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-persona"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-persona"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-plan-mode",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-plan-mode"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-plan-mode"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-pwsh-local",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-pwsh-local"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-pwsh-local"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-pwsh-sandbox",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-pwsh-sandbox"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-pwsh-sandbox"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-repeat-tool-reminder",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-repeat-tool-reminder"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-repeat-tool-reminder"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-sandbox",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-sandbox"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-sandbox"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-sandbox-local",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-sandbox-local"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-sandbox-local"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-sandbox-policy",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-sandbox-policy"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-sandbox-policy"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-sandbox-windows-acl",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-sandbox-windows-acl"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-sandbox-windows-acl"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-schedule",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-schedule"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-schedule"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-scope",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-scope"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-scope"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-session",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-session"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-session"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-session-checkpoint-policy",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-session-checkpoint-policy"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-session-checkpoint-policy"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-session-log-export",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-session-log-export"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-session-log-export"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-session-persistence",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-session-persistence"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-session-persistence"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-session-persistence-jsonl",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-session-persistence-jsonl"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-session-persistence-jsonl"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-session-projection",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-session-projection"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-session-projection"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-session-projection-cache",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-session-projection-cache"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-session-projection-cache"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-session-query",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-session-query"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-session-query"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-session-query-sqlite",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-session-query-sqlite"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-session-query-sqlite"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-session-reference",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-session-reference"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-session-reference"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-session-stats",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-session-stats"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-session-stats"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-session-telemetry",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-session-telemetry"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-session-telemetry"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-session-telemetry-otel",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-session-telemetry-otel"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-session-telemetry-otel"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-session-title",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-session-title"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-session-title"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-session-title-first-prompt-llm",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-session-title-first-prompt-llm"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-session-title-first-prompt-llm"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-session-title-llm",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-session-title-llm"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-session-title-llm"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-settings",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-settings"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-settings"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-settings-file",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-settings-file"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-settings-file"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-shell",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-shell"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-shell"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-shell-env",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-shell-env"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-shell-env"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-skill",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-skill"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-skill"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-skill-badge",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-skill-badge"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-skill-badge"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-skill-filesystem",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-skill-filesystem"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-skill-filesystem"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-spill",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-spill"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-spill"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-spill-local",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-spill-local"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-spill-local"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-spill-policy",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-spill-policy"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-spill-policy"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-storage",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-storage"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-storage"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-storage-domain",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-storage-domain"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-storage-domain"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-storage-json",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-storage-json"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-storage-json"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-subagent",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-subagent"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-subagent"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-subagent-fork-in-process",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-subagent-fork-in-process"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-subagent-fork-in-process"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-subagent-in-process-driver",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-subagent-in-process-driver"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-subagent-in-process-driver"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-subagent-spawn-in-process",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-subagent-spawn-in-process"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-subagent-spawn-in-process"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-subprocess",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-subprocess"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-subprocess"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-subprocess-local",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-subprocess-local"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-subprocess-local"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-system-prompt",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-system-prompt"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-system-prompt"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-terminal",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-terminal"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-terminal"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-terminal-bash",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-terminal-bash"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-terminal-bash"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-time-context",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-time-context"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-time-context"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-timeout",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-timeout"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-timeout"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-tmux-context",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-tmux-context"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-tmux-context"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-token-meter",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-token-meter"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-token-meter"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-tool-ask-user",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-tool-ask-user"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-tool-ask-user"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-tool-bash",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-tool-bash"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-tool-bash"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-tool-bash-persistent",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-tool-bash-persistent"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-tool-bash-persistent"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-tool-call-timeout-policy",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-tool-call-timeout-policy"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-tool-call-timeout-policy"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-tool-cordis",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-tool-cordis"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-tool-cordis"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-tool-fs",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-tool-fs"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-tool-fs"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-tool-fs-search",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-tool-fs-search"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-tool-fs-search"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-tool-goal",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-tool-goal"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-tool-goal"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-tool-jobs",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-tool-jobs"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-tool-jobs"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-tool-pwsh",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-tool-pwsh"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-tool-pwsh"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-tool-pwsh-persistent",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-tool-pwsh-persistent"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-tool-pwsh-persistent"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-tool-ralph",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-tool-ralph"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-tool-ralph"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-tool-skill",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-tool-skill"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-tool-skill"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-tool-str-replace-editor",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-tool-str-replace-editor"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-tool-str-replace-editor"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-tool-subagent",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-tool-subagent"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-tool-subagent"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-tool-subagent-control",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-tool-subagent-control"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-tool-subagent-control"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-tool-subagent-report",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-tool-subagent-report"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-tool-subagent-report"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-tool-todo",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-tool-todo"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-tool-todo"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-tool-web",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-tool-web"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-tool-web"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-tool-workflow",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-tool-workflow"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-tool-workflow"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-tools",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-tools"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-tools"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-typert-loader",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-typert-loader"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-typert-loader"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-typert-protocol",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-typert-protocol"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-typert-protocol"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-typert-registry",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-typert-registry"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-typert-registry"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-user-approval",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-user-approval"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-user-approval"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-user-questions",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-user-questions"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-user-questions"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-web",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-web"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-web"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-web-app",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-web-app"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-web-app"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-web-frontend",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-web-frontend"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-web-frontend"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-web-search-deepseek",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-web-search-deepseek"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-web-search-deepseek"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-workflow",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-workflow"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-workflow"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-workflow-worker-thread",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-workflow-worker-thread"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-workflow-worker-thread"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/dsh-workspace",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-workspace"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-workspace"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/node-addon-landlock-run",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\node-addon-landlock-run"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\node-addon-landlock-run"
     },
     {
       "path": "home/profiles/node_modules/@deepseek-ai/schemastery",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\schemastery"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\schemastery"
     },
     {
       "path": "home/profiles/node_modules/@earendil-works/pi-ai",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@earendil-works\\pi-ai"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@earendil-works\\pi-ai"
     },
     {
       "path": "home/profiles/node_modules/@google/genai",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@google\\genai"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@google\\genai"
     },
     {
       "path": "home/profiles/node_modules/@hono/node-server",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@hono\\node-server"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@hono\\node-server"
     },
     {
       "path": "home/profiles/node_modules/@img/colour",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@img\\colour"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@img\\colour"
     },
     {
       "path": "home/profiles/node_modules/@joplin/turndown-plugin-gfm",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@joplin\\turndown-plugin-gfm"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@joplin\\turndown-plugin-gfm"
     },
     {
       "path": "home/profiles/node_modules/@mistralai/mistralai",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@mistralai\\mistralai"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@mistralai\\mistralai"
     },
     {
       "path": "home/profiles/node_modules/@mixmark-io/domino",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@mixmark-io\\domino"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@mixmark-io\\domino"
     },
     {
       "path": "home/profiles/node_modules/@modelcontextprotocol/sdk",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@modelcontextprotocol\\sdk"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@modelcontextprotocol\\sdk"
     },
     {
       "path": "home/profiles/node_modules/@opentelemetry/api",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@opentelemetry\\api"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@opentelemetry\\api"
     },
     {
       "path": "home/profiles/node_modules/@opentelemetry/api-logs",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@opentelemetry\\api-logs"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@opentelemetry\\api-logs"
     },
     {
       "path": "home/profiles/node_modules/@opentelemetry/core",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@opentelemetry\\core"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@opentelemetry\\core"
     },
     {
       "path": "home/profiles/node_modules/@opentelemetry/exporter-logs-otlp-http",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@opentelemetry\\exporter-logs-otlp-http"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@opentelemetry\\exporter-logs-otlp-http"
     },
     {
       "path": "home/profiles/node_modules/@opentelemetry/otlp-exporter-base",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@opentelemetry\\otlp-exporter-base"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@opentelemetry\\otlp-exporter-base"
     },
     {
       "path": "home/profiles/node_modules/@opentelemetry/otlp-transformer",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@opentelemetry\\otlp-transformer"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@opentelemetry\\otlp-transformer"
     },
     {
       "path": "home/profiles/node_modules/@opentelemetry/resources",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@opentelemetry\\resources"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@opentelemetry\\resources"
     },
     {
       "path": "home/profiles/node_modules/@opentelemetry/sdk-logs",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@opentelemetry\\sdk-logs"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@opentelemetry\\sdk-logs"
     },
     {
       "path": "home/profiles/node_modules/@opentelemetry/sdk-metrics",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@opentelemetry\\sdk-metrics"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@opentelemetry\\sdk-metrics"
     },
     {
       "path": "home/profiles/node_modules/@opentelemetry/sdk-trace",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@opentelemetry\\sdk-trace"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@opentelemetry\\sdk-trace"
     },
     {
       "path": "home/profiles/node_modules/@opentelemetry/semantic-conventions",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@opentelemetry\\semantic-conventions"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@opentelemetry\\semantic-conventions"
     },
     {
       "path": "home/profiles/node_modules/@protobufjs/aspromise",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@protobufjs\\aspromise"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@protobufjs\\aspromise"
     },
     {
       "path": "home/profiles/node_modules/@protobufjs/base64",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@protobufjs\\base64"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@protobufjs\\base64"
     },
     {
       "path": "home/profiles/node_modules/@protobufjs/codegen",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@protobufjs\\codegen"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@protobufjs\\codegen"
     },
     {
       "path": "home/profiles/node_modules/@protobufjs/eventemitter",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@protobufjs\\eventemitter"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@protobufjs\\eventemitter"
     },
     {
       "path": "home/profiles/node_modules/@protobufjs/fetch",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@protobufjs\\fetch"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@protobufjs\\fetch"
     },
     {
       "path": "home/profiles/node_modules/@protobufjs/float",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@protobufjs\\float"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@protobufjs\\float"
     },
     {
       "path": "home/profiles/node_modules/@protobufjs/path",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@protobufjs\\path"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@protobufjs\\path"
     },
     {
       "path": "home/profiles/node_modules/@protobufjs/pool",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@protobufjs\\pool"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@protobufjs\\pool"
     },
     {
       "path": "home/profiles/node_modules/@protobufjs/utf8",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@protobufjs\\utf8"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@protobufjs\\utf8"
     },
     {
       "path": "home/profiles/node_modules/@smithy/core",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@smithy\\core"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@smithy\\core"
     },
     {
       "path": "home/profiles/node_modules/@smithy/credential-provider-imds",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@smithy\\credential-provider-imds"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@smithy\\credential-provider-imds"
     },
     {
       "path": "home/profiles/node_modules/@smithy/fetch-http-handler",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@smithy\\fetch-http-handler"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@smithy\\fetch-http-handler"
     },
     {
       "path": "home/profiles/node_modules/@smithy/is-array-buffer",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@smithy\\is-array-buffer"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@smithy\\is-array-buffer"
     },
     {
       "path": "home/profiles/node_modules/@smithy/node-http-handler",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@smithy\\node-http-handler"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@smithy\\node-http-handler"
     },
     {
       "path": "home/profiles/node_modules/@smithy/signature-v4",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@smithy\\signature-v4"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@smithy\\signature-v4"
     },
     {
       "path": "home/profiles/node_modules/@smithy/types",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@smithy\\types"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@smithy\\types"
     },
     {
       "path": "home/profiles/node_modules/@smithy/util-buffer-from",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@smithy\\util-buffer-from"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@smithy\\util-buffer-from"
     },
     {
       "path": "home/profiles/node_modules/@smithy/util-utf8",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@smithy\\util-utf8"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@smithy\\util-utf8"
     },
     {
       "path": "home/profiles/node_modules/@standard-schema/spec",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@standard-schema\\spec"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@standard-schema\\spec"
     },
     {
       "path": "home/profiles/node_modules/@tanstack/react-virtual",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-client-ui-trajectory\\node_modules\\@tanstack\\react-virtual"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-client-ui-trajectory\\node_modules\\@tanstack\\react-virtual"
     },
     {
       "path": "home/profiles/node_modules/@tanstack/virtual-core",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@tanstack\\virtual-core"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@tanstack\\virtual-core"
     },
     {
       "path": "home/profiles/node_modules/@types/node",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@types\\node"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@types\\node"
     },
     {
       "path": "home/profiles/node_modules/@types/retry",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@types\\retry"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@types\\retry"
     },
     {
       "path": "home/profiles/node_modules/@vscode/ripgrep",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@vscode\\ripgrep"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@vscode\\ripgrep"
     },
     {
       "path": "home/profiles/node_modules/accepts",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\accepts"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\accepts"
     },
     {
       "path": "home/profiles/node_modules/agent-base",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\agent-base"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\agent-base"
     },
     {
       "path": "home/profiles/node_modules/ajv",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\ajv"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\ajv"
     },
     {
       "path": "home/profiles/node_modules/ajv-formats",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\ajv-formats"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\ajv-formats"
     },
     {
       "path": "home/profiles/node_modules/argparse",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\argparse"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\argparse"
     },
     {
       "path": "home/profiles/node_modules/base64-js",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\base64-js"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\base64-js"
     },
     {
       "path": "home/profiles/node_modules/bignumber.js",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\bignumber.js"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\bignumber.js"
     },
     {
       "path": "home/profiles/node_modules/body-parser",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\body-parser"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\body-parser"
     },
     {
       "path": "home/profiles/node_modules/bowser",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\bowser"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\bowser"
     },
     {
       "path": "home/profiles/node_modules/buffer-equal-constant-time",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\buffer-equal-constant-time"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\buffer-equal-constant-time"
     },
     {
       "path": "home/profiles/node_modules/bundle-name",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\bundle-name"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\bundle-name"
     },
     {
       "path": "home/profiles/node_modules/bytes",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\bytes"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\bytes"
     },
     {
       "path": "home/profiles/node_modules/call-bind-apply-helpers",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\call-bind-apply-helpers"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\call-bind-apply-helpers"
     },
     {
       "path": "home/profiles/node_modules/call-bound",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\call-bound"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\call-bound"
     },
     {
       "path": "home/profiles/node_modules/chokidar",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\chokidar"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\chokidar"
     },
     {
       "path": "home/profiles/node_modules/clsx",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\clsx"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\clsx"
     },
     {
       "path": "home/profiles/node_modules/commander",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\commander"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\commander"
     },
     {
       "path": "home/profiles/node_modules/content-disposition",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\content-disposition"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\content-disposition"
     },
     {
       "path": "home/profiles/node_modules/content-type",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\content-type"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\content-type"
     },
     {
       "path": "home/profiles/node_modules/cookie",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\cookie"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\cookie"
     },
     {
       "path": "home/profiles/node_modules/cookie-signature",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\cookie-signature"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\cookie-signature"
     },
     {
       "path": "home/profiles/node_modules/cors",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\cors"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\cors"
     },
     {
       "path": "home/profiles/node_modules/cross-spawn",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\cross-spawn"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\cross-spawn"
     },
     {
       "path": "home/profiles/node_modules/data-uri-to-buffer",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\data-uri-to-buffer"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\data-uri-to-buffer"
     },
     {
       "path": "home/profiles/node_modules/debug",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\debug"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\debug"
     },
     {
       "path": "home/profiles/node_modules/default-browser",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\default-browser"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\default-browser"
     },
     {
       "path": "home/profiles/node_modules/default-browser-id",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\default-browser-id"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\default-browser-id"
     },
     {
       "path": "home/profiles/node_modules/define-lazy-prop",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\define-lazy-prop"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\define-lazy-prop"
     },
     {
       "path": "home/profiles/node_modules/depd",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\depd"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\depd"
     },
     {
       "path": "home/profiles/node_modules/detect-libc",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\detect-libc"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\detect-libc"
     },
     {
       "path": "home/profiles/node_modules/diff",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\diff"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\diff"
     },
     {
       "path": "home/profiles/node_modules/dunder-proto",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\dunder-proto"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\dunder-proto"
     },
     {
       "path": "home/profiles/node_modules/ecdsa-sig-formatter",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\ecdsa-sig-formatter"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\ecdsa-sig-formatter"
     },
     {
       "path": "home/profiles/node_modules/ee-first",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\ee-first"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\ee-first"
     },
     {
       "path": "home/profiles/node_modules/encodeurl",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\encodeurl"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\encodeurl"
     },
     {
       "path": "home/profiles/node_modules/es-define-property",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\es-define-property"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\es-define-property"
     },
     {
       "path": "home/profiles/node_modules/es-errors",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\es-errors"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\es-errors"
     },
     {
       "path": "home/profiles/node_modules/es-object-atoms",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\es-object-atoms"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\es-object-atoms"
     },
     {
       "path": "home/profiles/node_modules/escape-html",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\escape-html"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\escape-html"
     },
     {
       "path": "home/profiles/node_modules/etag",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\etag"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\etag"
     },
     {
       "path": "home/profiles/node_modules/eventsource",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\eventsource"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\eventsource"
     },
     {
       "path": "home/profiles/node_modules/eventsource-parser",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\eventsource-parser"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\eventsource-parser"
     },
     {
       "path": "home/profiles/node_modules/express",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\express"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\express"
     },
     {
       "path": "home/profiles/node_modules/express-rate-limit",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\express-rate-limit"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\express-rate-limit"
     },
     {
       "path": "home/profiles/node_modules/extend",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\extend"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\extend"
     },
     {
       "path": "home/profiles/node_modules/fast-deep-equal",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\fast-deep-equal"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\fast-deep-equal"
     },
     {
       "path": "home/profiles/node_modules/fast-uri",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\fast-uri"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\fast-uri"
     },
     {
       "path": "home/profiles/node_modules/fetch-blob",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\fetch-blob"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\fetch-blob"
     },
     {
       "path": "home/profiles/node_modules/fflate",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\fflate"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\fflate"
     },
     {
       "path": "home/profiles/node_modules/finalhandler",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\finalhandler"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\finalhandler"
     },
     {
       "path": "home/profiles/node_modules/formdata-polyfill",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\formdata-polyfill"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\formdata-polyfill"
     },
     {
       "path": "home/profiles/node_modules/forwarded",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\forwarded"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\forwarded"
     },
     {
       "path": "home/profiles/node_modules/fresh",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\fresh"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\fresh"
     },
     {
       "path": "home/profiles/node_modules/function-bind",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\function-bind"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\function-bind"
     },
     {
       "path": "home/profiles/node_modules/gaxios",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\gaxios"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\gaxios"
     },
     {
       "path": "home/profiles/node_modules/gcp-metadata",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\gcp-metadata"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\gcp-metadata"
     },
     {
       "path": "home/profiles/node_modules/get-intrinsic",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\get-intrinsic"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\get-intrinsic"
     },
     {
       "path": "home/profiles/node_modules/get-proto",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\get-proto"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\get-proto"
     },
     {
       "path": "home/profiles/node_modules/google-auth-library",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\google-auth-library"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\google-auth-library"
     },
     {
       "path": "home/profiles/node_modules/google-logging-utils",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\google-logging-utils"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\google-logging-utils"
     },
     {
       "path": "home/profiles/node_modules/gopd",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\gopd"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\gopd"
     },
     {
       "path": "home/profiles/node_modules/has-symbols",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\has-symbols"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\has-symbols"
     },
     {
       "path": "home/profiles/node_modules/hasown",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\hasown"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\hasown"
     },
     {
       "path": "home/profiles/node_modules/hono",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\hono"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\hono"
     },
     {
       "path": "home/profiles/node_modules/http-errors",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\http-errors"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\http-errors"
     },
     {
       "path": "home/profiles/node_modules/http-proxy-agent",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\http-proxy-agent"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\http-proxy-agent"
     },
     {
       "path": "home/profiles/node_modules/https-proxy-agent",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\https-proxy-agent"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\https-proxy-agent"
     },
     {
       "path": "home/profiles/node_modules/iconv-lite",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\iconv-lite"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\iconv-lite"
     },
     {
       "path": "home/profiles/node_modules/immer",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\immer"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\immer"
     },
     {
       "path": "home/profiles/node_modules/inherits",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\inherits"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\inherits"
     },
     {
       "path": "home/profiles/node_modules/ip-address",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\ip-address"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\ip-address"
     },
     {
       "path": "home/profiles/node_modules/ipaddr.js",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\ipaddr.js"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\ipaddr.js"
     },
     {
       "path": "home/profiles/node_modules/is-docker",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\is-docker"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\is-docker"
     },
     {
       "path": "home/profiles/node_modules/is-in-ssh",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\is-in-ssh"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\is-in-ssh"
     },
     {
       "path": "home/profiles/node_modules/is-inside-container",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\is-inside-container"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\is-inside-container"
     },
     {
       "path": "home/profiles/node_modules/is-promise",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\is-promise"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\is-promise"
     },
     {
       "path": "home/profiles/node_modules/is-wsl",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\is-wsl"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\is-wsl"
     },
     {
       "path": "home/profiles/node_modules/isexe",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\isexe"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\isexe"
     },
     {
       "path": "home/profiles/node_modules/jose",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\jose"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\jose"
     },
     {
       "path": "home/profiles/node_modules/js-tokens",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\js-tokens"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\js-tokens"
     },
     {
       "path": "home/profiles/node_modules/js-yaml",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\js-yaml"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\js-yaml"
     },
     {
       "path": "home/profiles/node_modules/json-bigint",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\json-bigint"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\json-bigint"
     },
     {
       "path": "home/profiles/node_modules/json-schema-to-ts",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\json-schema-to-ts"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\json-schema-to-ts"
     },
     {
       "path": "home/profiles/node_modules/json-schema-traverse",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\json-schema-traverse"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\json-schema-traverse"
     },
     {
       "path": "home/profiles/node_modules/json-schema-typed",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\json-schema-typed"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\json-schema-typed"
     },
     {
       "path": "home/profiles/node_modules/jwa",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\jwa"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\jwa"
     },
     {
       "path": "home/profiles/node_modules/jws",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\jws"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\jws"
     },
     {
       "path": "home/profiles/node_modules/koffi",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\koffi"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\koffi"
     },
     {
       "path": "home/profiles/node_modules/long",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\long"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\long"
     },
     {
       "path": "home/profiles/node_modules/loose-envify",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\loose-envify"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\loose-envify"
     },
     {
       "path": "home/profiles/node_modules/math-intrinsics",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\math-intrinsics"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\math-intrinsics"
     },
     {
       "path": "home/profiles/node_modules/media-typer",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\media-typer"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\media-typer"
     },
     {
       "path": "home/profiles/node_modules/merge-descriptors",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\merge-descriptors"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\merge-descriptors"
     },
     {
       "path": "home/profiles/node_modules/mime-db",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\mime-db"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\mime-db"
     },
     {
       "path": "home/profiles/node_modules/mime-types",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\mime-types"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\mime-types"
     },
     {
       "path": "home/profiles/node_modules/ms",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\ms"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\ms"
     },
     {
       "path": "home/profiles/node_modules/negotiator",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\negotiator"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\negotiator"
     },
     {
       "path": "home/profiles/node_modules/node-addon-api",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\node-addon-api"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\node-addon-api"
     },
     {
       "path": "home/profiles/node_modules/node-addon-native-custom-loader",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\node-addon-native-custom-loader"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\node-addon-native-custom-loader"
     },
     {
       "path": "home/profiles/node_modules/node-addon-require-builtin",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\node-addon-require-builtin"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\node-addon-require-builtin"
     },
     {
       "path": "home/profiles/node_modules/node-domexception",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\node-domexception"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\node-domexception"
     },
     {
       "path": "home/profiles/node_modules/node-fetch",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\node-fetch"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\node-fetch"
     },
     {
       "path": "home/profiles/node_modules/node-pty",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\node-pty"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\node-pty"
     },
     {
       "path": "home/profiles/node_modules/object-assign",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\object-assign"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\object-assign"
     },
     {
       "path": "home/profiles/node_modules/object-inspect",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\object-inspect"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\object-inspect"
     },
     {
       "path": "home/profiles/node_modules/on-finished",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\on-finished"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\on-finished"
     },
     {
       "path": "home/profiles/node_modules/once",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\once"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\once"
     },
     {
       "path": "home/profiles/node_modules/open",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\open"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\open"
     },
     {
       "path": "home/profiles/node_modules/openai",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\openai"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\openai"
     },
     {
       "path": "home/profiles/node_modules/p-retry",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\p-retry"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\p-retry"
     },
     {
       "path": "home/profiles/node_modules/parseurl",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\parseurl"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\parseurl"
     },
     {
       "path": "home/profiles/node_modules/partial-json",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\partial-json"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\partial-json"
     },
     {
       "path": "home/profiles/node_modules/path-key",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\path-key"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\path-key"
     },
     {
       "path": "home/profiles/node_modules/path-to-regexp",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\path-to-regexp"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\path-to-regexp"
     },
     {
       "path": "home/profiles/node_modules/picocolors",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\picocolors"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\picocolors"
     },
     {
       "path": "home/profiles/node_modules/picomatch",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\picomatch"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\picomatch"
     },
     {
       "path": "home/profiles/node_modules/pkce-challenge",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\pkce-challenge"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\pkce-challenge"
     },
     {
       "path": "home/profiles/node_modules/powershell-utils",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\powershell-utils"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\powershell-utils"
     },
     {
       "path": "home/profiles/node_modules/protobufjs",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\protobufjs"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\protobufjs"
     },
     {
       "path": "home/profiles/node_modules/proxy-addr",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\proxy-addr"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\proxy-addr"
     },
     {
       "path": "home/profiles/node_modules/qs",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\qs"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\qs"
     },
     {
       "path": "home/profiles/node_modules/range-parser",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\range-parser"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\range-parser"
     },
     {
       "path": "home/profiles/node_modules/raw-body",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\raw-body"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\raw-body"
     },
     {
       "path": "home/profiles/node_modules/react",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\react"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\react"
     },
     {
       "path": "home/profiles/node_modules/react-dom",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-client-ui-trajectory\\node_modules\\react-dom"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\@deepseek-ai\\dsh-client-ui-trajectory\\node_modules\\react-dom"
     },
     {
       "path": "home/profiles/node_modules/readdirp",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\readdirp"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\readdirp"
     },
     {
       "path": "home/profiles/node_modules/require-from-string",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\require-from-string"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\require-from-string"
     },
     {
       "path": "home/profiles/node_modules/retry",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\retry"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\retry"
     },
     {
       "path": "home/profiles/node_modules/router",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\router"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\router"
     },
     {
       "path": "home/profiles/node_modules/run-applescript",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\run-applescript"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\run-applescript"
     },
     {
       "path": "home/profiles/node_modules/safe-buffer",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\safe-buffer"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\safe-buffer"
     },
     {
       "path": "home/profiles/node_modules/safer-buffer",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\safer-buffer"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\safer-buffer"
     },
     {
       "path": "home/profiles/node_modules/scheduler",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\scheduler"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\scheduler"
     },
     {
       "path": "home/profiles/node_modules/semver",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\semver"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\semver"
     },
     {
       "path": "home/profiles/node_modules/send",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\send"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\send"
     },
     {
       "path": "home/profiles/node_modules/serve-static",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\serve-static"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\serve-static"
     },
     {
       "path": "home/profiles/node_modules/setprototypeof",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\setprototypeof"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\setprototypeof"
     },
     {
       "path": "home/profiles/node_modules/sharp",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\sharp"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\sharp"
     },
     {
       "path": "home/profiles/node_modules/shebang-command",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\shebang-command"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\shebang-command"
     },
     {
       "path": "home/profiles/node_modules/shebang-regex",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\shebang-regex"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\shebang-regex"
     },
     {
       "path": "home/profiles/node_modules/side-channel",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\side-channel"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\side-channel"
     },
     {
       "path": "home/profiles/node_modules/side-channel-list",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\side-channel-list"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\side-channel-list"
     },
     {
       "path": "home/profiles/node_modules/side-channel-map",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\side-channel-map"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\side-channel-map"
     },
     {
       "path": "home/profiles/node_modules/side-channel-weakmap",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\side-channel-weakmap"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\side-channel-weakmap"
     },
     {
       "path": "home/profiles/node_modules/statuses",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\statuses"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\statuses"
     },
     {
       "path": "home/profiles/node_modules/toidentifier",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\toidentifier"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\toidentifier"
     },
     {
       "path": "home/profiles/node_modules/ts-algebra",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\ts-algebra"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\ts-algebra"
     },
     {
       "path": "home/profiles/node_modules/tslib",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\tslib"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\tslib"
     },
     {
       "path": "home/profiles/node_modules/turndown",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\turndown"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\turndown"
     },
     {
       "path": "home/profiles/node_modules/type-is",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\type-is"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\type-is"
     },
     {
       "path": "home/profiles/node_modules/typebox",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\typebox"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\typebox"
     },
     {
       "path": "home/profiles/node_modules/undici-types",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\undici-types"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\undici-types"
     },
     {
       "path": "home/profiles/node_modules/unpipe",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\unpipe"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\unpipe"
     },
     {
       "path": "home/profiles/node_modules/use-sync-external-store",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\use-sync-external-store"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\use-sync-external-store"
     },
     {
       "path": "home/profiles/node_modules/vary",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\vary"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\vary"
     },
     {
       "path": "home/profiles/node_modules/web-streams-polyfill",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\web-streams-polyfill"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\web-streams-polyfill"
     },
     {
       "path": "home/profiles/node_modules/which",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\which"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\which"
     },
     {
       "path": "home/profiles/node_modules/wrappy",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\wrappy"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\wrappy"
     },
     {
       "path": "home/profiles/node_modules/ws",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\ws"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\ws"
     },
     {
       "path": "home/profiles/node_modules/wsl-utils",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\wsl-utils"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\wsl-utils"
     },
     {
       "path": "home/profiles/node_modules/yaml",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\yaml"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\yaml"
     },
     {
       "path": "home/profiles/node_modules/zod",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\zod"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\zod"
     },
     {
       "path": "home/profiles/node_modules/zod-to-json-schema",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\zod-to-json-schema"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\zod-to-json-schema"
     },
     {
       "path": "home/profiles/node_modules/zustand",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\zustand"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\runtime\\dsh\\node_modules\\zustand"
     },
     {
       "path": "pnpm-store/v11/projects/ffc4d2e6154eed005c9037021c0fbf14",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\home\\profiles\\web"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-vnFu4p\\home\\profiles\\web"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
-  "source": "C:\\Users\\TinaD\\.dsh\\profiles\\web\\node_modules\\dsh-better-sidebar",
-  "copiedTo": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-Mp3AFa\\packages\\dsh-better-sidebar",
+  "source": "%USERPROFILE%\\.dsh\\profiles\\web\\node_modules\\dsh-better-sidebar",
+  "copiedTo": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-Mp3AFa\\packages\\dsh-better-sidebar",
   "name": "dsh-better-sidebar",
   "version": "0.15.2",
   "packageJsonSha256": "9BCC59BBAADF99B3AEAFACED264D73F8787C6ED463E0AFE53D92FC9EB2E26CDF"

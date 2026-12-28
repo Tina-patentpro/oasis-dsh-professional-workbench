@@ -1,10 +1,11 @@
+import { homedir as localUserHome } from 'node:os'
 import assert from 'node:assert/strict'
 import test from 'node:test'
 import { readFile } from 'node:fs/promises'
 import { runInNewContext } from 'node:vm'
 import * as patch from '../patches/dsh-0.1.2-rc.1/markdown-resources.mjs'
 
-const source = await readFile('C:/Users/TinaD/AppData/Local/Programs/DSH Desktop/resources/app.asar.unpacked/node_modules/@deepseek-ai/dsh-web-frontend/dist/assets/index-Df-65__b.js', 'utf8')
+const source = await readFile((process.env.LOCALAPPDATA || localUserHome() + '/AppData/Local') + '/Programs/DSH Desktop/resources/app.asar.unpacked/node_modules/@deepseek-ai/dsh-web-frontend/dist/assets/index-Df-65__b.js', 'utf8')
 test('shipped web bundle implements the same explicit native image policy', () => {
   assert.equal(typeof patch.patchMarkdownWebBundle, 'function')
   const result = patch.patchMarkdownWebBundle(source)

@@ -1,12 +1,12 @@
 {
-  "scannedRoot": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-gnZX8l",
-  "declaredRoot": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-gnZX8l",
+  "scannedRoot": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-gnZX8l",
+  "declaredRoot": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-gnZX8l",
   "count": 1,
   "allTargetsWithinDeclaredRoot": true,
   "rows": [
     {
       "path": "pnpm-store/v11/projects/41013f050d0472f9092ad6495e8597ef",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-gnZX8l\\home\\profiles\\web"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-gnZX8l\\home\\profiles\\web"
     }
   ]
 }

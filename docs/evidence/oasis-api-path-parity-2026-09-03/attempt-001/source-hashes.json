@@ -1,26 +1,26 @@
 {
   "generatedAt": "2026-09-03T03:14:10.026Z",
   "plan": {
-    "path": "D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研/docs/plans/2026-09-03-oasis-api-path-contract-parity.md",
+    "path": "%OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研/docs/plans/2026-09-03-oasis-api-path-contract-parity.md",
     "sha256": "8BF638F7AD506DB0993F54536A77C6BA65D90FABD9B9BAFB2215B84BC35A26A0"
   },
   "files": [
     {
-      "path": "D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研/scripts/diagnose-oasis-api-path-parity.mjs",
+      "path": "%OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研/scripts/diagnose-oasis-api-path-parity.mjs",
       "sha256": "50FE80AEFA9158B44B5C32079F026DEB37A545130BBC69F06D20A46D11A12ED5",
       "lineCount": 216,
       "trailingWhitespaceLines": [],
       "finalNewline": true
     },
     {
-      "path": "D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研/scripts/oasis-api-path-parity-probe.ps1",
+      "path": "%OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研/scripts/oasis-api-path-parity-probe.ps1",
       "sha256": "5D7695250C70E08EB5DFF8FBE1E35E9AF12B367BD8024A0F7C98A15C70AAEF39",
       "lineCount": 138,
       "trailingWhitespaceLines": [],
       "finalNewline": true
     },
     {
-      "path": "D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研/tests/scripts/oasis-api-path-parity.test.mjs",
+      "path": "%OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研/tests/scripts/oasis-api-path-parity.test.mjs",
       "sha256": "EA83B6447C249F5D33015B4B19318273B3DD8D8C39B89AF00FE22EFC21CB9EC5",
       "lineCount": 306,
       "trailingWhitespaceLines": [],

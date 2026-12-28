@@ -3,11 +3,11 @@
   "gitHead": "02b3eb7e40ff230689be8cae4218180869de836e",
   "branch": "main",
   "dshVersion": "0.1.1-rc.2",
-  "dshCommand": "C:\\Users\\TinaD\\AppData\\Roaming\\npm\\dsh.ps1",
+  "dshCommand": "%USERPROFILE%\\AppData\\Roaming\\npm\\dsh.ps1",
   "nodeVersion": "v22.19.0",
   "pnpmVersion": "11.19.0",
   "betterSidebar": {
-    "profile": "C:\\Users\\TinaD\\.dsh\\profiles\\web",
+    "profile": "%USERPROFILE%\\.dsh\\profiles\\web",
     "version": "0.15.2",
     "bundlePresent": true,
     "inspectionOnly": true

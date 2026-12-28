@@ -5,7 +5,7 @@ ok 1 - formal resources reach one fixed native llm call and the common review/sa
   duration_ms: 422.1187
   type: 'test'
   ...
-# {"evidence":"FORMAL_RESOURCE_NATIVE_OFFLINE_NOT_REAL_MODEL","calls":1,"skillId":"flow-2-6","version":"0.2.0","assemblySha256":"163422ff13f4cf4b92b47ba6b696ca49fa22f2bbfa0edb3299ad7924faf7660d","reviewedEditedSavedDraft":true,"root":"D:\\\\OneDrive\\\\4、董娣相关\\\\9、绿洲慧写4.0预研\\\\.dsh-test\\\\stage4e5-native\\\\run-oQSBTZ"}
+# {"evidence":"FORMAL_RESOURCE_NATIVE_OFFLINE_NOT_REAL_MODEL","calls":1,"skillId":"flow-2-6","version":"0.2.0","assemblySha256":"163422ff13f4cf4b92b47ba6b696ca49fa22f2bbfa0edb3299ad7924faf7660d","reviewedEditedSavedDraft":true,"root":"%OASIS_SYNC_ROOT%\\\\9、绿洲慧写4.0预研\\\\.dsh-test\\\\stage4e5-native\\\\run-oQSBTZ"}
 1..1
 # tests 1
 # suites 0

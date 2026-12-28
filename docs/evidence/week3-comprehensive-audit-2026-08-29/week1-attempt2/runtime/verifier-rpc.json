@@ -7,7 +7,7 @@
       "value": {
         "workspace": {
           "workspaceId": "628f0887-f916-48f8-b366-61cbc774c543",
-          "path": "C:\\Users\\TinaD\\.codex\\visualizations\\2026\\08\\21\\01a026ba-0115-7760-a697-cde3f3e68624\\week3-comprehensive-audit-browser-2026-08-29\\9、绿洲慧写4.0预研",
+          "path": "%USERPROFILE%\\.codex\\visualizations\\2026\\08\\21\\01a026ba-0115-7760-a697-cde3f3e68624\\week3-comprehensive-audit-browser-2026-08-29\\9、绿洲慧写4.0预研",
           "title": "9、绿洲慧写4.0预研",
           "sessionIds": [],
           "createdAt": "2026-08-29T04:38:45.294Z",
@@ -47,7 +47,7 @@
       "value": {
         "workspace": {
           "workspaceId": "fd568a13-6f43-486d-bf49-c72e62eb2507",
-          "path": "C:\\Users\\TinaD\\.codex\\visualizations\\2026\\08\\21\\01a026ba-0115-7760-a697-cde3f3e68624\\week3-comprehensive-audit-browser-2026-08-29\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service",
+          "path": "%USERPROFILE%\\.codex\\visualizations\\2026\\08\\21\\01a026ba-0115-7760-a697-cde3f3e68624\\week3-comprehensive-audit-browser-2026-08-29\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service",
           "title": "oasis-professional-service",
           "sessionIds": [],
           "createdAt": "2026-08-29T04:38:45.859Z",
@@ -151,7 +151,7 @@
             "updatedAt": 1787978325878,
             "running": true,
             "blank": false,
-            "cwd": "C:\\Users\\TinaD\\.codex\\visualizations\\2026\\08\\21\\01a026ba-0115-7760-a697-cde3f3e68624\\week3-comprehensive-audit-browser-2026-08-29\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service",
+            "cwd": "%USERPROFILE%\\.codex\\visualizations\\2026\\08\\21\\01a026ba-0115-7760-a697-cde3f3e68624\\week3-comprehensive-audit-browser-2026-08-29\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service",
             "agentPreset": "standard",
             "projections": {
               "asOfSeq": 6,
@@ -231,7 +231,7 @@
             "updatedAt": 1787978325841,
             "running": true,
             "blank": false,
-            "cwd": "C:\\Users\\TinaD\\.codex\\visualizations\\2026\\08\\21\\01a026ba-0115-7760-a697-cde3f3e68624\\week3-comprehensive-audit-browser-2026-08-29\\9、绿洲慧写4.0预研",
+            "cwd": "%USERPROFILE%\\.codex\\visualizations\\2026\\08\\21\\01a026ba-0115-7760-a697-cde3f3e68624\\week3-comprehensive-audit-browser-2026-08-29\\9、绿洲慧写4.0预研",
             "agentPreset": "standard",
             "projections": {
               "asOfSeq": 6,
@@ -311,7 +311,7 @@
             "updatedAt": 1787978325343,
             "running": true,
             "blank": false,
-            "cwd": "C:\\Users\\TinaD\\.codex\\visualizations\\2026\\08\\21\\01a026ba-0115-7760-a697-cde3f3e68624\\week3-comprehensive-audit-browser-2026-08-29\\9、绿洲慧写4.0预研",
+            "cwd": "%USERPROFILE%\\.codex\\visualizations\\2026\\08\\21\\01a026ba-0115-7760-a697-cde3f3e68624\\week3-comprehensive-audit-browser-2026-08-29\\9、绿洲慧写4.0预研",
             "agentPreset": "standard",
             "projections": {
               "asOfSeq": 6,

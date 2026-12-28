@@ -4,7 +4,7 @@
   "args": [
     "../../docs/evidence/oasis-api-phase3-reaudit-2026-09-02/verify-artifacts.mjs"
   ],
-  "cwd": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service",
+  "cwd": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service",
   "start": "2026-09-02T04:46:43.174Z",
   "end": "2026-09-02T04:46:43.252Z",
   "exitCode": 0,

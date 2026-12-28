@@ -1,8 +1,8 @@
 {
   "generatedAt": "2026-09-03T07:47:05.363Z",
-  "runtimeRoot": "C:/Users/TinaD/AppData/Local/Temp/oasis-dsh-business-d2-20260903-01",
-  "readOnlySdk": "C:/Users/TinaD/AppData/Local/Temp/oasis-dsh-p4-tkV7sm/standalone/runtime",
-  "profile": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-business-d2-20260903-01\\home\\profiles\\web",
+  "runtimeRoot": "%USERPROFILE%/AppData/Local/Temp/oasis-dsh-business-d2-20260903-01",
+  "readOnlySdk": "%USERPROFILE%/AppData/Local/Temp/oasis-dsh-p4-tkV7sm/standalone/runtime",
+  "profile": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-business-d2-20260903-01\\home\\profiles\\web",
   "bundles": [
     "@deepseek-ai/dsh-base",
     "@deepseek-ai/dsh-web-app",
@@ -10,7 +10,7 @@
   ],
   "version": "0.1.1-rc.2",
   "packageFiles": 45,
-  "tarball": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-business-d2-20260903-01\\tarballs\\oasis-professional-service-0.0.1.tgz",
+  "tarball": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-business-d2-20260903-01\\tarballs\\oasis-professional-service-0.0.1.tgz",
   "tarballSha256": "7D8DC02451CDB44717FA9B7770791AEA4206C8B7CBDAAC9DA3F228C1B567F5C0",
   "clientSha256": "390C21FAEF36350E25C5F5DB6E36456023D33E38D084F4E3E7062EFEDB66FB47",
   "profileUnchanged": true,

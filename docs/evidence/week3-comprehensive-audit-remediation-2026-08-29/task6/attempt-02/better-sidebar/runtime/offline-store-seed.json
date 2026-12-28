@@ -1,5 +1,5 @@
 {
-  "source": "C:\\Users\\TinaD\\.dsh\\.pnpm-store",
-  "copiedTo": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-ZhhRbh\\pnpm-store",
+  "source": "%USERPROFILE%\\.dsh\\.pnpm-store",
+  "copiedTo": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-ZhhRbh\\pnpm-store",
   "copyMode": "dereferenced-read-only-source"
 }

@@ -6,7 +6,7 @@
       "args": [
         "--version"
       ],
-      "cwd": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service",
+      "cwd": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service",
       "start": "2026-09-02T03:49:19.661Z",
       "end": "2026-09-02T03:49:19.693Z",
       "exitCode": 0,
@@ -20,7 +20,7 @@
         "/c",
         "pnpm --version"
       ],
-      "cwd": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service",
+      "cwd": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service",
       "start": "2026-09-02T03:49:19.694Z",
       "end": "2026-09-02T03:49:20.450Z",
       "exitCode": 0,
@@ -69,7 +69,7 @@
         "test/workspace-materials.test.mjs",
         "test/writeback-service.test.mjs"
       ],
-      "cwd": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service",
+      "cwd": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service",
       "start": "2026-09-02T03:49:20.451Z",
       "end": "2026-09-02T03:49:22.765Z",
       "exitCode": 0,
@@ -90,7 +90,7 @@
         "test/writeback-service.test.mjs",
         "test/host-tool.test.mjs"
       ],
-      "cwd": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service",
+      "cwd": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service",
       "start": "2026-09-02T03:49:22.765Z",
       "end": "2026-09-02T03:49:23.264Z",
       "exitCode": 0,
@@ -104,10 +104,10 @@
         "--config",
         "tsdown.config.mjs",
         "--out-dir",
-        "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-phase3-audit-2026-09-02\\build",
+        "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-phase3-audit-2026-09-02\\build",
         "--no-clean"
       ],
-      "cwd": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service",
+      "cwd": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service",
       "start": "2026-09-02T03:49:23.264Z",
       "end": "2026-09-02T03:49:24.148Z",
       "exitCode": 0,
@@ -124,7 +124,7 @@
         "--ignore-scripts",
         "--offline"
       ],
-      "cwd": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service",
+      "cwd": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service",
       "start": "2026-09-02T03:49:24.148Z",
       "end": "2026-09-02T03:49:36.270Z",
       "exitCode": 0,
@@ -137,7 +137,7 @@
         "diff",
         "--check"
       ],
-      "cwd": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研",
+      "cwd": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研",
       "start": "2026-09-02T03:49:36.270Z",
       "end": "2026-09-02T03:49:36.378Z",
       "exitCode": 0,

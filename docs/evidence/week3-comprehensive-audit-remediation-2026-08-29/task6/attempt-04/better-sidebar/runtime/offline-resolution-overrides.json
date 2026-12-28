@@ -1,5 +1,5 @@
 {
-  "manifestPath": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-Mp3AFa\\home\\profiles\\web\\package.json",
+  "manifestPath": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-Mp3AFa\\home\\profiles\\web\\package.json",
   "count": 158,
   "overrides": {
     "@antfu/install-pkg": "1.1.0",

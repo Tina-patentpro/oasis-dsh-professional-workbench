@@ -8,7 +8,7 @@ const repositoryRoot = resolve(here, '../../../..')
 const evidenceRoot = resolve(here, '..')
 const commonEnvironment = {
   ...process.env,
-  OASIS_REAL_DSH_PROFILE: 'C:\\Users\\TinaD\\.dsh',
+  OASIS_REAL_DSH_PROFILE: '%USERPROFILE%\\.dsh',
   OASIS_BROWSER_EXECUTABLE: 'C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe',
 }
 const verifiers = [

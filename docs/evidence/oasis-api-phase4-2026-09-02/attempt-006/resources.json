@@ -12,14 +12,14 @@
         "portClosed": true,
         "executable": "C:\\Program Files\\nodejs\\node.exe",
         "argv": [
-          "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-p4-tkV7sm\\standalone\\runtime\\lib\\bin.js",
+          "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-p4-tkV7sm\\standalone\\runtime\\lib\\bin.js",
           "--profile",
           "web",
           "--no-open",
           "--port",
           "5151"
         ],
-        "cwd": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-p4-tkV7sm\\standalone",
+        "cwd": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-p4-tkV7sm\\standalone",
         "pid": 5108,
         "startedAt": "2026-09-02T13:27:23.745Z",
         "stdout": "dsh web: http://127.0.0.1:5151\n",

@@ -531,7 +531,7 @@
         "updatedAt": 1788062167822,
         "running": false,
         "blank": false,
-        "cwd": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-dm5Wus\\oasis-week3-workspace-b",
+        "cwd": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-dm5Wus\\oasis-week3-workspace-b",
         "agentPreset": "standard",
         "projections": {
           "asOfSeq": 5,
@@ -611,7 +611,7 @@
         "updatedAt": 1788062167803,
         "running": false,
         "blank": false,
-        "cwd": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-dm5Wus\\oasis-week3-workspace-a",
+        "cwd": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-dm5Wus\\oasis-week3-workspace-a",
         "agentPreset": "standard",
         "projections": {
           "asOfSeq": 5,
@@ -691,7 +691,7 @@
         "updatedAt": 1788062167410,
         "running": false,
         "blank": false,
-        "cwd": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-dm5Wus\\oasis-week3-workspace-a",
+        "cwd": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-dm5Wus\\oasis-week3-workspace-a",
         "agentPreset": "standard",
         "projections": {
           "asOfSeq": 5,

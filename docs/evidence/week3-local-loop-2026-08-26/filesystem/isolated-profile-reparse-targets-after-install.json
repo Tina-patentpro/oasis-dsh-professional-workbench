@@ -1,24 +1,24 @@
 {
-  "scannedRoot": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-RkiZG5\\home",
-  "declaredRoot": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-RkiZG5",
+  "scannedRoot": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-RkiZG5\\home",
+  "declaredRoot": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-RkiZG5",
   "count": 4,
   "allTargetsWithinDeclaredRoot": true,
   "rows": [
     {
       "path": "profiles/web/node_modules/oasis-client-layout-probe",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-RkiZG5\\packages\\oasis-client-layout-probe"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-RkiZG5\\packages\\oasis-client-layout-probe"
     },
     {
       "path": "profiles/web/node_modules/oasis-professional-service",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-RkiZG5\\packages\\oasis-professional-service"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-RkiZG5\\packages\\oasis-professional-service"
     },
     {
       "path": "profiles/web/node_modules/oasis-session-visibility-probe",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-RkiZG5\\packages\\oasis-session-visibility-probe"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-RkiZG5\\packages\\oasis-session-visibility-probe"
     },
     {
       "path": "profiles/web/node_modules/oasis-slot-evidence-probe",
-      "target": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-RkiZG5\\packages\\oasis-slot-evidence-probe"
+      "target": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-RkiZG5\\packages\\oasis-slot-evidence-probe"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-08-25T05:04:14.330Z",
-  "currentDirectory": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研",
+  "currentDirectory": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研",
   "localDshPackage": {
     "name": "@deepseek-ai/dsh",
     "version": "0.1.1-rc.2",
@@ -13,7 +13,7 @@
       "command": "git.exe status --short --branch",
       "exitCode": 0,
       "stdout": "## No commits yet on master\n?? .dsh/\n?? .gitignore\n?? README.md\n?? docs/\n?? output/\n?? packages/\n?? scripts/\n?? tests/",
-      "stderr": "warning: unable to access 'C:\\Users\\TinaD/.config/git/ignore': Permission denied"
+      "stderr": "warning: unable to access '%USERPROFILE%/.config/git/ignore': Permission denied"
     },
     {
       "command": "node.exe --version",
@@ -28,13 +28,13 @@
       "stderr": ""
     },
     {
-      "command": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\scripts\\dsh-isolated.cmd --print-home",
+      "command": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\scripts\\dsh-isolated.cmd --print-home",
       "exitCode": 0,
-      "stdout": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\.dsh-test",
+      "stdout": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\.dsh-test",
       "stderr": ""
     },
     {
-      "command": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\scripts\\dsh-isolated.cmd --version",
+      "command": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\scripts\\dsh-isolated.cmd --version",
       "exitCode": 0,
       "stdout": "0.1.1-rc.2",
       "stderr": ""

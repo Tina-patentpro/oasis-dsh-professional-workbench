@@ -1,47 +1,47 @@
 {
   "startedAt": "2026-09-02T12:49:31.954Z",
-  "approvedRoot": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\%SystemDrive%",
+  "approvedRoot": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\%SystemDrive%",
   "files": [
     {
-      "path": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\%SystemDrive%\\ProgramData\\Microsoft\\Windows\\Caches\\cversions.2.db",
+      "path": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\%SystemDrive%\\ProgramData\\Microsoft\\Windows\\Caches\\cversions.2.db",
       "size": 16384,
       "sha256": "A800ED55A4092D51B6D7A8D4F1F6D210B8B23C7B0060AB40250F353DD1FE4FBE"
     },
     {
-      "path": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\%SystemDrive%\\ProgramData\\Microsoft\\Windows\\Caches\\{6AF0698E-D558-4F6E-9B3C-3716689AF493}.2.ver0x0000000000000001.db",
+      "path": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\%SystemDrive%\\ProgramData\\Microsoft\\Windows\\Caches\\{6AF0698E-D558-4F6E-9B3C-3716689AF493}.2.ver0x0000000000000001.db",
       "size": 309256,
       "sha256": "9FB2CCAD63B8092330DFCFDC2ABAB63DC81B78C099D0A6457B117B56FBC77BC5"
     },
     {
-      "path": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\%SystemDrive%\\ProgramData\\Microsoft\\Windows\\Caches\\{DDF571F2-BE98-426D-8288-1A9A39C3FDA2}.2.ver0x0000000000000001.db",
+      "path": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\%SystemDrive%\\ProgramData\\Microsoft\\Windows\\Caches\\{DDF571F2-BE98-426D-8288-1A9A39C3FDA2}.2.ver0x0000000000000001.db",
       "size": 662848,
       "sha256": "7FC8DF9CC9A1524CD46A8DB902BBBF40E74D07932A93F538A98D5B04BB2660D2"
     },
     {
-      "path": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\%SystemDrive%\\ProgramData\\Microsoft\\Windows\\Caches\\{FFE54732-9039-4BEA-845E-EC117F468E37}.2.ver0x0000000000000001.db",
+      "path": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\%SystemDrive%\\ProgramData\\Microsoft\\Windows\\Caches\\{FFE54732-9039-4BEA-845E-EC117F468E37}.2.ver0x0000000000000001.db",
       "size": 1240,
       "sha256": "3C0E4874381ADE9E03FD6207126EEB2019CD6F47DA71B31805650175F65D0DCA"
     }
   ],
   "directories": [
-    "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\%SystemDrive%",
-    "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\%SystemDrive%\\ProgramData",
-    "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\%SystemDrive%\\ProgramData\\Microsoft",
-    "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\%SystemDrive%\\ProgramData\\Microsoft\\Windows",
-    "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\%SystemDrive%\\ProgramData\\Microsoft\\Windows\\Caches"
+    "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\%SystemDrive%",
+    "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\%SystemDrive%\\ProgramData",
+    "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\%SystemDrive%\\ProgramData\\Microsoft",
+    "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\%SystemDrive%\\ProgramData\\Microsoft\\Windows",
+    "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\%SystemDrive%\\ProgramData\\Microsoft\\Windows\\Caches"
   ],
   "removedFiles": [
-    "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\%SystemDrive%\\ProgramData\\Microsoft\\Windows\\Caches\\cversions.2.db",
-    "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\%SystemDrive%\\ProgramData\\Microsoft\\Windows\\Caches\\{6AF0698E-D558-4F6E-9B3C-3716689AF493}.2.ver0x0000000000000001.db",
-    "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\%SystemDrive%\\ProgramData\\Microsoft\\Windows\\Caches\\{DDF571F2-BE98-426D-8288-1A9A39C3FDA2}.2.ver0x0000000000000001.db",
-    "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\%SystemDrive%\\ProgramData\\Microsoft\\Windows\\Caches\\{FFE54732-9039-4BEA-845E-EC117F468E37}.2.ver0x0000000000000001.db"
+    "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\%SystemDrive%\\ProgramData\\Microsoft\\Windows\\Caches\\cversions.2.db",
+    "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\%SystemDrive%\\ProgramData\\Microsoft\\Windows\\Caches\\{6AF0698E-D558-4F6E-9B3C-3716689AF493}.2.ver0x0000000000000001.db",
+    "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\%SystemDrive%\\ProgramData\\Microsoft\\Windows\\Caches\\{DDF571F2-BE98-426D-8288-1A9A39C3FDA2}.2.ver0x0000000000000001.db",
+    "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\%SystemDrive%\\ProgramData\\Microsoft\\Windows\\Caches\\{FFE54732-9039-4BEA-845E-EC117F468E37}.2.ver0x0000000000000001.db"
   ],
   "removedDirectories": [
-    "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\%SystemDrive%\\ProgramData\\Microsoft\\Windows\\Caches",
-    "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\%SystemDrive%\\ProgramData\\Microsoft\\Windows",
-    "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\%SystemDrive%\\ProgramData\\Microsoft",
-    "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\%SystemDrive%\\ProgramData",
-    "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\%SystemDrive%"
+    "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\%SystemDrive%\\ProgramData\\Microsoft\\Windows\\Caches",
+    "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\%SystemDrive%\\ProgramData\\Microsoft\\Windows",
+    "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\%SystemDrive%\\ProgramData\\Microsoft",
+    "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\%SystemDrive%\\ProgramData",
+    "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\%SystemDrive%"
   ],
   "ok": true,
   "priorGuardAttempt": "No deletion occurred: persistent REPL closure appended to old inventory; independent local inventory here verified exactly four files and five directories.",

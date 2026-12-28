@@ -9,7 +9,7 @@
         "--test",
         "tests/scripts/oasis-api-phase4-contract.test.mjs"
       ],
-      "cwd": "D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研",
+      "cwd": "%OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研",
       "exitCode": 1,
       "summary": [
         "# tests 24",
@@ -25,7 +25,7 @@
         "--test",
         "tests/scripts/oasis-api-phase4-contract.test.mjs"
       ],
-      "cwd": "D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研",
+      "cwd": "%OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研",
       "exitCode": 1,
       "summary": [
         "# tests 24",
@@ -41,7 +41,7 @@
         "--test",
         "tests/scripts/oasis-api-phase4-contract.test.mjs"
       ],
-      "cwd": "D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研",
+      "cwd": "%OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研",
       "exitCode": 0,
       "summary": [
         "# tests 24",
@@ -57,7 +57,7 @@
         "--test",
         "tests/scripts/oasis-api-phase4-contract.test.mjs"
       ],
-      "cwd": "D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研",
+      "cwd": "%OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研",
       "exitCode": 1,
       "summary": [
         "# tests 29",
@@ -73,7 +73,7 @@
         "--test",
         "tests/scripts/oasis-api-phase4-contract.test.mjs"
       ],
-      "cwd": "D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研",
+      "cwd": "%OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研",
       "exitCode": 0,
       "summary": [
         "# tests 29",
@@ -89,7 +89,7 @@
         "--test",
         "tests/scripts/oasis-api-phase4-contract.test.mjs"
       ],
-      "cwd": "D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研",
+      "cwd": "%OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研",
       "exitCode": 1,
       "summary": [
         "# tests 38",
@@ -105,7 +105,7 @@
         "--test",
         "tests/scripts/oasis-api-phase4-contract.test.mjs"
       ],
-      "cwd": "D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研",
+      "cwd": "%OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研",
       "exitCode": 0,
       "summary": [
         "# tests 38",
@@ -121,7 +121,7 @@
         "--test",
         "tests/scripts/oasis-api-phase4-contract.test.mjs"
       ],
-      "cwd": "D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研",
+      "cwd": "%OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研",
       "exitCode": 1,
       "summary": [
         "# tests 41",
@@ -137,7 +137,7 @@
         "--test",
         "tests/scripts/oasis-api-phase4-contract.test.mjs"
       ],
-      "cwd": "D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研",
+      "cwd": "%OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研",
       "exitCode": 0,
       "summary": [
         "# tests 41",
@@ -153,7 +153,7 @@
         "--test",
         "tests/scripts/oasis-api-phase4-contract.test.mjs"
       ],
-      "cwd": "D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研",
+      "cwd": "%OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研",
       "exitCode": 1,
       "summary": [
         "# tests 42",
@@ -169,7 +169,7 @@
         "--test",
         "tests/scripts/oasis-api-phase4-contract.test.mjs"
       ],
-      "cwd": "D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研",
+      "cwd": "%OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研",
       "exitCode": 0,
       "summary": [
         "# tests 42",
@@ -185,7 +185,7 @@
         "--test",
         "tests/scripts/oasis-api-phase4-contract.test.mjs"
       ],
-      "cwd": "D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研",
+      "cwd": "%OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研",
       "exitCode": 1,
       "summary": [
         "# tests 43",
@@ -201,7 +201,7 @@
         "--test",
         "tests/scripts/oasis-api-phase4-contract.test.mjs"
       ],
-      "cwd": "D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研",
+      "cwd": "%OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研",
       "exitCode": 0,
       "summary": [
         "# tests 43",

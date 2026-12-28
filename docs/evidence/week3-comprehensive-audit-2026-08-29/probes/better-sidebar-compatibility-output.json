@@ -1,18 +1,18 @@
 {
   "generatedAt": "2026-08-29T04:25:59.720Z",
   "profile": {
-    "path": "C:\\Users\\TinaD\\.dsh\\profiles\\web\\package.json",
+    "path": "%USERPROFILE%\\.dsh\\profiles\\web\\package.json",
     "sha256": "03536ae1aa872ee29803c1a8af239b071b151df9e349818bc0f6acd164e5cd40",
     "installedVersion": "0.15.2",
     "enabledInBundles": true
   },
   "betterSidebar": {
-    "path": "C:\\Users\\TinaD\\.dsh\\profiles\\web\\node_modules\\dsh-better-sidebar\\src\\client\\index.tsx",
+    "path": "%USERPROFILE%\\.dsh\\profiles\\web\\node_modules\\dsh-better-sidebar\\src\\client\\index.tsx",
     "sha256": "f980f7f90aa19ab3da4780c40e6061dee4daa5ab0e8816cccd0814e8720911b3",
     "markerMountLine": 209
   },
   "oasisAdapter": {
-    "path": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service\\src\\client\\layout-adapter.js",
+    "path": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\packages\\oasis-professional-service\\src\\client\\layout-adapter.js",
     "sha256": "9a17fdbcfd61c3941f6e8a9b6b9d3414f99a7cbc2c481d9de54c69c45f4de03c",
     "markerDetectionLine": 202,
     "conflictResultLine": 203

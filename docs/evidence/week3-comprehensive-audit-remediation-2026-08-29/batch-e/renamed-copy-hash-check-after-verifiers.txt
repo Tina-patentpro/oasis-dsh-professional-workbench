@@ -1,8 +1,8 @@
-file:///D:/OneDrive/4%E3%80%81%E8%91%A3%E5%A8%A3%E7%9B%B8%E5%85%B3/9%E3%80%81%E7%BB%BF%E6%B4%B2%E6%85%A7%E5%86%994.0%E9%A2%84%E7%A0%94/docs/evidence/week3-comprehensive-audit-remediation-2026-08-29/batch-e/verify-renamed-copy-hashes.mjs:81
+file:///D:/SYNC_ROOT/9%E3%80%81%E7%BB%BF%E6%B4%B2%E6%85%A7%E5%86%994.0%E9%A2%84%E7%A0%94/docs/evidence/week3-comprehensive-audit-remediation-2026-08-29/batch-e/verify-renamed-copy-hashes.mjs:81
 if (!identical) throw new Error('selected verifier source trees are not hash-identical')
                       ^
 
 Error: selected verifier source trees are not hash-identical
-    at file:///D:/OneDrive/4%E3%80%81%E8%91%A3%E5%A8%A3%E7%9B%B8%E5%85%B3/9%E3%80%81%E7%BB%BF%E6%B4%B2%E6%85%A7%E5%86%994.0%E9%A2%84%E7%A0%94/docs/evidence/week3-comprehensive-audit-remediation-2026-08-29/batch-e/verify-renamed-copy-hashes.mjs:81:23
+    at file:///D:/SYNC_ROOT/9%E3%80%81%E7%BB%BF%E6%B4%B2%E6%85%A7%E5%86%994.0%E9%A2%84%E7%A0%94/docs/evidence/week3-comprehensive-audit-remediation-2026-08-29/batch-e/verify-renamed-copy-hashes.mjs:81:23
 
 Node.js v22.19.0

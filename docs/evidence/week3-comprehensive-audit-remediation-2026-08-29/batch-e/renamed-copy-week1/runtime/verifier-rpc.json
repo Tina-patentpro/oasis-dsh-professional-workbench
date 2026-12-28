@@ -7,7 +7,7 @@
       "value": {
         "workspace": {
           "workspaceId": "bf8dead5-0aab-4452-a26d-06521c6dbe16",
-          "path": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-portability-copy-20260830-renamed",
+          "path": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-portability-copy-20260830-renamed",
           "title": "oasis-portability-copy-20260830-renamed",
           "sessionIds": [],
           "createdAt": "2026-08-30T02:46:18.132Z",
@@ -47,7 +47,7 @@
       "value": {
         "workspace": {
           "workspaceId": "33857558-16c5-4d9d-98dc-9c63fa409e4e",
-          "path": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-portability-copy-20260830-renamed\\packages\\oasis-professional-service",
+          "path": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-portability-copy-20260830-renamed\\packages\\oasis-professional-service",
           "title": "oasis-professional-service",
           "sessionIds": [],
           "createdAt": "2026-08-30T02:46:18.668Z",
@@ -151,7 +151,7 @@
             "updatedAt": 1788057978704,
             "running": true,
             "blank": false,
-            "cwd": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-portability-copy-20260830-renamed\\packages\\oasis-professional-service",
+            "cwd": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-portability-copy-20260830-renamed\\packages\\oasis-professional-service",
             "agentPreset": "standard",
             "projections": {
               "asOfSeq": 6,
@@ -231,7 +231,7 @@
             "updatedAt": 1788057978643,
             "running": true,
             "blank": false,
-            "cwd": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-portability-copy-20260830-renamed",
+            "cwd": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-portability-copy-20260830-renamed",
             "agentPreset": "standard",
             "projections": {
               "asOfSeq": 6,
@@ -311,7 +311,7 @@
             "updatedAt": 1788057978196,
             "running": true,
             "blank": false,
-            "cwd": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-portability-copy-20260830-renamed",
+            "cwd": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-portability-copy-20260830-renamed",
             "agentPreset": "standard",
             "projections": {
               "asOfSeq": 6,

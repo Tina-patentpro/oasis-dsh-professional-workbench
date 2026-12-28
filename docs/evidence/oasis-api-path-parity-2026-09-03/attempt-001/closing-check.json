@@ -8,15 +8,15 @@
   "stageUnchanged": true,
   "sourceUnchanged": [
     {
-      "path": "D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研/scripts/diagnose-oasis-api-path-parity.mjs",
+      "path": "%OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研/scripts/diagnose-oasis-api-path-parity.mjs",
       "unchanged": true
     },
     {
-      "path": "D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研/scripts/oasis-api-path-parity-probe.ps1",
+      "path": "%OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研/scripts/oasis-api-path-parity-probe.ps1",
       "unchanged": true
     },
     {
-      "path": "D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研/tests/scripts/oasis-api-path-parity.test.mjs",
+      "path": "%OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研/tests/scripts/oasis-api-path-parity.test.mjs",
       "unchanged": true
     }
   ],
@@ -26,319 +26,319 @@
   "noAdditionalOutsidePaths": true,
   "evidenceManifest": [
     {
-      "path": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\baseline.json",
+      "path": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\baseline.json",
       "kind": "file",
       "sha256": "B5A53AD8638FDB512C5C5E51C6819C14333E3A0288F2CC8BC57D874D62FDFD31",
       "bytes": 725279
     },
     {
-      "path": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\commands.json",
+      "path": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\commands.json",
       "kind": "file",
       "sha256": "F93524B2881B423A0B3986534CDC431CD2004AB283A8C3950DE18B7228D360E7",
       "bytes": 21941
     },
     {
-      "path": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\contract-red-inputs.json",
+      "path": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\contract-red-inputs.json",
       "kind": "file",
       "sha256": "B593B52A7413F505C66D5272FD75C39B9B026A5A9ECDA4A17AD64A231820D119",
       "bytes": 5896
     },
     {
-      "path": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\contract-red-result.json",
+      "path": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\contract-red-result.json",
       "kind": "file",
       "sha256": "1DDC7A42493507E1783667975F59D68EA4BFFE9667C8A7F6EC22671595AB4954",
       "bytes": 16561
     },
     {
-      "path": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\evidence-ledger.json",
+      "path": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\evidence-ledger.json",
       "kind": "file",
       "sha256": "B4F601B5A67A2CB1F099DA9248A8001D9F315951602A0E80000E5B3D82EE8C29",
       "bytes": 14533
     },
     {
-      "path": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\executor-red-inputs.json",
+      "path": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\executor-red-inputs.json",
       "kind": "file",
       "sha256": "3ADC0E253A9CB6540642EEF5C07C98A078CAD0E05D28C5BB5E42E9A70D3EA8C7",
       "bytes": 5896
     },
     {
-      "path": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\executor-red-result.json",
+      "path": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\executor-red-result.json",
       "kind": "file",
       "sha256": "5A0915262D48B4D34402AC680C02B1DDD141195565E5966B5F3D8D5D7A53A1E2",
       "bytes": 23454
     },
     {
-      "path": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\first-green-inputs.json",
+      "path": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\first-green-inputs.json",
       "kind": "file",
       "sha256": "42DCBD1496DD5A4C83EE29BE0B26E78000F31C10ECFBEF64AFB835EE93298498",
       "bytes": 6018
     },
     {
-      "path": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\first-green-result.json",
+      "path": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\first-green-result.json",
       "kind": "file",
       "sha256": "1260FD25547A97901EE4403E5AC10B1EA591DF4AA1200CADFCB383B3B934148A",
       "bytes": 5209
     },
     {
-      "path": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\focused-runner.mjs",
+      "path": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\focused-runner.mjs",
       "kind": "file",
       "sha256": "28EC9710A6AAC86E268192B33E304778909BB5B2476A815BC55150197C32CCE0",
       "bytes": 1540
     },
     {
-      "path": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\follow-up-plan.md",
+      "path": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\follow-up-plan.md",
       "kind": "file",
       "sha256": "D2F52AA4853296C81CFE09E228DBCD39EB7DC7A3DE9EF10EB6A6E3A6BEA52AED",
       "bytes": 3073
     },
     {
-      "path": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\junction-13076-2",
+      "path": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\junction-13076-2",
       "kind": "link",
       "sha256": "815186CE3487D90713420E3754EEB6C32336D49C89460AB052279A60DD6CD32B"
     },
     {
-      "path": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\junction-15880-2",
+      "path": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\junction-15880-2",
       "kind": "link",
       "sha256": "AB205A463629BD19CC3DCD6496639F2100ADBD1E46FBE5EA3CD8BE10E85E1DA8"
     },
     {
-      "path": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\junction-21840-2",
+      "path": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\junction-21840-2",
       "kind": "link",
       "sha256": "75569F973978A68C7BF22E01AC3C3892174CED717D0875154FD0427AF08B9A77"
     },
     {
-      "path": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\junction-23660-2",
+      "path": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\junction-23660-2",
       "kind": "link",
       "sha256": "D010ACB708F9FF98BD126FEA6CC661DDF94C3BD22606A6322F02B23763E040F2"
     },
     {
-      "path": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\mock-success-15880-4",
+      "path": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\mock-success-15880-4",
       "kind": "directory"
     },
     {
-      "path": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\mock-success-15880-4\\context.json",
+      "path": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\mock-success-15880-4\\context.json",
       "kind": "file",
       "sha256": "50BCDD32E105C3597CB47C27840BB1EBE4D08E0BA057F5866867688F1E9163F8",
       "bytes": 4634
     },
     {
-      "path": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\mock-success-15880-4\\parity-result.json",
+      "path": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\mock-success-15880-4\\parity-result.json",
       "kind": "file",
       "sha256": "8803A29041C0360E89A8E171DD7B91BEB13B9EC8BDF30F0438F7844EFA7C9824",
       "bytes": 3544
     },
     {
-      "path": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\mock-success-21840-4",
+      "path": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\mock-success-21840-4",
       "kind": "directory"
     },
     {
-      "path": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\mock-success-21840-4\\context.json",
+      "path": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\mock-success-21840-4\\context.json",
       "kind": "file",
       "sha256": "7800E38451D0D1A2E3306D7F58D8E8E1A717A1C2AB78E0C558AFC22F699B3E4F",
       "bytes": 4634
     },
     {
-      "path": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\mock-success-21840-4\\parity-result.json",
+      "path": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\mock-success-21840-4\\parity-result.json",
       "kind": "file",
       "sha256": "117F9159F13AF1B89E64E40DE0D20B63775D01ACB827BC764E14C74730B2B3A5",
       "bytes": 3544
     },
     {
-      "path": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\mock-success-23660-4",
+      "path": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\mock-success-23660-4",
       "kind": "directory"
     },
     {
-      "path": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\mock-success-23660-4\\context.json",
+      "path": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\mock-success-23660-4\\context.json",
       "kind": "file",
       "sha256": "0CFDF4E6BAE695C8EBA6532F52521162314E209EEA63D8B9E98B61792D414619",
       "bytes": 4634
     },
     {
-      "path": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\mock-success-23660-4\\parity-result.json",
+      "path": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\mock-success-23660-4\\parity-result.json",
       "kind": "file",
       "sha256": "4455F6036E68BB57DB35AFA34EB3DE3BC687F9B7F50817F49025FF7E86B9229F",
       "bytes": 3544
     },
     {
-      "path": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\package-1788405162985",
+      "path": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\package-1788405162985",
       "kind": "directory"
     },
     {
-      "path": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\package-1788405162985\\inputs.json",
+      "path": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\package-1788405162985\\inputs.json",
       "kind": "file",
       "sha256": "198EA98880A102A1F063790628B4CB45FBA13E72247C570DA6B5426268F4FFF3",
       "bytes": 14216
     },
     {
-      "path": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\package-1788405162985\\result.json",
+      "path": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\package-1788405162985\\result.json",
       "kind": "file",
       "sha256": "21A50D65B9A9EE106A290A362880F71DA9BD66D6D0FF5C47135E1D59EC4B9CCF",
       "bytes": 65481
     },
     {
-      "path": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\preservation.json",
+      "path": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\preservation.json",
       "kind": "file",
       "sha256": "63A4FC8DF05AEBD0FFC1444A2FB4B9506F3304FB0FDDC7675EF1A83F67C8661B",
       "bytes": 811880
     },
     {
-      "path": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\regression-runner.mjs",
+      "path": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\regression-runner.mjs",
       "kind": "file",
       "sha256": "0A0299809BC210B725856E08D050670CDBDAEC035EF8FAF4E6EC638E9D667670",
       "bytes": 1970
     },
     {
-      "path": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\report.md",
+      "path": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\report.md",
       "kind": "file",
       "sha256": "0CB544D857A1737B42A8366BCB0B87C8FEEB2DA7DE0E83ABDCDA876DB6446DC6",
       "bytes": 6155
     },
     {
-      "path": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\reused-13076-1",
+      "path": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\reused-13076-1",
       "kind": "directory"
     },
     {
-      "path": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\reused-15880-1",
+      "path": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\reused-15880-1",
       "kind": "directory"
     },
     {
-      "path": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\reused-21840-1",
+      "path": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\reused-21840-1",
       "kind": "directory"
     },
     {
-      "path": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\reused-23660-1",
+      "path": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\reused-23660-1",
       "kind": "directory"
     },
     {
-      "path": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\review-green-inputs.json",
+      "path": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\review-green-inputs.json",
       "kind": "file",
       "sha256": "BB2BDF6279667630C3883F9730A59AB943D32AB452EBEB57D269FFB115BF350D",
       "bytes": 6018
     },
     {
-      "path": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\review-green-result.json",
+      "path": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\review-green-result.json",
       "kind": "file",
       "sha256": "6070AF66DBA70FF27B6C05282EB43F1F87890607F4C0093D8E714C8D6EFD3B01",
       "bytes": 6384
     },
     {
-      "path": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\review-red-inputs.json",
+      "path": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\review-red-inputs.json",
       "kind": "file",
       "sha256": "3332F51EE94AB638CE3882E092935408F52FFC5496F54A496E6C6696EFCFE6F5",
       "bytes": 6018
     },
     {
-      "path": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\review-red-result.json",
+      "path": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\review-red-result.json",
       "kind": "file",
       "sha256": "2958618D9C38B1B30DD22A70A8ABC7B0BD24D6320C6220A7151706FB152F2398",
       "bytes": 24622
     },
     {
-      "path": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\root-safe-1788405154973",
+      "path": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\root-safe-1788405154973",
       "kind": "directory"
     },
     {
-      "path": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\root-safe-1788405154973\\inputs.json",
+      "path": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\root-safe-1788405154973\\inputs.json",
       "kind": "file",
       "sha256": "02C0D34D244D03A46D9DB78EFF709FDD429C0297FEB1465AECBA6496D7E9B1CC",
       "bytes": 4422
     },
     {
-      "path": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\root-safe-1788405154973\\result.json",
+      "path": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\root-safe-1788405154973\\result.json",
       "kind": "file",
       "sha256": "2E591CAD58662A0C3ADC6BD6D9C11245F9E3F5975E0B1E2DB2DC32242F661020",
       "bytes": 35735
     },
     {
-      "path": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\scope-incident.json",
+      "path": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\scope-incident.json",
       "kind": "file",
       "sha256": "13C69F526F55830BDB126219A9C4B9DF746424C74B6FBD784AF9F104FBA0F8ED",
       "bytes": 2087
     },
     {
-      "path": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\source-hashes.json",
+      "path": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\source-hashes.json",
       "kind": "file",
       "sha256": "007129C8843A6D17F290FE929D5F05BE67355ABB6830B660CF08BE1AA22A1548",
       "bytes": 1188
     },
     {
-      "path": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\syntax-inputs.json",
+      "path": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\syntax-inputs.json",
       "kind": "file",
       "sha256": "3462D37367FEBF4F90FD604D7F6453A3780CC18C35F08C4DB34E48CEB4F663E5",
       "bytes": 2309
     },
     {
-      "path": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\syntax-results.json",
+      "path": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\syntax-results.json",
       "kind": "file",
       "sha256": "1B1F5C6E241E25A33D9C7AC1FD5DFBC00DC61ED285A79CF3DBE5D841EAC0807E",
       "bytes": 2437
     },
     {
-      "path": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\syntax-runner.mjs",
+      "path": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\syntax-runner.mjs",
       "kind": "file",
       "sha256": "71E8C3A3C0BF170917331709351EA6FBE0C951A37739E41910F6089CB95C75F0",
       "bytes": 2576
     },
     {
-      "path": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\target-contract.json",
+      "path": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\target-contract.json",
       "kind": "file",
       "sha256": "1CCFD5206455FBDF9BA9088EE86E7C054ABD3BE3CFA29C30766BB02AB04B77DC",
       "bytes": 1018
     },
     {
-      "path": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\write-failure-13076-3",
+      "path": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\write-failure-13076-3",
       "kind": "directory"
     },
     {
-      "path": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\write-failure-13076-3\\context.json",
+      "path": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\write-failure-13076-3\\context.json",
       "kind": "file",
       "sha256": "C4BCCB15BFD2F42C643892C0CF1C54B5ACBC70D08F287F24271DD9DC1C50EC21",
       "bytes": 4634
     },
     {
-      "path": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\write-failure-13076-3\\parity-result.json",
+      "path": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\write-failure-13076-3\\parity-result.json",
       "kind": "directory"
     },
     {
-      "path": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\write-failure-15880-3",
+      "path": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\write-failure-15880-3",
       "kind": "directory"
     },
     {
-      "path": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\write-failure-15880-3\\context.json",
+      "path": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\write-failure-15880-3\\context.json",
       "kind": "file",
       "sha256": "6C371E851A5FEDB0D1C4B3149454C8142892B05B03E827B643344076759B8F20",
       "bytes": 4634
     },
     {
-      "path": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\write-failure-15880-3\\parity-result.json",
+      "path": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\write-failure-15880-3\\parity-result.json",
       "kind": "directory"
     },
     {
-      "path": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\write-failure-21840-3",
+      "path": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\write-failure-21840-3",
       "kind": "directory"
     },
     {
-      "path": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\write-failure-21840-3\\context.json",
+      "path": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\write-failure-21840-3\\context.json",
       "kind": "file",
       "sha256": "E0B6D8BEDC572D55159BFB2033C49EB091139A8C5434994D1647C3F75A3BEF8B",
       "bytes": 4634
     },
     {
-      "path": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\write-failure-21840-3\\parity-result.json",
+      "path": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\write-failure-21840-3\\parity-result.json",
       "kind": "directory"
     },
     {
-      "path": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\write-failure-23660-3",
+      "path": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\write-failure-23660-3",
       "kind": "directory"
     },
     {
-      "path": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\write-failure-23660-3\\context.json",
+      "path": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\write-failure-23660-3\\context.json",
       "kind": "file",
       "sha256": "21DBC540337A5AA631701CD26849B1A30C44AC04414E4A9DD292C0BF0F1346BB",
       "bytes": 4634
     },
     {
-      "path": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\write-failure-23660-3\\parity-result.json",
+      "path": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\docs\\evidence\\oasis-api-path-parity-2026-09-03\\attempt-001\\write-failure-23660-3\\parity-result.json",
       "kind": "directory"
     }
   ],

@@ -12,7 +12,7 @@ const result = spawnSync(process.execPath, ['scripts/verify-week1-supplement.mjs
   env: {
     ...process.env,
     OASIS_EVIDENCE_ROOT: outputRoot,
-    OASIS_REAL_DSH_PROFILE: 'C:\\Users\\TinaD\\.dsh\\profiles\\web',
+    OASIS_REAL_DSH_PROFILE: '%USERPROFILE%\\.dsh\\profiles\\web',
     OASIS_BROWSER_EXECUTABLE: 'C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe',
   },
   encoding: 'utf8',

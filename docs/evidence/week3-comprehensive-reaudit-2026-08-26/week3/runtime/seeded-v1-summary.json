@@ -1,5 +1,5 @@
 {
-  "storagePath": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-lXTowU\\home\\storages\\oasis_workbench.json",
+  "storagePath": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-lXTowU\\home\\storages\\oasis_workbench.json",
   "storageSha256": "C1D6D1455C191F03FDBA397D113FF1E35FAB2E6F6A42066C0CBE0C5A8404FE4C",
   "workspaceAId": "9af69581-f67e-4fd8-9f0a-a6781b59beac",
   "workspaceBId": "e2bf5500-8cc8-4250-81f6-f53d66efe500",

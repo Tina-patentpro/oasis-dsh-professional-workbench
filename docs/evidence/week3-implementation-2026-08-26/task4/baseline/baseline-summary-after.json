@@ -22,9 +22,9 @@
   "productRootsSha256": "E11E8C4EBD96B02437AD48CF9E585E004193E5220ACE1178A1A5E5D3FAFAFE20",
   "productContentSha256": "0282C77FB374D2E08D9222D0C46EBC211A572ED3C7393457249849330A6E3C31",
   "profileContentSha256": "3B5AADD3C5A26B200F0D673EE94A0FDE38C5B45A5FB49169D12537061A14EEB5",
-  "projectRoot": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研",
-  "profileRoot": "C:\\Users\\TinaD\\.dsh",
-  "resolvedProfileRoot": "C:\\Users\\TinaD\\.dsh",
+  "projectRoot": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研",
+  "profileRoot": "%USERPROFILE%\\.dsh",
+  "resolvedProfileRoot": "%USERPROFILE%\\.dsh",
   "productEntries": 88,
   "productLinks": 0,
   "profileEntries": 13708,
@@ -49,15 +49,15 @@
       "exitCode": 0
     },
     {
-      "command": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\scripts\\dsh-isolated.cmd --print-bin",
+      "command": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\scripts\\dsh-isolated.cmd --print-bin",
       "exitCode": 0
     },
     {
-      "command": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\scripts\\dsh-isolated.cmd --print-home",
+      "command": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\scripts\\dsh-isolated.cmd --print-home",
       "exitCode": 0
     },
     {
-      "command": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\scripts\\dsh-isolated.cmd --version",
+      "command": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\scripts\\dsh-isolated.cmd --version",
       "exitCode": 0
     },
     {

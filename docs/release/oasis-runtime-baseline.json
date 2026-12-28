@@ -29,29 +29,29 @@
   },
   "installedEvidence": {
     "globalDsh": {
-      "command": "C:\\Users\\TinaD\\AppData\\Roaming\\npm\\dsh.cmd --version",
+      "command": "%USERPROFILE%\\AppData\\Roaming\\npm\\dsh.cmd --version",
       "version": "0.1.2-rc.1",
-      "manifest": "C:\\Users\\TinaD\\AppData\\Roaming\\npm\\node_modules\\@deepseek-ai\\dsh\\package.json",
+      "manifest": "%USERPROFILE%\\AppData\\Roaming\\npm\\node_modules\\@deepseek-ai\\dsh\\package.json",
       "manifestSha256": "606A68D02CF561BC7D6CE9BDF86AE2B06761E727B35959A363E856EA20F64805"
     },
     "desktop": {
       "version": "2.0.5",
-      "manifest": "C:\\Users\\TinaD\\AppData\\Local\\Programs\\DSH Desktop\\resources\\app.asar.unpacked\\package.json",
+      "manifest": "%USERPROFILE%\\AppData\\Local\\Programs\\DSH Desktop\\resources\\app.asar.unpacked\\package.json",
       "manifestSha256": "44D4F199BD697AA3E338CFFF7435F67415FF70B2419050CB10043CD5B5E57543"
     },
     "embeddedDsh": {
       "version": "0.1.2-rc.1",
-      "manifest": "C:\\Users\\TinaD\\AppData\\Local\\Programs\\DSH Desktop\\resources\\app.asar.unpacked\\node_modules\\@deepseek-ai\\dsh\\package.json",
+      "manifest": "%USERPROFILE%\\AppData\\Local\\Programs\\DSH Desktop\\resources\\app.asar.unpacked\\node_modules\\@deepseek-ai\\dsh\\package.json",
       "manifestSha256": "FDB2C5F19720211EB1DAD0AE5A0A04E09F64CC15814374D5FB85A300BCA8F2E5"
     },
     "protectedWebProfileBaseline": {
-      "manifest": "C:\\Users\\TinaD\\.dsh\\profiles\\web\\package.json",
+      "manifest": "%USERPROFILE%\\.dsh\\profiles\\web\\package.json",
       "manifestSha256": "DD032536932047EEE9BDCA38D788B9BD6A3FC6EB6EBD077B2E31A3FC64D5C8D3",
       "betterSidebarManifestSha256": "EC23CE2215DB2BBD4604E0D7BF2D80CC83101CCE9BBA40534DAF28A46000BC33"
     },
     "isolatedDesktopProfile": {
-      "dshHome": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\.dsh-test\\stage2-desktop",
-      "userData": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\.dsh-test\\stage2-desktop-userdata",
+      "dshHome": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\.dsh-test\\stage2-desktop",
+      "userData": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\.dsh-test\\stage2-desktop-userdata",
       "profileManifestSha256": "9F4AFEFC55D0AEEDCDD69786A2742D884C7CA2D9D5AD34A0EF07C2F3DB53CE9D",
       "oasisManifestSha256": "683A1A28BCACED5638174ACA45F94B19C8D6A2D8468B66C94B3B512BB9D87091",
       "betterSidebarManifestSha256": "EC23CE2215DB2BBD4604E0D7BF2D80CC83101CCE9BBA40534DAF28A46000BC33",
@@ -171,7 +171,7 @@
       "proof": "actual rendering established conversation input entry, settings.section contribution, and Better Sidebar tab registration; no unrelated full Slot-tree scanner was added"
     },
     "screenshot": {
-      "path": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\docs\\release\\evidence\\2026-09-06-stage2-audit-repair-settings.png",
+      "path": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\docs\\release\\evidence\\2026-09-06-stage2-audit-repair-settings.png",
       "sha256": "97ADA90145D0723BE83D9353234D90A4711AF964F071AC2D7D859C54096E7B91"
     }
   },

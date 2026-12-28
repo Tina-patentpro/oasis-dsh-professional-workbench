@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-08-29T04:32:46.271Z",
-  "command": "node scripts/audit-week3-closure.mjs D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\docs\\evidence\\week3-comprehensive-audit-2026-08-29\\package\\oasis-professional-service-0.0.1.tgz D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\docs\\evidence\\week3-comprehensive-audit-2026-08-29\\package\\package-audit.json",
+  "command": "node scripts/audit-week3-closure.mjs %OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\docs\\evidence\\week3-comprehensive-audit-2026-08-29\\package\\oasis-professional-service-0.0.1.tgz %OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\docs\\evidence\\week3-comprehensive-audit-2026-08-29\\package\\package-audit.json",
   "scope": "STATIC_PACKAGE_ONLY",
   "semanticProof": false,
   "limitations": [
@@ -10,7 +10,7 @@
     "Does not prove technical, patent, legal, or other professional content quality."
   ],
   "tarball": {
-    "path": "D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研/docs/evidence/week3-comprehensive-audit-2026-08-29/package/oasis-professional-service-0.0.1.tgz",
+    "path": "%OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研/docs/evidence/week3-comprehensive-audit-2026-08-29/package/oasis-professional-service-0.0.1.tgz",
     "sizeBytes": 219859,
     "sha256": "76032b5ee8451163d7f909686a6bebd529ea43282afe962fb5870f388404fab9",
     "entryCount": 33
@@ -88,7 +88,7 @@
     {
       "id": "content-personal-absolute-path",
       "passed": false,
-      "details": "(?:C:[\\\\/]Users[\\\\/]TinaD|D:[\\\\/]OneDrive[\\\\/])"
+      "details": "(?:C:[\\\\/]Users[\\\\/]USER_HOME|D:[\\\\/]OneDrive[\\\\/])"
     },
     {
       "id": "content-fixture-body",
@@ -150,7 +150,7 @@
     {
       "severity": "P1",
       "id": "content-personal-absolute-path",
-      "details": "(?:C:[\\\\/]Users[\\\\/]TinaD|D:[\\\\/]OneDrive[\\\\/])"
+      "details": "(?:C:[\\\\/]Users[\\\\/]USER_HOME|D:[\\\\/]OneDrive[\\\\/])"
     }
   ],
   "manifest": [

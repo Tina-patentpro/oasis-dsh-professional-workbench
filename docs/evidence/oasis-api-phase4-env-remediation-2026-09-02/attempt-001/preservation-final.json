@@ -27,6 +27,6 @@
   "headUnchanged": true,
   "stageUnchanged": true,
   "cacheAbsent": true,
-  "gitWarning": "warning: unable to access 'C:\\Users\\TinaD/.config/git/ignore': Permission denied\n",
+  "gitWarning": "warning: unable to access '%USERPROFILE%/.config/git/ignore': Permission denied\n",
   "ok": true
 }

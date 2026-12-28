@@ -158,7 +158,7 @@ export async function acquireHostLease(home) {
 
 const projectRoot = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const packageRoot = join(projectRoot, 'packages/oasis-professional-service')
-const authority = 'D:/OneDrive/4、董娣相关/3、绿洲慧写3.0/绿洲前端/API接口文档-用户端.md'
+const authority = process.env.OASIS_API_AUTHORITY_FILE
 const authorityHash = '429357F3E60E39AEAAE1C879C475D629633E88F5A1F71975C618C6899768FEB1'
 const npmCli = 'C:/Program Files/nodejs/node_modules/npm/bin/npm-cli.js'
 
@@ -1140,6 +1140,7 @@ async function runPrepareVerification(options) {
     const prior = JSON.parse(await readFile(join(projectRoot, 'docs/evidence/oasis-api-phase4-2026-09-02/attempt-001/input-hashes-before.json'), 'utf8'))
     const names = [...new Set([...listed, ...prior.existingFiles.map(item => item.path)])].filter(name => !within(evidence, join(projectRoot, name))).sort()
     filesBefore = await hashExisting(names)
+    assert.ok(authority && isAbsolute(authority), 'Set OASIS_API_AUTHORITY_FILE to an absolute file path')
     assert.equal(sha256(await readFile(authority)), authorityHash, 'authority baseline drift')
     const phase3 = JSON.parse(await readFile(join(projectRoot, 'docs/evidence/oasis-api-phase3-reaudit-2026-09-02/scope-and-inputs.json'), 'utf8'))
     for (const [name, digest] of Object.entries(phase3.packageInputHashes)) assert.equal(sha256(await readFile(join(projectRoot, name))).toLowerCase(), digest.toLowerCase(), 'phase3 input drift')

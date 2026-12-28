@@ -1,8 +1,8 @@
 {
-  "temporaryRoot": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-3syfsr",
-  "temporaryHome": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-3syfsr\\home",
-  "workspaceA": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-3syfsr\\oasis-week3-workspace-a",
-  "workspaceB": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-3syfsr\\oasis-week3-workspace-b",
-  "projectRoot": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研",
-  "realProfile": "C:\\Users\\TinaD\\.dsh"
+  "temporaryRoot": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-3syfsr",
+  "temporaryHome": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-3syfsr\\home",
+  "workspaceA": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-3syfsr\\oasis-week3-workspace-a",
+  "workspaceB": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-3syfsr\\oasis-week3-workspace-b",
+  "projectRoot": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研",
+  "realProfile": "%USERPROFILE%\\.dsh"
 }

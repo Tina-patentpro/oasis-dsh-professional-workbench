@@ -1,56 +1,56 @@
 [
   {
     "command": "git.exe status --short --branch",
-    "cwd": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研",
+    "cwd": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研",
     "exitCode": 0,
     "stdout": "## main...origin/main\n M .dsh/skills/dsh-plugin-development/references/official-contracts.md\n M README.md\n M docs/plans/2026-08-24-dsh-beta-overall-plan.md\n M packages/oasis-professional-service/lib/client.js\n M packages/oasis-professional-service/lib/client.js.map\n M packages/oasis-professional-service/package.json\n M packages/oasis-professional-service/pnpm-lock.yaml\n M packages/oasis-professional-service/src/client.js\n M packages/oasis-professional-service/src/client/OasisPanelHost.js\n M packages/oasis-professional-service/src/client/PanelChrome.js\n M packages/oasis-professional-service/src/client/PanelPages.js\n M packages/oasis-professional-service/src/client/workbench-model.js\n M packages/oasis-professional-service/src/client/workbench-remote.js\n M packages/oasis-professional-service/src/client/workbench-store.js\n M packages/oasis-professional-service/src/index.js\n M packages/oasis-professional-service/src/status.js\n M packages/oasis-professional-service/src/workbench-contract.js\n M packages/oasis-professional-service/src/workbench-domain.js\n M packages/oasis-professional-service/src/workbench-repository.js\n M packages/oasis-professional-service/src/workbench-rpc.js\n M packages/oasis-professional-service/test/client-panel-contract.test.mjs\n M packages/oasis-professional-service/test/host-runtime.integration.test.mjs\n M packages/oasis-professional-service/test/host-tool.test.mjs\n M packages/oasis-professional-service/test/package-contract.test.mjs\n M packages/oasis-professional-service/test/status.test.mjs\n M packages/oasis-professional-service/test/workbench-contract.test.mjs\n M packages/oasis-professional-service/test/workbench-domain.test.mjs\n M packages/oasis-professional-service/test/workbench-model.test.mjs\n M packages/oasis-professional-service/test/workbench-persistence.test.mjs\n M packages/oasis-professional-service/test/workbench-remote.test.mjs\n M packages/oasis-professional-service/test/workbench-repository.test.mjs\n M packages/oasis-professional-service/test/workbench-rpc.test.mjs\n M packages/oasis-professional-service/test/workbench-store.test.mjs\n M scripts/verify-week1-supplement.mjs\n M scripts/verify-week2-persistence.mjs\n M tests/integration/week1-supplement-browser.test.mjs\n?? docs/evidence/week3-comprehensive-reaudit-2026-08-26/\n?? docs/evidence/week3-implementation-2026-08-25/\n?? docs/evidence/week3-implementation-2026-08-26/\n?? docs/evidence/week3-local-loop-2026-08-26/\n?? docs/evidence/week3-reaudit-remediation-2026-08-27/\n?? docs/plans/2026-08-25-week3-design.md\n?? docs/plans/2026-08-25-week3-implementation.md\n?? docs/plans/2026-08-26-week3-reaudit-remediation.md\n?? \"docs/\\347\\254\\254\\344\\270\\211\\345\\221\\250-\\345\\205\\250\\351\\235\\242\\345\\244\\215\\345\\256\\241\\344\\277\\256\\345\\244\\215\\346\\212\\245\\345\\221\\212.md\"\n?? \"docs/\\347\\254\\254\\344\\270\\211\\345\\221\\250-\\345\\205\\250\\351\\235\\242\\345\\244\\215\\345\\256\\241\\346\\212\\245\\345\\221\\212.md\"\n?? \"docs/\\347\\254\\254\\344\\270\\211\\345\\221\\250-\\345\\205\\250\\351\\235\\242\\345\\256\\241\\350\\256\\241\\346\\212\\245\\345\\221\\212.md\"\n?? \"docs/\\347\\254\\254\\344\\270\\211\\345\\221\\250-\\346\\234\\254\\345\\234\\260\\351\\227\\255\\347\\216\\257\\351\\252\\214\\350\\257\\201\\346\\212\\245\\345\\221\\212.md\"\n?? packages/oasis-professional-service/src/client/MaterialReferences.js\n?? packages/oasis-professional-service/src/client/RunPreview.js\n?? packages/oasis-professional-service/src/client/WorkflowForm.js\n?? packages/oasis-professional-service/src/client/WritebackPanel.js\n?? packages/oasis-professional-service/src/local-mock-runner.js\n?? packages/oasis-professional-service/src/workbench-service.js\n?? packages/oasis-professional-service/src/workflow-catalog.js\n?? packages/oasis-professional-service/src/workspace-materials.js\n?? packages/oasis-professional-service/src/writeback-service.js\n?? packages/oasis-professional-service/test/local-mock-runner.test.mjs\n?? packages/oasis-professional-service/test/panel-local-loop-ui.test.mjs\n?? packages/oasis-professional-service/test/workbench-fixtures.mjs\n?? packages/oasis-professional-service/test/workbench-migration.test.mjs\n?? packages/oasis-professional-service/test/workbench-service.test.mjs\n?? packages/oasis-professional-service/test/workflow-catalog.test.mjs\n?? packages/oasis-professional-service/test/workspace-materials.test.mjs\n?? packages/oasis-professional-service/test/writeback-service.test.mjs\n?? scripts/audit-week3-closure.mjs\n?? scripts/verify-week3-local-loop.mjs\n?? tests/fixtures/oasis-session-visibility-probe/\n?? tests/fixtures/oasis-week3-loop-probe/\n?? tests/integration/week3-local-loop-browser.test.mjs\n?? tests/scripts/browser-executable-resolution.test.mjs\n?? tests/scripts/real-profile-baseline-contract.test.mjs\n?? tests/scripts/verification-fixture-compatibility.test.mjs\n?? tests/scripts/verification-host-lifecycle.test.mjs\n?? tests/scripts/week3-package-audit-scope.test.mjs",
-    "stderr": "warning: unable to access 'C:\\Users\\TinaD/.config/git/ignore': Permission denied\nwarning: unable to access 'C:\\Users\\TinaD/.config/git/ignore': Permission denied"
+    "stderr": "warning: unable to access '%USERPROFILE%/.config/git/ignore': Permission denied\nwarning: unable to access '%USERPROFILE%/.config/git/ignore': Permission denied"
   },
   {
     "command": "git.exe diff --check",
-    "cwd": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研",
+    "cwd": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研",
     "exitCode": 0,
     "stdout": "",
     "stderr": "warning: in the working copy of '.dsh/skills/dsh-plugin-development/references/official-contracts.md', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'README.md', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'docs/plans/2026-08-24-dsh-beta-overall-plan.md', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'packages/oasis-professional-service/lib/client.js', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'packages/oasis-professional-service/package.json', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'packages/oasis-professional-service/pnpm-lock.yaml', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'packages/oasis-professional-service/src/client.js', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'packages/oasis-professional-service/src/client/OasisPanelHost.js', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'packages/oasis-professional-service/src/client/PanelChrome.js', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'packages/oasis-professional-service/src/client/PanelPages.js', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'packages/oasis-professional-service/src/client/workbench-model.js', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'packages/oasis-professional-service/src/client/workbench-remote.js', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'packages/oasis-professional-service/src/client/workbench-store.js', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'packages/oasis-professional-service/src/index.js', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'packages/oasis-professional-service/src/status.js', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'packages/oasis-professional-service/src/workbench-contract.js', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'packages/oasis-professional-service/src/workbench-domain.js', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'packages/oasis-professional-service/src/workbench-repository.js', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'packages/oasis-professional-service/src/workbench-rpc.js', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'packages/oasis-professional-service/test/client-panel-contract.test.mjs', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'packages/oasis-professional-service/test/host-runtime.integration.test.mjs', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'packages/oasis-professional-service/test/host-tool.test.mjs', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'packages/oasis-professional-service/test/package-contract.test.mjs', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'packages/oasis-professional-service/test/status.test.mjs', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'packages/oasis-professional-service/test/workbench-contract.test.mjs', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'packages/oasis-professional-service/test/workbench-domain.test.mjs', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'packages/oasis-professional-service/test/workbench-model.test.mjs', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'packages/oasis-professional-service/test/workbench-persistence.test.mjs', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'packages/oasis-professional-service/test/workbench-remote.test.mjs', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'packages/oasis-professional-service/test/workbench-repository.test.mjs', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'packages/oasis-professional-service/test/workbench-rpc.test.mjs', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'packages/oasis-professional-service/test/workbench-store.test.mjs', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'scripts/verify-week1-supplement.mjs', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'scripts/verify-week2-persistence.mjs', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'tests/integration/week1-supplement-browser.test.mjs', LF will be replaced by CRLF the next time Git touches it"
   },
   {
     "command": "git.exe rev-parse HEAD",
-    "cwd": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研",
+    "cwd": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研",
     "exitCode": 0,
     "stdout": "02b3eb7e40ff230689be8cae4218180869de836e",
     "stderr": ""
   },
   {
     "command": "node.exe --version",
-    "cwd": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研",
+    "cwd": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研",
     "exitCode": 0,
     "stdout": "v22.19.0",
     "stderr": ""
   },
   {
     "command": "pnpm.cmd --version",
-    "cwd": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研",
+    "cwd": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研",
     "exitCode": 0,
     "stdout": "11.19.0",
     "stderr": ""
   },
   {
-    "command": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\scripts\\dsh-isolated.cmd --print-bin",
-    "cwd": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研",
+    "command": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\scripts\\dsh-isolated.cmd --print-bin",
+    "cwd": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研",
     "exitCode": 0,
-    "stdout": "C:\\Users\\TinaD\\AppData\\Roaming\\npm\\node_modules\\@deepseek-ai\\dsh\\lib\\bin.js",
+    "stdout": "%USERPROFILE%\\AppData\\Roaming\\npm\\node_modules\\@deepseek-ai\\dsh\\lib\\bin.js",
     "stderr": ""
   },
   {
-    "command": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\scripts\\dsh-isolated.cmd --print-home",
-    "cwd": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研",
+    "command": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\scripts\\dsh-isolated.cmd --print-home",
+    "cwd": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研",
     "exitCode": 0,
-    "stdout": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\.dsh-test",
+    "stdout": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\.dsh-test",
     "stderr": ""
   },
   {
-    "command": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\scripts\\dsh-isolated.cmd --version",
-    "cwd": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研",
+    "command": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\scripts\\dsh-isolated.cmd --version",
+    "cwd": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研",
     "exitCode": 0,
     "stdout": "0.1.1-rc.2",
     "stderr": ""

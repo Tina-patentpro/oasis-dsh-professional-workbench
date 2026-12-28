@@ -12,14 +12,14 @@
         "/T",
         "/F"
       ],
-      "cwd": "C:\\\\Users\\\\TinaD\\\\AppData\\\\Local\\\\Temp\\\\oasis-dsh-p4-native-SEZ2ax\\\\tmp\\\\oasis-dsh-p4-native-DEQ2iZ",
+      "cwd": "%USERPROFILE%\\\\AppData\\\\Local\\\\Temp\\\\oasis-dsh-p4-native-SEZ2ax\\\\tmp\\\\oasis-dsh-p4-native-DEQ2iZ",
       "environment": {
         "SystemRoot": "C:\\\\Windows",
         "SystemDrive": "C:",
-        "ProgramData": "C:\\\\Users\\\\TinaD\\\\AppData\\\\Local\\\\Temp\\\\oasis-dsh-p4-native-SEZ2ax\\\\tmp\\\\oasis-dsh-p4-native-DEQ2iZ\\\\programdata",
-        "ALLUSERSPROFILE": "C:\\\\Users\\\\TinaD\\\\AppData\\\\Local\\\\Temp\\\\oasis-dsh-p4-native-SEZ2ax\\\\tmp\\\\oasis-dsh-p4-native-DEQ2iZ\\\\programdata",
-        "TEMP": "C:\\\\Users\\\\TinaD\\\\AppData\\\\Local\\\\Temp\\\\oasis-dsh-p4-native-SEZ2ax\\\\tmp\\\\oasis-dsh-p4-native-DEQ2iZ/tmp",
-        "TMP": "C:\\\\Users\\\\TinaD\\\\AppData\\\\Local\\\\Temp\\\\oasis-dsh-p4-native-SEZ2ax\\\\tmp\\\\oasis-dsh-p4-native-DEQ2iZ/tmp"
+        "ProgramData": "%USERPROFILE%\\\\AppData\\\\Local\\\\Temp\\\\oasis-dsh-p4-native-SEZ2ax\\\\tmp\\\\oasis-dsh-p4-native-DEQ2iZ\\\\programdata",
+        "ALLUSERSPROFILE": "%USERPROFILE%\\\\AppData\\\\Local\\\\Temp\\\\oasis-dsh-p4-native-SEZ2ax\\\\tmp\\\\oasis-dsh-p4-native-DEQ2iZ\\\\programdata",
+        "TEMP": "%USERPROFILE%\\\\AppData\\\\Local\\\\Temp\\\\oasis-dsh-p4-native-SEZ2ax\\\\tmp\\\\oasis-dsh-p4-native-DEQ2iZ/tmp",
+        "TMP": "%USERPROFILE%\\\\AppData\\\\Local\\\\Temp\\\\oasis-dsh-p4-native-SEZ2ax\\\\tmp\\\\oasis-dsh-p4-native-DEQ2iZ/tmp"
       }
     },
     "entries": [

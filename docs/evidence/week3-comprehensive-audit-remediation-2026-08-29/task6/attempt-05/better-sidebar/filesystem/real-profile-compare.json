@@ -3,8 +3,8 @@
   "afterDigest": "79B20765988FF2FD65C55532952275C150A0DF79E28D0BAA8170128559BFBDA1",
   "entriesBefore": 13748,
   "entriesAfter": 13748,
-  "resolvedRootBefore": "C:\\Users\\TinaD\\.dsh",
-  "resolvedRootAfter": "C:\\Users\\TinaD\\.dsh",
+  "resolvedRootBefore": "%USERPROFILE%\\.dsh",
+  "resolvedRootAfter": "%USERPROFILE%\\.dsh",
   "equal": true,
   "changes": []
 }

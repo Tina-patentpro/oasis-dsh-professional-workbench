@@ -6,7 +6,7 @@
   "timeoutMs": 180000,
   "browserPid": 20844,
   "executable": "C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe",
-  "userDataDir": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-p4-tkV7sm\\standalone\\browser-data",
+  "userDataDir": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-p4-tkV7sm\\standalone\\browser-data",
   "observedMessages": [
     "browserType.launchPersistentContext: Timeout 180000ms exceeded.",
     "Failed to get path from PathService for key: 112: 试图引用不存在的令牌。 (0x3F0)",

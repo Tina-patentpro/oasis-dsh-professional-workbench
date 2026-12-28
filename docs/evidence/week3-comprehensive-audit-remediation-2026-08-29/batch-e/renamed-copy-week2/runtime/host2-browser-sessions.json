@@ -18,7 +18,7 @@
         "updatedAt": 1788058051200,
         "running": true,
         "blank": false,
-        "cwd": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-portability-copy-20260830-renamed\\packages\\oasis-professional-service",
+        "cwd": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-portability-copy-20260830-renamed\\packages\\oasis-professional-service",
         "agentPreset": "standard",
         "projections": {
           "asOfSeq": 6,
@@ -98,7 +98,7 @@
         "updatedAt": 1788058051159,
         "running": true,
         "blank": false,
-        "cwd": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-portability-copy-20260830-renamed",
+        "cwd": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-portability-copy-20260830-renamed",
         "agentPreset": "standard",
         "projections": {
           "asOfSeq": 6,
@@ -178,7 +178,7 @@
         "updatedAt": 1788058050796,
         "running": true,
         "blank": false,
-        "cwd": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-portability-copy-20260830-renamed",
+        "cwd": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-portability-copy-20260830-renamed",
         "agentPreset": "standard",
         "projections": {
           "asOfSeq": 6,

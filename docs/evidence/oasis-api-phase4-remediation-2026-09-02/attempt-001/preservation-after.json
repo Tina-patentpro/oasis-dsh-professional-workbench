@@ -52,5 +52,5 @@
   "head": "3c2bd5a469b67ed4070b0b9beacc30212cd038e3",
   "staged": "",
   "authoritySha256": "429357F3E60E39AEAAE1C879C475D629633E88F5A1F71975C618C6899768FEB1",
-  "gitWarnings": "warning: unable to access 'C:\\Users\\TinaD/.config/git/ignore': Permission denied\n"
+  "gitWarnings": "warning: unable to access '%USERPROFILE%/.config/git/ignore': Permission denied\n"
 }

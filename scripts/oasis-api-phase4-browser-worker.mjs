@@ -1,8 +1,9 @@
+import { homedir as localUserHome } from 'node:os'
 import { resolve, join } from 'node:path'
 import { pathToFileURL } from 'node:url'
 
 export const BROWSER_EXECUTABLE = 'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe'
-export const PLAYWRIGHT_ENTRY = 'C:/Users/TinaD/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright/index.mjs'
+export const PLAYWRIGHT_ENTRY = localUserHome() + '/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright/index.mjs'
 const errorCode = (error, fallback) => /^[A-Z][A-Z0-9_]{0,79}$/.test(error?.code ?? '') ? error.code : fallback
 const fail = code => Object.assign(new Error(code), { code })
 

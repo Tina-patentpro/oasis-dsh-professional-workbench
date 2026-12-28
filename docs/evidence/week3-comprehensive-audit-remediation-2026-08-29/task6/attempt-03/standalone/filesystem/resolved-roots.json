@@ -1,13 +1,13 @@
 {
-  "temporaryRoot": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-IlabRj",
-  "temporaryHome": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-IlabRj\\home",
-  "workspaceA": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-IlabRj\\oasis-week3-workspace-a",
-  "workspaceB": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-IlabRj\\oasis-week3-workspace-b",
-  "packageCopies": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-IlabRj\\packages",
-  "packageTarballs": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-IlabRj\\tarballs",
-  "installStore": "C:\\Users\\TinaD\\AppData\\Local\\Temp\\oasis-dsh-week3-IlabRj\\pnpm-store",
+  "temporaryRoot": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-IlabRj",
+  "temporaryHome": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-IlabRj\\home",
+  "workspaceA": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-IlabRj\\oasis-week3-workspace-a",
+  "workspaceB": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-IlabRj\\oasis-week3-workspace-b",
+  "packageCopies": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-IlabRj\\packages",
+  "packageTarballs": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-IlabRj\\tarballs",
+  "installStore": "%USERPROFILE%\\AppData\\Local\\Temp\\oasis-dsh-week3-IlabRj\\pnpm-store",
   "dependencyTarballs": null,
-  "projectRoot": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研",
-  "realProfile": "C:\\Users\\TinaD\\.dsh",
+  "projectRoot": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研",
+  "realProfile": "%USERPROFILE%\\.dsh",
   "panelHostMode": "standalone"
 }

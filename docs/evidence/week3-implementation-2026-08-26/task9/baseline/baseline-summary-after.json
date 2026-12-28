@@ -26,9 +26,9 @@
   "productRootsSha256": "90471FC2B3C56E2B171959B95C9E0EEAB91F7E9180A32349F2E4815BCA45EB8C",
   "productContentSha256": "195E2EBFE1EBE5198E6D62B00CC584AFCD5564259786035E01AFBC977CEA6872",
   "profileContentSha256": "6C8DACD3E431B211653DDB575E4CE42FD1F7ABEE247E8AD9864D57214FF6BD97",
-  "projectRoot": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研",
-  "profileRoot": "C:\\Users\\TinaD\\.dsh",
-  "resolvedProfileRoot": "C:\\Users\\TinaD\\.dsh",
+  "projectRoot": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研",
+  "profileRoot": "%USERPROFILE%\\.dsh",
+  "resolvedProfileRoot": "%USERPROFILE%\\.dsh",
   "productEntries": 114,
   "productLinks": 0,
   "profileEntries": 13711,
@@ -49,42 +49,42 @@
   "toolchainExitCodes": [
     {
       "command": "git.exe status --short --branch",
-      "cwd": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研",
+      "cwd": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研",
       "exitCode": 0
     },
     {
       "command": "git.exe diff --check",
-      "cwd": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研",
+      "cwd": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研",
       "exitCode": 0
     },
     {
       "command": "git.exe rev-parse HEAD",
-      "cwd": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研",
+      "cwd": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研",
       "exitCode": 0
     },
     {
       "command": "node.exe --version",
-      "cwd": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研",
+      "cwd": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研",
       "exitCode": 0
     },
     {
       "command": "pnpm.cmd --version",
-      "cwd": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研",
+      "cwd": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研",
       "exitCode": 0
     },
     {
-      "command": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\scripts\\dsh-isolated.cmd --print-bin",
-      "cwd": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研",
+      "command": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\scripts\\dsh-isolated.cmd --print-bin",
+      "cwd": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研",
       "exitCode": 0
     },
     {
-      "command": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\scripts\\dsh-isolated.cmd --print-home",
-      "cwd": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研",
+      "command": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\scripts\\dsh-isolated.cmd --print-home",
+      "cwd": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研",
       "exitCode": 0
     },
     {
-      "command": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研\\scripts\\dsh-isolated.cmd --version",
-      "cwd": "D:\\OneDrive\\4、董娣相关\\9、绿洲慧写4.0预研",
+      "command": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研\\scripts\\dsh-isolated.cmd --version",
+      "cwd": "%OASIS_SYNC_ROOT%\\9、绿洲慧写4.0预研",
       "exitCode": 0
     }
   ],

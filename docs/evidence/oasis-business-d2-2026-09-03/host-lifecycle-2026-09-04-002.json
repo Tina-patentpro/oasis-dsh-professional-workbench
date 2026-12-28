@@ -1,14 +1,14 @@
 {
   "executable": "C:\\Program Files\\nodejs\\node.exe",
   "argv": [
-    "C:/Users/TinaD/AppData/Local/Temp/oasis-dsh-p4-tkV7sm/standalone/runtime/lib/bin.js",
+    "%USERPROFILE%/AppData/Local/Temp/oasis-dsh-p4-tkV7sm/standalone/runtime/lib/bin.js",
     "--profile",
     "web",
     "--no-open",
     "--port",
     "13537"
   ],
-  "cwd": "C:/Users/TinaD/AppData/Local/Temp/oasis-dsh-business-d2-20260903-01",
+  "cwd": "%USERPROFILE%/AppData/Local/Temp/oasis-dsh-business-d2-20260903-01",
   "pid": 2444,
   "startedAt": "2026-09-03T22:54:26.307Z",
   "closed": true,

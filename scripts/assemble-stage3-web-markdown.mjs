@@ -1,3 +1,4 @@
+import { homedir as localUserHome } from 'node:os'
 import { readFile, realpath, writeFile } from 'node:fs/promises'
 import { createHash } from 'node:crypto'
 import { dirname, join, resolve } from 'node:path'
@@ -10,7 +11,7 @@ const candidate = join(root, '.dsh-test/stage3-desktop-app', packagePath)
 const pin = JSON.parse(await readFile(new URL('../patches/dsh-0.1.2-rc.1/web-baseline.json', import.meta.url)))
 const hash = bytes => createHash('sha256').update(bytes).digest('hex')
 
-export async function assembleStage3WebMarkdown(installation = 'C:/Users/TinaD/AppData/Local/Programs/DSH Desktop') {
+export async function assembleStage3WebMarkdown(installation = (process.env.LOCALAPPDATA || localUserHome() + '/AppData/Local') + '/Programs/DSH Desktop') {
   const source = resolve(installation, packagePath)
   const originals = {}
   for (const [file, expected] of Object.entries(pin.hashes)) {

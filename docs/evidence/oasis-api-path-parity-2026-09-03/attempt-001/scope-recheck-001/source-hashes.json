@@ -1,21 +1,21 @@
 {
   "generatedAt": "2026-09-03T03:27:37.317Z",
   "modifiedRunner": {
-    "path": "D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研/docs/evidence/oasis-api-path-parity-2026-09-03/attempt-001/regression-runner.mjs",
+    "path": "%OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研/docs/evidence/oasis-api-path-parity-2026-09-03/attempt-001/regression-runner.mjs",
     "before": "0A0299809BC210B725856E08D050670CDBDAEC035EF8FAF4E6EC638E9D667670",
     "after": "E9EF09D37303B9F63127595767268C04FB04283DCEE9B8639B9FA63659FDD959"
   },
   "approvedPlan": {
-    "path": "D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研/docs/evidence/oasis-api-path-parity-2026-09-03/attempt-001/follow-up-plan.md",
+    "path": "%OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研/docs/evidence/oasis-api-path-parity-2026-09-03/attempt-001/follow-up-plan.md",
     "sha256": "D2F52AA4853296C81CFE09E228DBCD39EB7DC7A3DE9EF10EB6A6E3A6BEA52AED"
   },
   "fixedManifest": {
-    "path": "D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研/docs/evidence/oasis-api-path-parity-2026-09-03/attempt-001/scope-recheck-001/input-baseline.json",
+    "path": "%OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研/docs/evidence/oasis-api-path-parity-2026-09-03/attempt-001/scope-recheck-001/input-baseline.json",
     "sha256": "BD04B07013B5D8557C4AA519BD7B930B6F81A1A28311ED265E0820C85392E119",
     "unchanged": true
   },
   "checkScript": {
-    "path": "D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研/docs/evidence/oasis-api-path-parity-2026-09-03/attempt-001/scope-recheck-001/runner-check.mjs",
+    "path": "%OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研/docs/evidence/oasis-api-path-parity-2026-09-03/attempt-001/scope-recheck-001/runner-check.mjs",
     "sha256": "AD83A2794E0206E167B794EC587AC3957EE4B7B8AF04C5D547778AFAEBAF7F1C"
   },
   "inputs": [
@@ -30,282 +30,282 @@
       "unchanged": true
     },
     {
-      "path": "C:/Users/TinaD/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright-core/lib/coreBundle.js",
+      "path": "%USERPROFILE%/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright-core/lib/coreBundle.js",
       "sha256": "9393FA79E1C67C74EDC26B610D65A4F7ED73D345A762465CC88340A33A2454AC",
       "unchanged": true
     },
     {
-      "path": "D:/OneDrive/4、董娣相关/3、绿洲慧写3.0/绿洲前端/API接口文档-用户端.md",
+      "path": "%OASIS_SYNC_ROOT%/3、绿洲慧写3.0/绿洲前端/API接口文档-用户端.md",
       "sha256": "429357F3E60E39AEAAE1C879C475D629633E88F5A1F71975C618C6899768FEB1",
       "unchanged": true
     },
     {
-      "path": "D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研/packages/oasis-professional-service/test/bundle-contract.test.mjs",
+      "path": "%OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研/packages/oasis-professional-service/test/bundle-contract.test.mjs",
       "sha256": "9052B2208364CC8C354F0AC0243D133E3D20A38F6121B33BAF29AF619FA6D4BC",
       "unchanged": true
     },
     {
-      "path": "D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研/packages/oasis-professional-service/test/client-build-contract.test.mjs",
+      "path": "%OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研/packages/oasis-professional-service/test/client-build-contract.test.mjs",
       "sha256": "7E3D237B2427C899A3236E9F33ECC3C674827951D12037EC49F1672CB2DE720E",
       "unchanged": true
     },
     {
-      "path": "D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研/packages/oasis-professional-service/test/client-panel-contract.test.mjs",
+      "path": "%OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研/packages/oasis-professional-service/test/client-panel-contract.test.mjs",
       "sha256": "CE52BD7F3FCA6EF94DB7A03B966AF68B0BEF5962D8618056B1C61C4631647FB4",
       "unchanged": true
     },
     {
-      "path": "D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研/packages/oasis-professional-service/test/embedded-workspace-host.test.mjs",
+      "path": "%OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研/packages/oasis-professional-service/test/embedded-workspace-host.test.mjs",
       "sha256": "281B586EFC7B61EEA49B4E7041A1DE5083B93B84BBC15DC79630A34CA6C2B6BA",
       "unchanged": true
     },
     {
-      "path": "D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研/packages/oasis-professional-service/test/host-runtime.integration.test.mjs",
+      "path": "%OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研/packages/oasis-professional-service/test/host-runtime.integration.test.mjs",
       "sha256": "5D7696DB223F3400F8DA1312836A7E38CE3200222D4DD14525252D51A410366E",
       "unchanged": true
     },
     {
-      "path": "D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研/packages/oasis-professional-service/test/host-tool.test.mjs",
+      "path": "%OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研/packages/oasis-professional-service/test/host-tool.test.mjs",
       "sha256": "DA9D4147284D092D23903D420ACD8144378B7FFBF6BC2EC7394561747482F51A",
       "unchanged": true
     },
     {
-      "path": "D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研/packages/oasis-professional-service/test/layout-adapter.test.mjs",
+      "path": "%OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研/packages/oasis-professional-service/test/layout-adapter.test.mjs",
       "sha256": "B424E8C438A8B95814856C38D392B3E5CB0571F3F70764F20883594E7047AC38",
       "unchanged": true
     },
     {
-      "path": "D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研/packages/oasis-professional-service/test/local-mock-runner.test.mjs",
+      "path": "%OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研/packages/oasis-professional-service/test/local-mock-runner.test.mjs",
       "sha256": "7DE096FA21BEF7BE57416DBBAA2CE51EBB2AB07FF0E3F0A966363AB1DC01E7AB",
       "unchanged": true
     },
     {
-      "path": "D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研/packages/oasis-professional-service/test/oasis-api-contract.test.mjs",
+      "path": "%OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研/packages/oasis-professional-service/test/oasis-api-contract.test.mjs",
       "sha256": "A692DA13848C85C8C44BEE3CB42EAACCC5B80A8639ACCCC4EE66712A623FED79",
       "unchanged": true
     },
     {
-      "path": "D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研/packages/oasis-professional-service/test/oasis-remote-service.test.mjs",
+      "path": "%OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研/packages/oasis-professional-service/test/oasis-remote-service.test.mjs",
       "sha256": "64DEE50478818BEAF11BCBC979AC98D4D915C948C2E25906133746916377318D",
       "unchanged": true
     },
     {
-      "path": "D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研/packages/oasis-professional-service/test/oasis-runtime-config.test.mjs",
+      "path": "%OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研/packages/oasis-professional-service/test/oasis-runtime-config.test.mjs",
       "sha256": "68D9BC79A273F866EBDCABE97AEF5E6B3C83E1F71E82194937264F49F1E1D551",
       "unchanged": true
     },
     {
-      "path": "D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研/packages/oasis-professional-service/test/package-contract.test.mjs",
+      "path": "%OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研/packages/oasis-professional-service/test/package-contract.test.mjs",
       "sha256": "6E98400557E22C4AC2A7AD398FD4742EBB235BC748810B31064BC54C951C581F",
       "unchanged": true
     },
     {
-      "path": "D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研/packages/oasis-professional-service/test/panel-geometry.test.mjs",
+      "path": "%OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研/packages/oasis-professional-service/test/panel-geometry.test.mjs",
       "sha256": "2FE7DEBCD98649727902492194D177B694957A57919F5B61A2D7F64647A5C9A8",
       "unchanged": true
     },
     {
-      "path": "D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研/packages/oasis-professional-service/test/panel-host-coordinator.test.mjs",
+      "path": "%OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研/packages/oasis-professional-service/test/panel-host-coordinator.test.mjs",
       "sha256": "111BBF9B384D30322564DAA88C7520A57443A1FA42990528BC6B05AF4FBD4B6F",
       "unchanged": true
     },
     {
-      "path": "D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研/packages/oasis-professional-service/test/panel-keyboard.test.mjs",
+      "path": "%OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研/packages/oasis-professional-service/test/panel-keyboard.test.mjs",
       "sha256": "5EEDF03A1BF392925881B89DF089DCDA10B76FE554263D804E17CDE3F6B55031",
       "unchanged": true
     },
     {
-      "path": "D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研/packages/oasis-professional-service/test/panel-local-loop-ui.test.mjs",
+      "path": "%OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研/packages/oasis-professional-service/test/panel-local-loop-ui.test.mjs",
       "sha256": "D82119C40D10D558F032DE1027CF93738348CA206A9907BCB7AC72A6752F00BE",
       "unchanged": true
     },
     {
-      "path": "D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研/packages/oasis-professional-service/test/panel-persistence-ui.test.mjs",
+      "path": "%OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研/packages/oasis-professional-service/test/panel-persistence-ui.test.mjs",
       "sha256": "81E5C33E2A971FBD8347D3369E748999967F62541CCF8B1BFB9E37346C822913",
       "unchanged": true
     },
     {
-      "path": "D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研/packages/oasis-professional-service/test/panel-portal-contract.test.mjs",
+      "path": "%OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研/packages/oasis-professional-service/test/panel-portal-contract.test.mjs",
       "sha256": "25D68FEFCEE38638163C88CC8564A363E39ADD59BFD88DC6FA8F3F1834D3B106",
       "unchanged": true
     },
     {
-      "path": "D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研/packages/oasis-professional-service/test/project-resolution.test.mjs",
+      "path": "%OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研/packages/oasis-professional-service/test/project-resolution.test.mjs",
       "sha256": "48FB9FD634CC8296F88C13A0771431C84C42521113D64C70B688D29528BC3F85",
       "unchanged": true
     },
     {
-      "path": "D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研/packages/oasis-professional-service/test/skill-contract.test.mjs",
+      "path": "%OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研/packages/oasis-professional-service/test/skill-contract.test.mjs",
       "sha256": "D06830867FC2BE5BD990102C1430F135C14ADFB52F031A1A40178C589AE7C56F",
       "unchanged": true
     },
     {
-      "path": "D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研/packages/oasis-professional-service/test/slot-contract.test.mjs",
+      "path": "%OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研/packages/oasis-professional-service/test/slot-contract.test.mjs",
       "sha256": "C444502F16DE10670BAEE4C6E060AE54BDB04D572ED8CC06654B76E7054CB9AA",
       "unchanged": true
     },
     {
-      "path": "D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研/packages/oasis-professional-service/test/status.test.mjs",
+      "path": "%OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研/packages/oasis-professional-service/test/status.test.mjs",
       "sha256": "074CF1550DF145BB5FF00001709CC63D8F9DA9F740DC92107E89219A2249CAEB",
       "unchanged": true
     },
     {
-      "path": "D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研/packages/oasis-professional-service/test/workbench-contract.test.mjs",
+      "path": "%OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研/packages/oasis-professional-service/test/workbench-contract.test.mjs",
       "sha256": "E1D0BD1C4EA3425A5F9A1513D581A70D30C6C9B641258F6B782929074C1677B2",
       "unchanged": true
     },
     {
-      "path": "D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研/packages/oasis-professional-service/test/workbench-domain.test.mjs",
+      "path": "%OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研/packages/oasis-professional-service/test/workbench-domain.test.mjs",
       "sha256": "30C1BB312C050FE58B01F13208DF8E23566479C3B0C6378D0AE90FA998C7201B",
       "unchanged": true
     },
     {
-      "path": "D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研/packages/oasis-professional-service/test/workbench-migration.test.mjs",
+      "path": "%OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研/packages/oasis-professional-service/test/workbench-migration.test.mjs",
       "sha256": "20C5DCBA0579EC0851C7330F8854C6A412BA563E2DF7E5E6C5FDE3AE6783699C",
       "unchanged": true
     },
     {
-      "path": "D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研/packages/oasis-professional-service/test/workbench-model.test.mjs",
+      "path": "%OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研/packages/oasis-professional-service/test/workbench-model.test.mjs",
       "sha256": "54EA9E890A83893DB7662BBF86EF325CA2AA31BCE05E62D2501E589D469BD000",
       "unchanged": true
     },
     {
-      "path": "D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研/packages/oasis-professional-service/test/workbench-persistence.test.mjs",
+      "path": "%OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研/packages/oasis-professional-service/test/workbench-persistence.test.mjs",
       "sha256": "D06671580A8E8069DAB9DEF2F61263D4D54C3E0515A71F6DBA0C42AFFDACBFC9",
       "unchanged": true
     },
     {
-      "path": "D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研/packages/oasis-professional-service/test/workbench-remote.test.mjs",
+      "path": "%OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研/packages/oasis-professional-service/test/workbench-remote.test.mjs",
       "sha256": "EF28801C357FF51D085AD917B7180CFAD49686AAC48415DD2AF694D95B8AF916",
       "unchanged": true
     },
     {
-      "path": "D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研/packages/oasis-professional-service/test/workbench-repository.test.mjs",
+      "path": "%OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研/packages/oasis-professional-service/test/workbench-repository.test.mjs",
       "sha256": "30998A4F46AC92BE7F1938C16E8E66E8D16873D2FC35C3A3C8083022E09B4798",
       "unchanged": true
     },
     {
-      "path": "D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研/packages/oasis-professional-service/test/workbench-rpc.test.mjs",
+      "path": "%OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研/packages/oasis-professional-service/test/workbench-rpc.test.mjs",
       "sha256": "600D37856628BBD01F86E8D3E95CDFDB1026C4F2E707351894D38CD5CBF7C6E3",
       "unchanged": true
     },
     {
-      "path": "D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研/packages/oasis-professional-service/test/workbench-service.test.mjs",
+      "path": "%OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研/packages/oasis-professional-service/test/workbench-service.test.mjs",
       "sha256": "220254B46C1F126DD1BF136833FDA41866DCE8A51C2F277B67622F6FD319A9D6",
       "unchanged": true
     },
     {
-      "path": "D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研/packages/oasis-professional-service/test/workbench-store.test.mjs",
+      "path": "%OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研/packages/oasis-professional-service/test/workbench-store.test.mjs",
       "sha256": "47E548BA0B60A5C81D9A56A433203C3F4949242D8F408B0135636F92E72A43D7",
       "unchanged": true
     },
     {
-      "path": "D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研/packages/oasis-professional-service/test/workbench-v3-contract.test.mjs",
+      "path": "%OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研/packages/oasis-professional-service/test/workbench-v3-contract.test.mjs",
       "sha256": "BAB29B538C24DFC369CDCD305499D05C5091323F072BF65082A7BADEC8D9FF9B",
       "unchanged": true
     },
     {
-      "path": "D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研/packages/oasis-professional-service/test/workflow-catalog.test.mjs",
+      "path": "%OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研/packages/oasis-professional-service/test/workflow-catalog.test.mjs",
       "sha256": "8DE26B963FD737E1802AC7820D33BF8DAD40878CDB3580CBA82F4E7D2AD36E91",
       "unchanged": true
     },
     {
-      "path": "D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研/packages/oasis-professional-service/test/workspace-context-bridge.test.mjs",
+      "path": "%OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研/packages/oasis-professional-service/test/workspace-context-bridge.test.mjs",
       "sha256": "7EB20DDD4989322499B392A001D0F77E8E4ACDE53F5982A6433CBBB310EE3551",
       "unchanged": true
     },
     {
-      "path": "D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研/packages/oasis-professional-service/test/workspace-materials.test.mjs",
+      "path": "%OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研/packages/oasis-professional-service/test/workspace-materials.test.mjs",
       "sha256": "77B550BF2095C96C477EAAA86899C9504289EABB8FD99244DD36EAAA0C0461C8",
       "unchanged": true
     },
     {
-      "path": "D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研/packages/oasis-professional-service/test/writeback-service.test.mjs",
+      "path": "%OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研/packages/oasis-professional-service/test/writeback-service.test.mjs",
       "sha256": "5456FC8461F19AE619DD7CDE98B94EBBB28520382B3E96F187E5F1B2AF16CBE9",
       "unchanged": true
     },
     {
-      "path": "D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研/scripts/diagnose-oasis-api-path-parity.mjs",
+      "path": "%OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研/scripts/diagnose-oasis-api-path-parity.mjs",
       "sha256": "50FE80AEFA9158B44B5C32079F026DEB37A545130BBC69F06D20A46D11A12ED5",
       "unchanged": true
     },
     {
-      "path": "D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研/scripts/diagnose-oasis-api-phase4-windows.mjs",
+      "path": "%OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研/scripts/diagnose-oasis-api-phase4-windows.mjs",
       "sha256": "BE641E3368D58FDC62B3D00776772A73823E0D2CEB052DDB1BAE5E2E7805AECE",
       "unchanged": true
     },
     {
-      "path": "D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研/scripts/oasis-api-path-parity-probe.ps1",
+      "path": "%OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研/scripts/oasis-api-path-parity-probe.ps1",
       "sha256": "5D7695250C70E08EB5DFF8FBE1E35E9AF12B367BD8024A0F7C98A15C70AAEF39",
       "unchanged": true
     },
     {
-      "path": "D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研/scripts/oasis-api-phase4-browser-worker.mjs",
+      "path": "%OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研/scripts/oasis-api-phase4-browser-worker.mjs",
       "sha256": "8469C31270E18BA2A371F127DE9819276ED9B8776C4CF0C750B7D3BFF015B104",
       "unchanged": true
     },
     {
-      "path": "D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研/scripts/oasis-api-phase4-windows-probe.ps1",
+      "path": "%OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研/scripts/oasis-api-phase4-windows-probe.ps1",
       "sha256": "0AC6A04B45F6A8E6755B31CD851D9D0E6F5C1F4B0FD4136B29144CF5AD16DB67",
       "unchanged": true
     },
     {
-      "path": "D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研/scripts/verify-oasis-api-phase4.mjs",
+      "path": "%OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研/scripts/verify-oasis-api-phase4.mjs",
       "sha256": "B24C744AD2AC52288CED0EDE310846DEDF25463DE2AFB2E6F9BC4A3F2D5FB298",
       "unchanged": true
     },
     {
-      "path": "D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研/tests/scripts/baseline-capture.test.mjs",
+      "path": "%OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研/tests/scripts/baseline-capture.test.mjs",
       "sha256": "1000D6599C27CC1F28A6BCF2E861169D8A09DC3181B883F779A8239BDDCF890B",
       "unchanged": true
     },
     {
-      "path": "D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研/tests/scripts/browser-executable-resolution.test.mjs",
+      "path": "%OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研/tests/scripts/browser-executable-resolution.test.mjs",
       "sha256": "091DBA0217445921101C3C516D430EAA3A86D543BB9E7D4FBD1F550D2CE13694",
       "unchanged": true
     },
     {
-      "path": "D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研/tests/scripts/dsh-isolated.test.mjs",
+      "path": "%OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研/tests/scripts/dsh-isolated.test.mjs",
       "sha256": "09D01CB6AFC42F75E5BF82924CEE24CE288CD30E25D6227350CDB5E658C30345",
       "unchanged": true
     },
     {
-      "path": "D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研/tests/scripts/dsh-local-api-smoke.test.mjs",
+      "path": "%OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研/tests/scripts/dsh-local-api-smoke.test.mjs",
       "sha256": "EF94E1E7D4B6D8D5FCDB2069C4A963DD36F181470B924D3FC29C63CDD759A888",
       "unchanged": true
     },
     {
-      "path": "D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研/tests/scripts/oasis-api-path-parity.test.mjs",
+      "path": "%OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研/tests/scripts/oasis-api-path-parity.test.mjs",
       "sha256": "EA83B6447C249F5D33015B4B19318273B3DD8D8C39B89AF00FE22EFC21CB9EC5",
       "unchanged": true
     },
     {
-      "path": "D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研/tests/scripts/oasis-api-phase4-contract.test.mjs",
+      "path": "%OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研/tests/scripts/oasis-api-phase4-contract.test.mjs",
       "sha256": "8BDD1E4C099845A026F97F78809D8ECF02CB54639C062595051CE08874F90932",
       "unchanged": true
     },
     {
-      "path": "D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研/tests/scripts/real-profile-baseline-contract.test.mjs",
+      "path": "%OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研/tests/scripts/real-profile-baseline-contract.test.mjs",
       "sha256": "E233FDB35E15297094FCEFBFA8CA2CC851A65046560498BAD366F070DBDDA85D",
       "unchanged": true
     },
     {
-      "path": "D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研/tests/scripts/verification-fixture-compatibility.test.mjs",
+      "path": "%OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研/tests/scripts/verification-fixture-compatibility.test.mjs",
       "sha256": "F21A3C2C90FB476110077D82456320ED6305E3110A2B11921E692024BA229992",
       "unchanged": true
     },
     {
-      "path": "D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研/tests/scripts/verification-host-lifecycle.test.mjs",
+      "path": "%OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研/tests/scripts/verification-host-lifecycle.test.mjs",
       "sha256": "57F993EEB0743115764236DBBE6CF3A6FD12DC0BD1536690E399504760BEDCBD",
       "unchanged": true
     },
     {
-      "path": "D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研/tests/scripts/week3-dual-host-verification-contract.test.mjs",
+      "path": "%OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研/tests/scripts/week3-dual-host-verification-contract.test.mjs",
       "sha256": "346DDE1A31E84D6A74ED28F5588C821B6312297DB91A988EB298CCC918D642CC",
       "unchanged": true
     },
     {
-      "path": "D:/OneDrive/4、董娣相关/9、绿洲慧写4.0预研/tests/scripts/week3-package-audit-scope.test.mjs",
+      "path": "%OASIS_SYNC_ROOT%/9、绿洲慧写4.0预研/tests/scripts/week3-package-audit-scope.test.mjs",
       "sha256": "6F2187ED0BE2F372256A9C8CD507836446CA0565AB5427321DFDFBACAEBA6786",
       "unchanged": true
     }

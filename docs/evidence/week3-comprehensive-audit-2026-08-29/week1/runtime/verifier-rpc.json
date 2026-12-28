@@ -7,7 +7,7 @@
       "value": {
         "workspace": {
           "workspaceId": "f59fd075-f5dd-48d1-a164-f47991a114fc",
-          "path": "C:\\Users\\TinaD\\.codex\\visualizations\\2026\\08\\21\\01a026ba-0115-7760-a697-cde3f3e68624\\week3-comprehensive-audit-workspace-2026-08-29",
+          "path": "%USERPROFILE%\\.codex\\visualizations\\2026\\08\\21\\01a026ba-0115-7760-a697-cde3f3e68624\\week3-comprehensive-audit-workspace-2026-08-29",
           "title": "week3-comprehensive-audit-workspace-2026-08-29",
           "sessionIds": [],
           "createdAt": "2026-08-29T04:35:34.691Z",
@@ -47,7 +47,7 @@
       "value": {
         "workspace": {
           "workspaceId": "b1436007-9193-452f-afd8-a6e2d3d8a675",
-          "path": "C:\\Users\\TinaD\\.codex\\visualizations\\2026\\08\\21\\01a026ba-0115-7760-a697-cde3f3e68624\\week3-comprehensive-audit-workspace-2026-08-29\\packages\\oasis-professional-service",
+          "path": "%USERPROFILE%\\.codex\\visualizations\\2026\\08\\21\\01a026ba-0115-7760-a697-cde3f3e68624\\week3-comprehensive-audit-workspace-2026-08-29\\packages\\oasis-professional-service",
           "title": "oasis-professional-service",
           "sessionIds": [],
           "createdAt": "2026-08-29T04:35:36.351Z",
@@ -151,7 +151,7 @@
             "updatedAt": 1787978136371,
             "running": true,
             "blank": false,
-            "cwd": "C:\\Users\\TinaD\\.codex\\visualizations\\2026\\08\\21\\01a026ba-0115-7760-a697-cde3f3e68624\\week3-comprehensive-audit-workspace-2026-08-29\\packages\\oasis-professional-service",
+            "cwd": "%USERPROFILE%\\.codex\\visualizations\\2026\\08\\21\\01a026ba-0115-7760-a697-cde3f3e68624\\week3-comprehensive-audit-workspace-2026-08-29\\packages\\oasis-professional-service",
             "agentPreset": "standard",
             "projections": {
               "asOfSeq": 6,
@@ -231,7 +231,7 @@
             "updatedAt": 1787978136332,
             "running": true,
             "blank": false,
-            "cwd": "C:\\Users\\TinaD\\.codex\\visualizations\\2026\\08\\21\\01a026ba-0115-7760-a697-cde3f3e68624\\week3-comprehensive-audit-workspace-2026-08-29",
+            "cwd": "%USERPROFILE%\\.codex\\visualizations\\2026\\08\\21\\01a026ba-0115-7760-a697-cde3f3e68624\\week3-comprehensive-audit-workspace-2026-08-29",
             "agentPreset": "standard",
             "projections": {
               "asOfSeq": 6,
@@ -311,7 +311,7 @@
             "updatedAt": 1787978134735,
             "running": true,
             "blank": false,
-            "cwd": "C:\\Users\\TinaD\\.codex\\visualizations\\2026\\08\\21\\01a026ba-0115-7760-a697-cde3f3e68624\\week3-comprehensive-audit-workspace-2026-08-29",
+            "cwd": "%USERPROFILE%\\.codex\\visualizations\\2026\\08\\21\\01a026ba-0115-7760-a697-cde3f3e68624\\week3-comprehensive-audit-workspace-2026-08-29",
             "agentPreset": "standard",
             "projections": {
               "asOfSeq": 6,
