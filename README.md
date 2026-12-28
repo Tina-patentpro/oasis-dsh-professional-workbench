@@ -111,3 +111,16 @@ scripts\dsh-isolated.cmd --home C:\path\to\new-temp-home --profile web --dump-co
 [绿洲慧写主页](https://github.com/Tina-patentpro) · [发明人练习](https://github.com/Tina-patentpro/oasis-patent-skills/blob/main/docs/inventor-handoff.md) · [反馈问题](https://github.com/Tina-patentpro/oasis-dsh-professional-workbench/issues) · [许可](LICENSE) · [NOTICE](NOTICE)
 
 公开反馈请只用虚构材料。不要上传未公开发明、客户文件、凭据或含个人信息的日志。
+
+### 开发者附注 · 第四阶段 API 离线核验
+
+仅在运行 scripts/verify-oasis-api-phase4.mjs 的 prepare 或 inspect 阶段时使用。日常阅读和体验不需要配置此项。
+
+在当前终端将 `OASIS_API_AUTHORITY_FILE` 设为已核准 API 基线文档的绝对路径。Windows PowerShell 示例（请替换成自己的文档路径）：
+
+~~~powershell
+$env:OASIS_API_AUTHORITY_FILE = 'D:\Baseline\API接口文档-用户端.md'
+Get-FileHash -LiteralPath $env:OASIS_API_AUTHORITY_FILE -Algorithm SHA256
+~~~
+
+所需原始文件 SHA-256 为 `429357F3E60E39AEAAE1C879C475D629633E88F5A1F71975C618C6899768FEB1`。文件必须是可读的普通文件，不能使用目录或符号链接。准备阶段会在创建证据目录前校验，采集前后仍会检查。文件缺失或摘要不符时，请向基线维护者核对原版。不要直接采用前端仓库的当前同名文件，也不要改写预期摘要。

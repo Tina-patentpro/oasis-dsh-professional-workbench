@@ -1107,7 +1107,15 @@ export async function withInspectionHost({ home, port: requestedPort, executable
   return value
 }
 
+async function requireAuthorityFile() {
+  assert.ok(authority && isAbsolute(authority), 'Set OASIS_API_AUTHORITY_FILE to an absolute file path')
+  assert.ok((await lstat(authority)).isFile(), 'OASIS_API_AUTHORITY_FILE must point to a regular file')
+  assert.equal(sha256(await readFile(authority)), authorityHash, 'authority baseline drift')
+}
+
 async function runPrepareVerification(options) {
+  // Fail before claiming a new evidence directory, including on the inspect path.
+  await requireAuthorityFile()
   const proposed = resolve(projectRoot, options.evidence)
   const remediationBase = join(projectRoot, 'docs/evidence/oasis-api-phase4-browser-remediation-2026-09-03/attempt-001')
   const evidenceBase = within(remediationBase, proposed) ? remediationBase : join(projectRoot, 'docs/evidence/oasis-api-phase4-2026-09-02')
@@ -1140,8 +1148,7 @@ async function runPrepareVerification(options) {
     const prior = JSON.parse(await readFile(join(projectRoot, 'docs/evidence/oasis-api-phase4-2026-09-02/attempt-001/input-hashes-before.json'), 'utf8'))
     const names = [...new Set([...listed, ...prior.existingFiles.map(item => item.path)])].filter(name => !within(evidence, join(projectRoot, name))).sort()
     filesBefore = await hashExisting(names)
-    assert.ok(authority && isAbsolute(authority), 'Set OASIS_API_AUTHORITY_FILE to an absolute file path')
-    assert.equal(sha256(await readFile(authority)), authorityHash, 'authority baseline drift')
+    await requireAuthorityFile()
     const phase3 = JSON.parse(await readFile(join(projectRoot, 'docs/evidence/oasis-api-phase3-reaudit-2026-09-02/scope-and-inputs.json'), 'utf8'))
     for (const [name, digest] of Object.entries(phase3.packageInputHashes)) assert.equal(sha256(await readFile(join(projectRoot, name))).toLowerCase(), digest.toLowerCase(), 'phase3 input drift')
     await save('input-hashes-before.json', { head: headBefore, staged: stageBefore, files: filesBefore, authority, authorityHash })
